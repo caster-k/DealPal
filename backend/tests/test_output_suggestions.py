@@ -100,7 +100,7 @@ def test_nominal_display_is_not_claimed_as_exact_measurement():
 
 
 def test_named_legion_variants_remain_distinct():
-    for variant in ['5i', 'Pro 5']:
+    for variant in ['Pro 5', 'Slim 5', '7i']:
         row = laptop('Lenovo Legion ' + variant + ' i7-14650HX')
         assert search([row], 'Lenovo Legion 5 i7', {})['total'] == 0
 

@@ -63,6 +63,11 @@ def known_product_urls(query, db, sources):
         candidate = {"title": listing.title, "category": product.category, "brand": product.brand,
                      "family": product.family, "model_number": product.model_number,
                      "condition": product.condition, "specs": specs}
+        if requirements.get("family") and not product.family:
+            inferred_family = interpret(listing.title, shopper=False).get("family")
+            if not inferred_family:
+                continue
+            candidate["family"] = inferred_family
         if (title_matches(requirements["title_terms"], listing.title)
                 and classify(requirements, candidate)[0] != "incompatible"
                 and all(requirements.get(k) is None or specs.get(k) is not None
@@ -110,6 +115,8 @@ def failure_message(errors):
             pass
     if codes and codes <= {"robots_denied", "invalid_robots"}:
         return "This retailer could not be checked under its robots rules."
+    if codes & {"gaierror", "ConnectError", "ConnectTimeout", "ReadTimeout"}:
+        return "A network connection failed. Check your connection and retry the retailer check."
     if codes & {"timeout", "time_budget", "retry_after", "access_unavailable"}:
         return "Retailer access or response time prevented a complete check. Try again later."
     if codes - {"no_supported_matches", "no_candidates", "model_mismatch", "specification_mismatch", "discovery_page", "unsupported_page_type"}:
@@ -224,8 +231,14 @@ def lookup(query: str, db: Session) -> dict:
                     source_key = key + ":" + source.id
                     # A successful store no longer caches other stores' failures.
                     with state_lock:
-                        cache[source_key] = (time.monotonic() + (300 if status == "completed" else 30), source_status)
-                        cache.move_to_end(source_key)
+                        transient = any(json.loads(error).get("code") in {
+                            "gaierror", "ConnectError", "ConnectTimeout", "ReadTimeout", "timeout",
+                        } for error in errors)
+                        if transient and not listings:
+                            cache.pop(source_key, None)
+                        else:
+                            cache[source_key] = (time.monotonic() + (300 if status == "completed" else 30), source_status)
+                            cache.move_to_end(source_key)
                         while len(cache) > MAX_CACHE:
                             cache.popitem(last=False)
                         last_attempt[source.domain] = time.monotonic()

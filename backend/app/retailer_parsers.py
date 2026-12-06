@@ -43,7 +43,7 @@ def parse_magento(html: str, url: str, checked_at: datetime) -> list[ParsedListi
     if forms and (len(forms) != 1 or forms[0].get("value") != box["data-product-id"]):
         raise ValueError("Product price identity does not match form")
     title = titles[0].get_text(" ", strip=True)
-    facts = interpret(title)
+    facts = interpret(title, shopper=False)
     availability = "unknown"
     stock = main.select_one('.stock.available, .stock.unavailable')
     if stock:
@@ -71,7 +71,7 @@ def parse_woocommerce(html: str, url: str, checked_at: datetime) -> list[ParsedL
         raise ValueError("Conflicting or unsupported product currency evidence")
     if not currencies and not re.search(r"\bNPR\b", summary.get_text(" ", strip=True)):
         raise ValueError("Missing product currency evidence; Rs alone is ambiguous")
-    extracted = interpret(title)
+    extracted = interpret(title, shopper=False)
     if not extracted["category"] or not extracted["brand"]:
         raise ValueError("Product type or manufacturer needs explicit source evidence")
     specs = {k: extracted.get(k) for k in Specs.model_fields}
@@ -99,7 +99,7 @@ def parse_woocommerce(html: str, url: str, checked_at: datetime) -> list[ParsedL
         if not field:
             continue
         suffix = " RAM" if field == "ram_gb" else ""
-        parsed = interpret(value + suffix)
+        parsed = interpret(value + suffix, shopper=False)
         found = parsed.get(field)
         if found is not None:
             if specs.get(field) is not None and specs[field] != found:

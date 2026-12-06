@@ -33,7 +33,7 @@ def collection_links(html, url, query):
         title, slug = row.get("name", ""), row.get("slug", "")
         if not isinstance(title, str) or not isinstance(slug, str) or not re.fullmatch(r'[a-z0-9][a-z0-9\-"%]{0,199}', slug):
             continue
-        facts = interpret(title)
+        facts = interpret(title, shopper=False)
         if not title_matches(required["title_terms"], title) or classify(required, {**facts, "title": title, "specs": facts})[0] == "incompatible":
             continue
         encoded_slug = quote(unquote(slug), safe="-")
@@ -82,7 +82,7 @@ def parse_product(html, url, checked_at):
             memory = re.search(r"\|\s*(\d+)GB\s*\|\s*(\d+)(GB|TB)\s*$", option, re.I)
             if memory:
                 for field, value in (("ram_gb", int(memory[1])), ("storage_gb", int(memory[2]) * (1024 if memory[3].upper() == "TB" else 1))):
-                    original = interpret(row["name"]).get(field)
+                    original = interpret(row["name"], shopper=False).get(field)
                     if original is not None and original != value:
                         raise ValueError("Conflicting parent and variant specification")
                 listing.specs.ram_gb = int(memory[1])

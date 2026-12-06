@@ -6,7 +6,7 @@ CAPACITY = re.compile(r"\b(\d+(?:\.\d+)?)\s*(gb|tb)(?=\b|ram\b|ssd\b|hdd\b|(?:lp
 LABEL = r"(ram|memory|storage|rom|ssd|hdd)"
 
 
-def extract_capacities(text: str, handset: bool, *, laptop: bool = False) -> tuple[dict, str, list[str]]:
+def extract_capacities(text: str, handset: bool, *, laptop: bool = False, shopper: bool = False) -> tuple[dict, str, list[str]]:
     values = {"ram_gb": [], "storage_gb": [], "storage_type": []}
     consumed = []
     labels_used = set()
@@ -134,6 +134,24 @@ def extract_capacities(text: str, handset: bool, *, laptop: bool = False) -> tup
     if handset and unlabeled:
         values["storage_gb"].extend(amount for amount, _ in unlabeled)
         consumed.extend(span for _, span in unlabeled)
+    # Query shorthand is not evidence for a retailer listing's specifications.
+    if shopper and laptop and len(unlabeled) == 1 and not labeled and not consumed:
+        amount, span = unlabeled[0]
+        before, after = text[:span[0]], text[span[1]:]
+        graphics = re.search(r"\b(?:gddr\d\w*|vram|graphics|gpu)\b", text, re.I)
+        adjacent_gpu = re.match(r"\s*(?:rtx|gtx|radeon|geforce)\b", after, re.I)
+        gpu_before = re.search(r"\b(?:rtx|gtx|radeon|geforce)\b", before, re.I)
+        pair_fragment = re.search(r"\d\s*[/+]\s*$", before)
+        if not graphics and not adjacent_gpu and not pair_fragment:
+            field = None
+            if amount in (4, 8, 12, 16, 24, 32, 48, 64, 96) and (not gpu_before or amount >= 16):
+                field = "ram_gb"
+            elif amount in (128, 256, 512, 1024, 2048, 4096, 8192):
+                field = "storage_gb"
+            if field:
+                values[field].append(amount)
+                consumed.append(span)
+                warnings.append(f"Interpreted unlabeled {text[span[0]:span[1]]} as {'RAM' if field == 'ram_gb' else 'storage'}; add a label to clarify.")
     result = {}
     for field, options in values.items():
         distinct = set(options)

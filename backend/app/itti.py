@@ -82,7 +82,7 @@ def collection_links(html, url, query):
         slug, title = row["slug"], row["name"]
         if not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,299}", slug):
             continue
-        facts = interpret(title)
+        facts = interpret(title, shopper=False)
         if not title_matches(required["title_terms"], title):
             continue
         if required.get("family") and not facts.get("family"):
@@ -160,7 +160,7 @@ def parse_product(html, url, checked_at):
         raise ValueError("Missing numeric selected price")
     amount = amount if amount > 0 else None
     availability = {True: "https://schema.org/InStock", False: "https://schema.org/OutOfStock"}.get(price.get("in_stock"), "") if isinstance(price.get("in_stock"), bool) else ""
-    facts = interpret(row["name"])
+    facts = interpret(row["name"], shopper=False)
     node = {"@type": "Product", "name": row["name"], "brand": facts.get("brand"),
             "description": row.get("summary") or "", "category": facts.get("category"),
             "offers": {"@type": "Offer", "price": amount,

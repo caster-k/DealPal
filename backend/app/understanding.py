@@ -19,6 +19,7 @@ from app.product_types import (
     samsung_family,
     model_identity,
     normalize_model_text,
+    primary_title,
 )
 
 BRANDS = {
@@ -104,7 +105,9 @@ def norm(value):
 def title_matches(terms: list[str], title: str) -> bool:
     # A model token such as 12 must not match 512GB or the model 13R.
     tokens = set(re.findall(r"[a-z0-9]+", normalize_model_text(model_identity(title)).casefold()))
-    return all(term in tokens for term in terms)
+    features = {"oled", "ips", "touchscreen", "touch"}
+    full_tokens = set(re.findall(r"[a-z0-9]+", normalize_model_text(primary_title(title)).casefold()))
+    return all(term in (full_tokens if term in features else tokens) for term in terms)
 
 
 def processor_family(value):
@@ -124,6 +127,11 @@ def processor_matches(requested, observed):
     if not observed:
         return False
     expected, actual = processor_family(requested), processor_family(observed)
+    generation = re.fullmatch(r"i([3579])gen(\d{1,2})", expected)
+    if generation:
+        chip = re.fullmatch(r"i([3579])(\d{4,5})[a-z]*", actual)
+        return actual == expected or bool(chip and chip[1] == generation[1]
+                                         and int(chip[2][:-3]) == int(generation[2]))
     tier = re.fullmatch(r"(?:intel)?(?:core)?i([3579])", expected)
     if tier:
         return bool(re.fullmatch(r"(?:intel)?(?:core)?i" + tier[1] + r"(?:\d{4,5}[a-z]*)?", actual))
@@ -140,6 +148,18 @@ def family_matches(expected, actual, display=None):
     """Family-only queries include their sizes, never another named variant."""
     if norm(expected) == norm(actual):
         return True
+    broad = {"vivobook", "zenbook", "thinkpad", "ideapad", "inspiron", "xps", "omen",
+             "spectre", "predator", "katana", "cyborg", "yoga", "omnibook", "proart",
+             "zephyrus", "legion", "nitro", "swift", "aspire", "modern", "thin",
+             "pavilion", "probook", "elitebook", "thinkbook", "vostro", "latitude",
+             "envy", "expertbook", "travelmate", "pulse", "sword", "crosshair", "rogstrix"}
+    a, b = str(expected).casefold().split(), str(actual).casefold().split()
+    if norm(expected) in broad and b[:len(a)] == a:
+        return True
+    # Intel suffix aliases do not erase sizes or named Pro/Slim variants.
+    if norm(expected).startswith(("ideapad", "legion")) and re.search(r"\d$", norm(expected)):
+        if norm(actual) == norm(expected) + "i":
+            return True
     for stem in ('macbookair', 'macbookpro', 'loq', 'victus'):
         a, b = norm(expected), norm(actual)
         if a == stem and re.fullmatch(stem + r'\d{0,2}', b):
@@ -157,7 +177,7 @@ def same_laptop_family(reference, candidate):
             and family_matches(reference['family'], candidate['family'], candidate['specs'].get('display_inches')))
 
 
-def interpret(query: str) -> dict:
+def interpret(query: str, *, shopper: bool = True) -> dict:
     text = normalize_model_text(query).casefold()
     text = re.sub(r"\b(?:intel\s+)?(?:core\s+)?i([3579])[ -]+(\d{4,5}[a-z]*)\b", r"i\1-\2", text)
     text = re.sub(r"(?<=\d),(?=\d{3}(?:\D|$))", "", text)
@@ -200,6 +220,7 @@ def interpret(query: str) -> dict:
     capacities, capacity_remainder, capacity_warnings = extract_capacities(
         text, result["category"] in ("smartphone", "tablet"),
         laptop=result["category"] == "laptop",
+        shopper=shopper,
     )
     result.update(capacities)
     result["warnings"].extend(capacity_warnings)
@@ -218,7 +239,10 @@ def interpret(query: str) -> dict:
         r"\bloq\b(?:\s*1[45678](?!\d))?",
         r"victus\s*\d{0,2}",
         r"macbook\s+(?:air|pro)(?:\s+1[3456](?![\d.]|\s*gb))?\b",
-        r"legion\s+(?:pro\s+|slim\s+)?[579]i?\b",
+        r"legion\b(?:\s+(?:pro\s+|slim\s+)?[579]i?\b)?",
+        r"(?:pavilion|probook|elitebook|thinkbook|vostro|latitude|envy|expertbook|travelmate|swift|aspire|modern|thin|pulse|sword|crosshair|nitro)\b(?:\s+(?:x360|plus|go|v))?(?:\s+[a-z]?\d{1,4}[a-z]?(?![\w.]))?",
+        r"rog\s+strix\b(?:\s+scar)?(?:\s+[g]?\d{1,2}\b)?",
+        r"lenovo\s+v1[45]\b",
         r"(?:zenbook|vivobook|ideapad|thinkpad|xps|inspiron|omen|spectre|predator|katana|cyborg|yoga|omnibook|proart|zephyrus)\b(?:\s+(?:slim|gaming|plus|go|helios|neo|transcend|x360|s|pro))*(?:\s+[a-z]?\d{1,4}[a-z]?(?![\w.]))?",
         r"\bdell\s+g1[56]\b",
         r"iphone\s*\d{1,2}(?:\s*(?:pro\s*max|pro|plus|mini|air|e))?\b",
@@ -254,6 +278,12 @@ def interpret(query: str) -> dict:
         tiers = re.findall(r"\b(?:core\s+(?:ultra\s+)?[3579]|core\s+i[3579]|i[3579]|ryzen\s+(?:ai\s+)?[3579])\b", text)
         if len(set(tiers)) == 1:
             result["processor"] = tiers[0].upper()
+    generation_text = None
+    if result["category"] == "laptop" and re.fullmatch(r"(?:CORE )?I[3579]", result["processor"] or ""):
+        generation = re.search(r"\b(\d{1,2})(?:st|nd|rd|th)?\s+gen(?:eration)?\b", text)
+        if generation:
+            generation_text = generation[0]
+            result["processor"] = result["processor"].replace("CORE ", "") + " GEN " + generation[1]
     patterns = {
         "display_inches": r"(\d+(?:\.\d+)?)\s*-?\s*(?:inches|inch|[\"″])",
         "refresh_hz": r"(\d+)\s*hz",
@@ -273,6 +303,12 @@ def interpret(query: str) -> dict:
             result["warnings"].append(
                 f"Conflicting {field} values; no value was assumed."
             )
+    bare_display = None
+    if result["category"] == "laptop" and result["display_inches"] is None:
+        sizes = list(re.finditer(r"\b(1[0-8]\.\d)(?![\w.])", text))
+        if len(sizes) == 1:
+            bare_display = sizes[0][0]
+            result["display_inches"] = float(bare_display)
     for field, prefix in [
         ("max_price", r"(?:under|below|up to|budget(?:\s+under)?)"),
         ("min_price", r"(?:over|above|from)"),
@@ -303,6 +339,13 @@ def interpret(query: str) -> dict:
             "Unrecognized terms are searched in product titles. Refine with the structured filters."
         )
     remainder = capacity_remainder
+    if generation_text:
+        remainder = remainder.replace(generation_text, " ")
+        remainder = re.sub(r"\b(?:core\s+)?i[3579]\b", " ", remainder)
+    if bare_display:
+        remainder = remainder.replace(bare_display, " ")
+    if result["family"] and result["family"].startswith("ZEPHYRUS"):
+        remainder = re.sub(r"\brog\b", " ", remainder)
     if result["processor"]:
         remainder = re.sub(r"\b(?:intel|amd|apple)\s+(?=" + re.escape(result["processor"].lower()) + r"\b)", "", remainder)
     # Remove overlapping recognized spans together (LOQ 15 and model 15IRX9).
@@ -355,8 +398,10 @@ def discovery_query(query: str) -> str:
     # words. Do not send a comma-separated configuration to literal store search.
     parts = [facts.get("brand"), facts.get("family"), facts.get("model_number"),
              " ".join(facts["title_terms"])]
+    if parts[0] and parts[1] and parts[1].casefold().startswith(parts[0].casefold() + " "):
+        parts[0] = None
     identity = " ".join(part for part in parts if part)
-    return identity if identity else query
+    return identity if identity else " ".join(part for part in (facts.get("gpu"), "laptop") if part)
 
 
 def identity_complete(product: dict) -> bool:

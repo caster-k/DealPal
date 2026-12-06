@@ -418,6 +418,28 @@ describe("Search and comparison interactions", () => {
     expect(screen.queryByText("NPR 0")).not.toBeInTheDocument();
   });
 
+  it("explains earlier observations when no fresh listings arrive", async () => {
+    renderApp("/search?q=thinkpad");
+    expect(await screen.findByText(/No fresh listings were collected. Showing 1 matching configurations from earlier observations/)).toBeVisible();
+  });
+
+  it("explains out-of-stock exact configurations", async () => {
+    mockFetch.mockResolvedValue(response({ ...result, results: [{ ...product,
+      lowest_price: null,
+      offers: product.offers.map((offer) => ({ ...offer, availability: "out_of_stock" })),
+    }] }));
+    renderApp("/search?q=asus+tuf+a15+ryzen+7+6800h");
+    expect(await screen.findByText(/All matching listings on this page are marked out of stock/)).toBeVisible();
+  });
+
+  it("explains empty budget results without offering an out-of-budget price", async () => {
+    mockFetch.mockResolvedValue(response({ ...result, total: 0, results: [], alternatives: [],
+      interpreted: { category: "laptop", max_price: 150000 },
+    }));
+    renderApp("/search?q=gaming+laptop+under+150k+rtx+4050");
+    expect(await screen.findByText(/No verified available price meets your budget and specifications/)).toBeVisible();
+  });
+
   it("renders untrusted retailer titles as text", async () => {
     const attack = '<img src=x onerror="alert(1)">';
     mockFetch.mockResolvedValue({ ok: true, json: async () => ({

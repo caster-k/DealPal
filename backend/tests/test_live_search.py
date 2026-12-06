@@ -633,3 +633,80 @@ def test_source_failure_after_publication_keeps_verified_listings_in_final_statu
     listings, errors, _ = live_search.fetch_source(source, 'fixture', on_listing=published.append)
     assert listings == published == [listing]
     assert json.loads(errors[-1]) == {'stage': 'lookup', 'code': 'RuntimeError'}
+
+
+def test_missing_family_hints_require_title_identity(empty_lookup):
+    client, db, _, routes = empty_lookup
+    routes['/search'] = (200, '<a href="/product/lenovo-legion">Lenovo Legion 5</a>')
+    routes['/product/lenovo-legion'] = (200, '<script type="application/ld+json">' + json.dumps({
+        '@type': 'Product', 'name': 'Lenovo Legion 5 Ryzen 7 7435HS 16GB RAM 512GB SSD',
+        'offers': {'price': 150000, 'priceCurrency': 'NPR'},
+    }) + '</script>')
+    client.post('/api/v1/search/live', json={'query': 'lenovo legion'})
+    product = db.scalar(select(Product).where(Product.is_demo.is_(False)))
+    assert product is not None
+    product.family = None
+    db.commit()
+    sources = live_search.configured_sources()
+    assert not any(live_search.known_product_urls('thinkpad', db, sources).values())
+    assert not any(live_search.known_product_urls('lenovo yoga', db, sources).values())
+    assert any(live_search.known_product_urls('lenovo legion', db, sources).values())
+
+
+def test_transient_connection_failure_does_not_cache_empty_results(empty_lookup, monkeypatch):
+    client, _, _, _ = empty_lookup
+    original = live_search.fetch_source
+    monkeypatch.setattr(live_search, 'fetch_source', lambda *a, **k: (
+        [], [json.dumps({'stage': 'robots', 'code': 'ConnectError'})], 0))
+    response = client.post('/api/v1/search/live', json={'query': 'anker powerbank'}).json()
+    assert response['sources'][0]['imported'] == 0
+    assert not live_search.cache
+    live_search.last_attempt.clear()
+    live_search.next_allowed.clear()
+    monkeypatch.setattr(live_search, 'fetch_source', original)
+    retried = client.post('/api/v1/search/live', json={'query': 'anker powerbank'}).json()
+    assert not retried['cache_hit']
+    assert retried['sources'][0]['imported'] == 1
+
+
+def test_search_redirect_to_product_is_parsed_at_final_url(empty_lookup, monkeypatch):
+    client, _, requests, routes = empty_lookup
+    def handler(request):
+        requests.append(request)
+        if request.url.path == '/search':
+            return httpx.Response(302, headers={'location': '/product/anker-powerbank'})
+        status, content = routes[request.url.path]
+        return httpx.Response(status, text=content)
+    monkeypatch.setattr(scrapers, 'RetailerTransport', lambda domain: httpx.MockTransport(handler))
+    result = client.post('/api/v1/search/live', json={'query': 'anker powerbank'}).json()
+    assert result['sources'][0]['imported'] == 1
+    assert [r.url.path for r in requests] == ['/robots.txt', '/', '/search', '/product/anker-powerbank']
+    product = client.get('/api/v1/products/search', params={'q': 'anker powerbank'}).json()['results'][0]
+    assert product['offers'][0]['source_url'] == 'https://example.com/product/anker-powerbank'
+
+
+@pytest.mark.parametrize('target', ['https://evil.example/product', 'http://example.com/product',
+    'https://example.com:444/product', 'https://user:pass@example.com/product', '/private/product', '/search'])
+def test_redirect_targets_keep_host_robots_and_hop_limits(empty_lookup, monkeypatch, target):
+    client, _, requests, routes = empty_lookup
+    def handler(request):
+        requests.append(request)
+        if request.url.path == '/search':
+            return httpx.Response(302, headers={'location': target})
+        status, content = routes[request.url.path]
+        return httpx.Response(status, text=content)
+    monkeypatch.setattr(scrapers, 'RetailerTransport', lambda domain: httpx.MockTransport(handler))
+    result = client.post('/api/v1/search/live', json={'query': 'anker powerbank'}).json()
+    assert result['sources'][0]['imported'] == 0
+    assert all(r.url.host == 'example.com' and r.url.path in {'/robots.txt', '/', '/search'} for r in requests)
+    assert len(requests) <= 6
+
+
+def test_budget_query_discovers_real_category_links(empty_lookup):
+    _, _, _, _ = empty_lookup
+    adapter = scrapers.ApprovedJsonLdAdapter(live_search.configured_sources()[0])
+    html = '<a href="/gaming-laptops">Gaming Laptops</a><a href="/phones">Phones</a><form action="/search"><input name="q"></form>'
+    links = adapter.query_links(html, 'https://example.com/', 'gaming laptop under 150k rtx 4050')
+    assert 'https://example.com/gaming-laptops' in links
+    assert 'https://example.com/phones' not in links
+    assert any('q=RTX+4050+laptop' in url for url in links)

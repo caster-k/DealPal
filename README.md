@@ -60,6 +60,13 @@ See [deployment and reset instructions](docs/deployment.md).
 - Laptop searches accept shorthand such as `asus tufa15 ryzen7 rtx4060`,
   `macbookair m5 16/512`, and `tuf a 15 r7-6800h 16/1tb`. Clear RAM/storage
   pairs become specification filters; ambiguous values are not guessed.
+- Broad laptop families such as `vivobook`, `dell inspiron`, and `thinkpad`
+  include their sized models. Explicit sizes and named Pro/Slim variants stay distinct.
+  Shopper shorthand such as `16gb`, `512gb`, `i5 13th gen`, and `15.6` becomes
+  a specification filter; inferred single capacities are explained in the results.
+  Retailer specifications still require evidence, and graphics-memory notation is
+  not treated as system RAM. Budget-only searches navigate using laptop categories
+  and specifications while enforcing the requested price limit on results.
 - Searches for a named laptop retain other observed configurations of that model
   for the separate alternatives section. Exact results still enforce the requested
   specifications. Alternatives show their differences and respect price and minimum
@@ -69,6 +76,8 @@ See [deployment and reset instructions](docs/deployment.md).
 - Each seed's robots.txt is checked first. Discovery uses actual GET search forms
   and query-related links. There is no external search engine, sitemap crawl,
   guessed retailer endpoint, CAPTCHA bypass or JavaScript rendering.
+  Product/search redirects are limited to three hops, with approved HTTPS host,
+  public-address, and robots checks on each target. Robots redirects fail closed.
 - Up to four stores run concurrently, with sequential requests per store, at most
   eight content pages and two link hops. Prices must come from supported product
   markup; missing data is never invented.

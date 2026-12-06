@@ -64,7 +64,7 @@ def test_adjacent_laptop_pair_formats(capacities):
 
 
 @pytest.mark.parametrize("query", [
-    "laptop 16GB", "laptop 512GB", "laptop RTX 4060 8GB 512GB",
+    "laptop RTX 4060 8GB 512GB",
     "laptop 8GB GDDR6 512GB", "laptop 16GB 512GB GDDR6",
     "laptop 16GB or 512GB", "laptop 16GB 512GB 1TB", "laptop 512GB 16GB",
     "USB flash drive 16GB 512GB", "MacBook Air case 16GB 512GB",

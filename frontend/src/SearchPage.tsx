@@ -227,10 +227,11 @@ export function SearchPage(selection: Selection) {
           {correction !== query && <p className="notice">Did you mean <button className="secondary-button" disabled={checking} onClick={() => setParams(new URLSearchParams({ q: correction }))}>{correction}</button>? Your current query has not been changed.</p>}
           {lookup && lookup.status !== "idle" && (
             <div className="notice" aria-label="Retailer check status">
-              <p>{lookup.status === "busy" || lookup.status === "waiting" ? lookup.message : lookup.cache_hit
+              <p>{lookup.status === "busy" || lookup.status === "waiting" ? lookup.message : lookup.cache_hit && availableSources > 0
                 ? "Recent retailer observations reused; check their timestamps."
                 : availableSources ? `${availableSources} of ${lookup.sources.length} retailers supplied listings. Review configurations below.`
-                : "No new matching listings were collected. Retailer access and supported pages vary."}</p>
+                : data?.total ? `No fresh listings were collected. Showing ${data.total} matching configurations from earlier observations; check their timestamps.`
+                : "No matching listings found in the pages checked. See retailer details for access and coverage limits."}</p>
               {!!lookup.sources.length && <details open={lookup.sources.length === 1}>
                 <summary>Retailer check details</summary>
                 <ul>{lookup.sources.map((source) => (
@@ -271,6 +272,12 @@ export function SearchPage(selection: Selection) {
                   {w}
                 </p>
               ))}
+              {!!data.results.length && data.results.every((p) => p.offers.length > 0 && p.offers.every((o) => o.availability === "out_of_stock")) && (
+                <p className="notice" role="status">All matching listings on this page are marked out of stock. Check retailer availability or review the alternatives below for other configurations.</p>
+              )}
+              {!data.total && data.interpreted.max_price != null && !checking && !refreshing && (
+                <p className="notice">No verified available price meets your budget and specifications. Out-of-stock prices and over-budget listings are excluded; increase the maximum price to explore more options.</p>
+              )}
               {!!refinements.length && <div className="notice" aria-label="Refine observed configurations">
                 <p>Refine using specifications found on this page:</p>
                 {refinements.map(({ field, value }) => <button

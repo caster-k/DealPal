@@ -36,8 +36,9 @@ LAPTOP_PATTERN = (
     r"\b(?:laptops?|notebooks?|tuf|nitro|victus|loq|macbook|ideapad|vivobook|"
     r"zenbook|thinkpad|omnibook|xps|inspiron|latitude|alienware|spectre|envy|omen|"
     r"yoga|legion|zephyrus|proart|cyborg|matebook|rog\s+strix|"
+    r"pavilion|probook|elitebook|thinkbook|vostro|expertbook|travelmate|lenovo\s+v1[45]|"
     r"surface\s+(?:laptop|pro)|galaxy\s+book\d*|framework\s+laptop|"
-    r"acer\s+(?:swift|aspire|predator)|msi\s+(?:prestige|stealth|raider|vector|modern|thin|katana)|"
+    r"acer\s+(?:swift|aspire|predator)|msi\s+(?:prestige|stealth|raider|vector|modern|thin|katana|pulse|sword|crosshair)|"
     r"dell\s+g1[56]|razer\s+blade|lg\s+gram|gigabyte\s+(?:aero|aorus))\b"
 )
 

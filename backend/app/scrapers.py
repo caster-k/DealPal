@@ -146,7 +146,7 @@ def parse_jsonld(
         if page_identity(node) is not None and page_identity(node) != page:
             raise ValueError("Product identity does not match its URL")
         title = node.get("name", "")
-        extracted = interpret(title)
+        extracted = interpret(title, shopper=False)
         properties = {
             x["name"]: x.get("value")
             for x in node.get("additionalProperty", [])
@@ -255,6 +255,8 @@ class ApprovedJsonLdAdapter:
         self.diagnostics = []
         self.link_priorities = {}
         self.search_urls = set()
+        self.robots = None
+        self.resolved_urls = {}
         self.metrics = {"fetched_pages": 0, "candidates": 0, "product_pages": 0,
                         "parser_attempts": 0, "validated_offers": 0,
                         "matching_rejections": 0, "duplicates": 0,
@@ -321,7 +323,7 @@ class ApprovedJsonLdAdapter:
         ):
             raise ValueError("Source must resolve exclusively to public addresses")
 
-    def fetch(self, client: httpx.Client, url: str) -> str:
+    def fetch(self, client: httpx.Client, url: str, *, redirects=0) -> str:
         self.validate_url(url)
         for attempt in range(3):
             self.pause(
@@ -344,9 +346,19 @@ class ApprovedJsonLdAdapter:
                         if attempt < 2:
                             self.pause(delay)
                             continue
-                    response.raise_for_status()
                     if response.is_redirect:
-                        raise ValueError("Redirects require manual source review")
+                        if self.robots is None:
+                            response.raise_for_status()  # No policy yet: fail closed on robots redirects.
+                        if redirects >= 3 or not response.headers.get("location"):
+                            raise ValueError("Redirect limit or missing target")
+                        target = urljoin(url, response.headers["location"])
+                        self.validate_url(target)
+                        if self.robots is None or not self.robots.can_fetch(target):
+                            raise ValueError("Redirect target requires robots approval")
+                        html = self.fetch(client, target, redirects=redirects + 1)
+                        self.resolved_urls[url] = self.resolved_urls.get(target, target)
+                        return html
+                    response.raise_for_status()
                     data = bytearray()
                     for chunk in response.iter_bytes():
                         if time.monotonic() >= self.deadline:
@@ -451,6 +463,9 @@ class ApprovedJsonLdAdapter:
         normalized = search_text(query)
         words = {word for word in normalized.split() if len(word) > 1}
         distinctive = words - {"pro", "ultra", "max", "air", "laptop", "gaming", "oled", "intel", "amd", "core"}
+        category_query = requirements["category"] == "laptop" and not any(
+            requirements.get(key) for key in ("brand", "family", "model_number", "title_terms")
+        )
         for anchor in soup.select("a[href]"):
             target = urljoin(url, anchor["href"])
             path = urlparse(target).path
@@ -461,9 +476,10 @@ class ApprovedJsonLdAdapter:
             # on power adapters or blog prose. Count whole query tokens for rank.
             if "power bank" in normalized and "power bank" not in haystack:
                 continue
-            if distinctive and not distinctive.intersection(haystack.split()):
+            laptop_navigation = category_query and bool({"laptop", "laptops", "notebooks"} & set(haystack.split()))
+            if distinctive and not distinctive.intersection(haystack.split()) and not laptop_navigation:
                 continue
-            score = len(words.intersection(haystack.split()))
+            score = len(words.intersection(haystack.split())) or int(laptop_navigation)
             if score:
                 # Reuse the exact host/URL normalization and nofollow checks.
                 for candidate in self.discover_links(str(anchor), url):
@@ -544,6 +560,7 @@ class ApprovedJsonLdAdapter:
                 self.record_failure("robots", exc, robots_url)
                 raise
             self.request_interval = robots.interval
+            self.robots = robots
             self.next_allowed_at = max(self.next_allowed_at, self.last_request + robots.interval)
             # Fail closed if robots cannot be fetched; requests remain sequential per domain.
             # Previously observed URLs are discovery hints only. Fetch and
@@ -576,8 +593,9 @@ class ApprovedJsonLdAdapter:
                     html = cached(discovery_cache, navigation_key) if navigation else None
                     if html is None:
                         html = self.fetch(client, url)
-                        if navigation:
+                        if navigation and url not in self.resolved_urls:
                             remember(discovery_cache, navigation_key, html, DISCOVERY_TTL_SECONDS, 16)
+                    url = self.resolved_urls.get(url, url)
                     if navigation:
                         navigation_keys.add(navigation_key)
                     if discover and depth < MAX_DEPTH:
