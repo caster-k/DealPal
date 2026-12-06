@@ -4,6 +4,7 @@ import argparse
 import json
 import re
 import time
+from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import urlopen
 from urllib.parse import urlencode
@@ -50,7 +51,11 @@ try:
     body, _ = read("/api/v1/health")
     assert json.loads(body) == {"status": "ok", "data_mode": "live"}
     body, _ = read("/api/v1/sources")
-    assert {s["id"] for s in json.loads(body)["sources"]} == {"hukut", "maxell", "itti", "oliz"}
+    expected_sources = {s["id"] for s in json.loads(
+        (Path(__file__).resolve().parents[1] / "docs/sources.json").read_text()
+    )}
+    actual_sources = {s["id"] for s in json.loads(body)["sources"]}
+    assert actual_sources == expected_sources, f"Configured retailer IDs differ: {actual_sources ^ expected_sources}"
     for query in args.query or [""]:
         body, _ = read("/api/v1/products/search?" + urlencode({"q": query}))
         result = json.loads(body)
