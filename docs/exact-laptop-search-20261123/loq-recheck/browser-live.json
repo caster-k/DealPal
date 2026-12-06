@@ -1,0 +1,323 @@
+{
+  "checked_at": "2026-11-23T01:00:47.638Z",
+  "target": "http://127.0.0.1:8088",
+  "method": "Real Chromium shopper form submission through Nginx/API/PostgreSQL; no mocked responses",
+  "queries": [
+    {
+      "query": "Lenovo LOQ 15 – Core i5, 16GB RAM, 512GB SSD, RTX 4050",
+      "started_at": "2026-11-23T01:00:48.289Z",
+      "lookup_http": 200,
+      "lookup": {
+        "status": "completed",
+        "cache_hit": false,
+        "lookup_id": "c69a3743e0b94cc5aa587e8039367cd4",
+        "sources": [
+          {
+            "id": "hukut",
+            "name": "Hukut",
+            "status": "unavailable",
+            "cache_hit": false,
+            "job_id": "40cf06a89fd65dc9ac63ee0377c85980",
+            "duration_ms": 4531,
+            "verified_prices": 0,
+            "imported": 0,
+            "message": "No matching listing found in the accessible pages checked. Coverage is limited."
+          },
+          {
+            "id": "maxell",
+            "name": "Maxell Computer",
+            "status": "unavailable",
+            "cache_hit": false,
+            "job_id": "81a2cbcbd0135dd98e5a92394c758115",
+            "duration_ms": 18727,
+            "verified_prices": 0,
+            "imported": 0,
+            "message": "No matching listing found in the accessible pages checked. Coverage is limited."
+          },
+          {
+            "id": "itti",
+            "name": "ITTI",
+            "status": "unavailable",
+            "cache_hit": false,
+            "job_id": "25cf38a275ed5b3dba2e3495cca98af0",
+            "duration_ms": 17658,
+            "verified_prices": 0,
+            "imported": 0,
+            "message": "Some retailer page formats or configurations could not be read reliably. No matching price was verified."
+          },
+          {
+            "id": "oliz",
+            "name": "Oliz Store",
+            "status": "unavailable",
+            "cache_hit": false,
+            "job_id": "9c73ab8f2f6457a6abca92c343859c09",
+            "duration_ms": 3900,
+            "verified_prices": 0,
+            "imported": 0,
+            "message": "No matching listing found in the accessible pages checked. Coverage is limited."
+          },
+          {
+            "id": "bigbyte",
+            "name": "Bigbyte IT World",
+            "status": "partial",
+            "cache_hit": false,
+            "job_id": "4656bc1a00725364a2dfbc90832936ac",
+            "duration_ms": 19072,
+            "verified_prices": 3,
+            "imported": 3,
+            "message": "Some pages could not be checked."
+          },
+          {
+            "id": "mudita",
+            "name": "Mudita Store",
+            "status": "unavailable",
+            "cache_hit": false,
+            "job_id": "6792d4bb640f5bd1b1d2c41dc84116cd",
+            "duration_ms": 45283,
+            "verified_prices": 0,
+            "imported": 0,
+            "message": "Retailer access or response time prevented a complete check. Try again later."
+          },
+          {
+            "id": "nagmani",
+            "name": "Nagmani",
+            "status": "completed",
+            "cache_hit": false,
+            "job_id": "a83008b92c82526ea59424197581f11b",
+            "duration_ms": 18541,
+            "verified_prices": 1,
+            "imported": 1,
+            "message": "Prices checked for this search."
+          },
+          {
+            "id": "neostore",
+            "name": "NeoStore",
+            "status": "unavailable",
+            "cache_hit": false,
+            "job_id": "1b33fd49ee495d8c94bac4425f6d28c6",
+            "duration_ms": 42598,
+            "verified_prices": 0,
+            "imported": 0,
+            "message": "Retailer access or response time prevented a complete check. Try again later."
+          },
+          {
+            "id": "megatech",
+            "name": "Megatech",
+            "status": "unavailable",
+            "cache_hit": false,
+            "job_id": "1a390e5da4905a08a14f4fad2839e9cd",
+            "duration_ms": 19845,
+            "verified_prices": 0,
+            "imported": 0,
+            "message": "No matching listing found in the accessible pages checked. Coverage is limited."
+          },
+          {
+            "id": "infotechs",
+            "name": "InfoTechs Nepal",
+            "status": "unavailable",
+            "cache_hit": false,
+            "job_id": "9f6905e4b0cf5709b58ef34674d6f775",
+            "duration_ms": 40765,
+            "verified_prices": 0,
+            "imported": 0,
+            "message": "Retailer access or response time prevented a complete check. Try again later."
+          }
+        ],
+        "message": "Retailer checks finished. Availability and coverage vary by source."
+      },
+      "http_status": 200,
+      "first_catalog_response_ms": 452,
+      "final_catalog_response_ms": 45757,
+      "lookup_response_ms": 45483,
+      "ui_settled_ms": 46260,
+      "catalog_requests": 2,
+      "total": 1,
+      "visible_cards": 9,
+      "screenshot": "search-1.png",
+      "has_recent_price": true,
+      "results": [
+        {
+          "id": "4bd655380aeb48c3973f092b3c0f174c",
+          "title": "Lenovo LOQ  Gaming Laptop 2026 - (Intel Core i5 12450HX | RTX 4050 - 6GB | Windows 11 | 16GB RAM | 512 SSD | 15.6\" FHD (1920x1080)144Hz display | 2 Year warranty)",
+          "brand": "Lenovo",
+          "family": "LOQ",
+          "model_number": null,
+          "category": "laptop",
+          "condition": "unknown",
+          "is_demo": false,
+          "specs": {
+            "evidence": "main product title",
+            "summary": null,
+            "processor": "I5-12450HX",
+            "gpu": "RTX 4050",
+            "ram_gb": 16,
+            "memory_layout": null,
+            "storage_gb": 512,
+            "storage_type": "SSD",
+            "display_inches": 15.6,
+            "resolution": null,
+            "refresh_hz": 144,
+            "battery_mah": null,
+            "camera_mp": null,
+            "connection": null,
+            "anc": null,
+            "battery_hours": null,
+            "capacity_mah": null,
+            "output_watts": null,
+            "ports": null,
+            "accessory_type": null,
+            "compatible_with": null,
+            "color": null,
+            "region": null
+          },
+          "offers": [
+            {
+              "id": "c0c457215b6749dca12ed9a72b2e76a2",
+              "retailer": "Nagmani",
+              "source_url": "https://nagmani.com.np/lenovo-loq-gaming-laptop-2026-intel-core-i5-12450hx-rtx-4050-6gb-price-in-nepal",
+              "image_url": null,
+              "price": 245900,
+              "currency": "NPR",
+              "availability": "unknown",
+              "warranty": null,
+              "quality": "incomplete",
+              "checked_at": "2026-11-23T01:01:05.618039Z",
+              "freshness": "recent",
+              "is_demo": false,
+              "product_id": "4bd655380aeb48c3973f092b3c0f174c",
+              "configuration_title": "Lenovo LOQ  Gaming Laptop 2026 - (Intel Core i5 12450HX | RTX 4050 - 6GB | Windows 11 | 16GB RAM | 512 SSD | 15.6\" FHD (1920x1080)144Hz display | 2 Year warranty)",
+              "source_specs": {
+                "evidence": "main product title",
+                "processor": "I5-12450HX",
+                "gpu": "RTX 4050",
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 15.6,
+                "refresh_hz": 144
+              },
+              "configuration_match": "source_identity",
+              "source_note": null
+            }
+          ],
+          "lowest_price": null,
+          "lowest_listed_price": 245900,
+          "source_product_ids": [
+            "4bd655380aeb48c3973f092b3c0f174c"
+          ],
+          "comparison_basis": "source_identity",
+          "comparison_notes": [],
+          "match": "possible",
+          "match_notes": [
+            "Incomplete configuration; confirm specifications with the source."
+          ]
+        }
+      ],
+      "coverage_results": [
+        {
+          "id": "4bd655380aeb48c3973f092b3c0f174c",
+          "title": "Lenovo LOQ  Gaming Laptop 2026 - (Intel Core i5 12450HX | RTX 4050 - 6GB | Windows 11 | 16GB RAM | 512 SSD | 15.6\" FHD (1920x1080)144Hz display | 2 Year warranty)",
+          "brand": "Lenovo",
+          "family": "LOQ",
+          "model_number": null,
+          "category": "laptop",
+          "condition": "unknown",
+          "is_demo": false,
+          "specs": {
+            "evidence": "main product title",
+            "summary": null,
+            "processor": "I5-12450HX",
+            "gpu": "RTX 4050",
+            "ram_gb": 16,
+            "memory_layout": null,
+            "storage_gb": 512,
+            "storage_type": "SSD",
+            "display_inches": 15.6,
+            "resolution": null,
+            "refresh_hz": 144,
+            "battery_mah": null,
+            "camera_mp": null,
+            "connection": null,
+            "anc": null,
+            "battery_hours": null,
+            "capacity_mah": null,
+            "output_watts": null,
+            "ports": null,
+            "accessory_type": null,
+            "compatible_with": null,
+            "color": null,
+            "region": null
+          },
+          "offers": [
+            {
+              "id": "c0c457215b6749dca12ed9a72b2e76a2",
+              "retailer": "Nagmani",
+              "source_url": "https://nagmani.com.np/lenovo-loq-gaming-laptop-2026-intel-core-i5-12450hx-rtx-4050-6gb-price-in-nepal",
+              "image_url": null,
+              "price": 245900,
+              "currency": "NPR",
+              "availability": "unknown",
+              "warranty": null,
+              "quality": "incomplete",
+              "checked_at": "2026-11-23T01:01:05.618039Z",
+              "freshness": "recent",
+              "is_demo": false,
+              "product_id": "4bd655380aeb48c3973f092b3c0f174c",
+              "configuration_title": "Lenovo LOQ  Gaming Laptop 2026 - (Intel Core i5 12450HX | RTX 4050 - 6GB | Windows 11 | 16GB RAM | 512 SSD | 15.6\" FHD (1920x1080)144Hz display | 2 Year warranty)",
+              "source_specs": {
+                "evidence": "main product title",
+                "processor": "I5-12450HX",
+                "gpu": "RTX 4050",
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 15.6,
+                "refresh_hz": 144
+              },
+              "configuration_match": "source_identity",
+              "source_note": null
+            }
+          ],
+          "lowest_price": null,
+          "lowest_listed_price": 245900,
+          "source_product_ids": [
+            "4bd655380aeb48c3973f092b3c0f174c"
+          ],
+          "comparison_basis": "source_identity",
+          "comparison_notes": [],
+          "match": "possible",
+          "match_notes": [
+            "Incomplete configuration; confirm specifications with the source."
+          ]
+        }
+      ],
+      "coverage_catalog_pages": 1,
+      "coverage": {
+        "direct_results": 1,
+        "sources_reported": 10,
+        "sources_attempted": [
+          "hukut",
+          "maxell",
+          "itti",
+          "oliz",
+          "bigbyte",
+          "mudita",
+          "nagmani",
+          "neostore",
+          "megatech",
+          "infotechs"
+        ],
+        "fresh_price_sources": [
+          "nagmani"
+        ]
+      }
+    }
+  ],
+  "browser_errors": [],
+  "homepage_api_requests": [],
+  "passed": true,
+  "coverage": {
+    "minimum_retailers_per_query": null,
+    "passed": null
+  }
+}

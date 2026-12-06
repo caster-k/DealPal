@@ -1,0 +1,83 @@
+{
+  "baseline_fifty": {
+    "queries": 50,
+    "with_results": 6,
+    "with_prices": 6,
+    "with_in_stock_prices": 2,
+    "errors": 0
+  },
+  "current_fifty": {
+    "queries": 50,
+    "with_results": 11,
+    "with_prices": 11,
+    "with_in_stock_prices": 7,
+    "errors": 0
+  },
+  "initial_live_pass": {
+    "queries": 50,
+    "with_results": 11,
+    "with_prices": 11,
+    "with_in_stock_prices": 7,
+    "errors": 0
+  },
+  "baseline_five": {
+    "queries": 5,
+    "with_results": 3,
+    "with_prices": 3,
+    "with_in_stock_prices": 1,
+    "errors": 0
+  },
+  "current_five": {
+    "queries": 5,
+    "with_results": 4,
+    "with_prices": 4,
+    "with_in_stock_prices": 2,
+    "errors": 0
+  },
+  "unseen": {
+    "queries": 3,
+    "with_results": 2,
+    "with_prices": 2,
+    "with_in_stock_prices": 2,
+    "errors": 0
+  },
+  "nitro_regression": {
+    "queries": 1,
+    "with_results": 1,
+    "with_prices": 1,
+    "with_in_stock_prices": 1,
+    "errors": 0
+  },
+  "browser_errors": [],
+  "homepage_api_requests": [],
+  "initial_catalog_total": 33,
+  "first_catalog_response_ms": {
+    "median": 88.0,
+    "p95": 97
+  },
+  "final_catalog_response_ms": {
+    "median": 16983.0,
+    "p95": 17466
+  },
+  "sources": {
+    "Hukut": {
+      "unavailable": 50,
+      "imported": 0
+    },
+    "Maxell Computer": {
+      "unavailable": 44,
+      "imported": 11,
+      "completed": 6
+    },
+    "ITTI": {
+      "unavailable": 44,
+      "imported": 7,
+      "completed": 6
+    },
+    "Oliz Store": {
+      "completed": 2,
+      "imported": 18,
+      "unavailable": 48
+    }
+  }
+}

@@ -1,0 +1,23 @@
+npm notice run sastodeals-frontend@0.0.0 test
+npm notice run vitest run
+
+ RUN  v5.1.0 /home/zoroo/Desktop/pbs_class/capstone/project/frontend
+
+
+ Test Files  1 passed (1)
+      Tests  13 passed (13)
+   Start at  20:54:08
+   Duration  1.33s (tests 61%, environment 21%, import 8%, setup 6%, transform 4%, worker 1%)
+
+npm notice run sastodeals-frontend@0.0.0 build
+npm notice run tsc -b && vite build
+vite v8.3.4 building client environment for production...
+transforming...
+✓ 1819 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.63 kB │ gzip:  0.38 kB
+dist/assets/index-CbNZ8zuD.css   16.01 kB │ gzip:  4.12 kB
+dist/assets/index-c_9jhWcO.js   296.47 kB │ gzip: 93.40 kB
+
+✓ built in 190ms

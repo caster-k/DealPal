@@ -1,0 +1,8 @@
+{
+  "checked_at": "2026-11-16T15:03:33.151418+00:00",
+  "target": "http://127.0.0.1:8080",
+  "scope": "Owned application HTTP checks; no valid product lookup or retailer scanning",
+  "checks": [],
+  "error": "Runtime checks unavailable: URLError: <urlopen error [Errno 1] Operation not permitted>",
+  "passed": false
+}

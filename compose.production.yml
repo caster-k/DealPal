@@ -1,0 +1,82 @@
+name: dealpal-production
+x-backend: &backend
+  image: dealpal-backend:${RELEASE_TAG:-local}
+  build:
+    context: .
+    dockerfile: backend/Dockerfile
+  environment: &environment
+    APP_ENV: production
+    DATA_MODE: live
+    DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-dealpal}:${POSTGRES_PASSWORD:?Run scripts/configure_deployment.py}@postgres:5432/${POSTGRES_DB:-dealpal}
+    ADMIN_TOKEN: ${ADMIN_TOKEN:?Run scripts/configure_deployment.py}
+    FRONTEND_ORIGIN: ${FRONTEND_ORIGIN:-http://localhost:8080}
+    SOURCE_CONFIG: /app/docs/sources.json
+    LIVE_SEARCH_WORKERS: ${LIVE_SEARCH_WORKERS:-10}
+  read_only: true
+  tmpfs: [/tmp]
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  init: true
+  logging:
+    driver: json-file
+    options: {max-size: 10m, max-file: "3"}
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-dealpal}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run scripts/configure_deployment.py}
+      POSTGRES_DB: ${POSTGRES_DB:-dealpal}
+    volumes: [postgres_data:/var/lib/postgresql/data]
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U "$$POSTGRES_USER" -d "$$POSTGRES_DB"']
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options: {max-size: 10m, max-file: "3"}
+  migrate:
+    <<: *backend
+    command: [python, -m, app.migrate]
+    depends_on:
+      postgres: {condition: service_healthy}
+    restart: "no"
+  backend:
+    <<: *backend
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health', timeout=5)"]
+      interval: 15s
+      timeout: 6s
+      retries: 5
+      start_period: 20s
+    restart: unless-stopped
+  web:
+    image: dealpal-web:${RELEASE_TAG:-local}
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    ports: ["${BIND_ADDRESS:-127.0.0.1}:${HTTP_PORT:-8080}:8080"]
+    depends_on:
+      backend: {condition: service_healthy}
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    healthcheck:
+      test: [CMD, wget, -q, --spider, http://127.0.0.1:8080/healthz]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options: {max-size: 10m, max-file: "3"}
+volumes:
+  postgres_data:
+    name: ${POSTGRES_VOLUME:-dealpal-production_postgres_data}
+    external: ${POSTGRES_VOLUME_EXTERNAL:-false}
+

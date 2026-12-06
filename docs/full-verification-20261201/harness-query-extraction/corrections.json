@@ -1,0 +1,22 @@
+[
+  {
+    "number": 56,
+    "old_query": "#01",
+    "query": "ASUS TUF F15 i7-13620H RTX 4060 16GB RAM 512GB SSD 15.6 inch 144Hz"
+  },
+  {
+    "number": 57,
+    "old_query": "#02",
+    "query": "ASUS ROG Strix G16 i7-13650HX RTX 4060 16GB RAM 1TB SSD 16 inch 165Hz"
+  },
+  {
+    "number": 61,
+    "old_query": "#13",
+    "query": "Acer Nitro V 16 Ryzen 7 8845HS RTX 4060 16GB RAM 512GB SSD 16 inch 165Hz"
+  },
+  {
+    "number": 64,
+    "old_query": "#17",
+    "query": "HP Victus 16 Ryzen 7 7840HS RTX 4050 16GB RAM 512GB SSD 16.1 inch 144Hz"
+  }
+]

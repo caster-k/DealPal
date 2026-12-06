@@ -1,0 +1,35 @@
+{
+  "checked_at": "2026-11-16T15:13:12.092481+00:00",
+  "query": "powerbank 20000mah",
+  "scope": "Real retailer adapter requests with robots enforcement; no website or database verification",
+  "sources": [
+    {
+      "source": "hukut",
+      "products": [],
+      "errors": [
+        "Retailer lookup unavailable (gaierror); no access restrictions were bypassed."
+      ]
+    },
+    {
+      "source": "maxell",
+      "products": [],
+      "errors": [
+        "Retailer lookup unavailable (gaierror); no access restrictions were bypassed."
+      ]
+    },
+    {
+      "source": "itti",
+      "products": [],
+      "errors": [
+        "Retailer lookup unavailable (gaierror); no access restrictions were bypassed."
+      ]
+    },
+    {
+      "source": "oliz",
+      "products": [],
+      "errors": [
+        "Retailer lookup unavailable (gaierror); no access restrictions were bypassed."
+      ]
+    }
+  ]
+}

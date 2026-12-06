@@ -1,0 +1,573 @@
+{
+  "checked_at": "2026-11-16T15:31:09.706Z",
+  "target": "http://127.0.0.1:8088",
+  "method": "Real Chromium shopper form submission through Nginx/API/PostgreSQL; no mocked responses",
+  "queries": [
+    {
+      "query": "powerbank 20000mah",
+      "lookup": {
+        "status": "completed",
+        "cache_hit": false,
+        "sources": [
+          {
+            "id": "hukut",
+            "name": "Hukut",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No accessible matching product data. The site may block crawling or require an unsupported page format."
+          },
+          {
+            "id": "maxell",
+            "name": "Maxell Computer",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No accessible matching product data. The site may block crawling or require an unsupported page format."
+          },
+          {
+            "id": "itti",
+            "name": "ITTI",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No accessible matching product data. The site may block crawling or require an unsupported page format."
+          },
+          {
+            "id": "oliz",
+            "name": "Oliz Store",
+            "status": "completed",
+            "imported": 1,
+            "message": "Prices checked for this search."
+          }
+        ],
+        "message": "Retailer checks finished. Availability and coverage vary by source."
+      },
+      "http_status": 200,
+      "total": 1,
+      "visible_cards": 1,
+      "has_recent_price": true,
+      "screenshot": "search-1.png",
+      "results": [
+        {
+          "id": "89719dbeddda4015b13ecb2c662fc542",
+          "title": "ADAM elements GRAVITY Pro 20,000 mAh Fast Charging Power Bank",
+          "brand": "ADAM elements",
+          "family": null,
+          "model_number": null,
+          "category": "power_bank",
+          "condition": "unknown",
+          "is_demo": false,
+          "specs": {
+            "summary": "Adam Elements GRAVITY Pro 100W Fast Charging Power Bank The ADAM elements GRAVITY Pro is a high-performance 20,000mAh power bank designed for fast, reliable charging on the go. Featuring a powerful 100W USB-C output, it can charge laptops, ",
+            "processor": null,
+            "gpu": null,
+            "ram_gb": null,
+            "memory_layout": null,
+            "storage_gb": null,
+            "storage_type": null,
+            "display_inches": null,
+            "resolution": null,
+            "refresh_hz": null,
+            "battery_mah": null,
+            "camera_mp": null,
+            "connection": null,
+            "anc": null,
+            "battery_hours": null,
+            "capacity_mah": 20000,
+            "output_watts": 100,
+            "ports": null,
+            "accessory_type": null,
+            "compatible_with": null,
+            "color": null,
+            "region": null
+          },
+          "offers": [
+            {
+              "id": "cde338132a284f72a18258807125ce9a",
+              "retailer": "Oliz Store",
+              "source_url": "https://www.olizstore.com/product/adam-elements-gravity-pro-100w-fast-charging-power-bank",
+              "image_url": null,
+              "price": 13000,
+              "currency": "NPR",
+              "availability": "unknown",
+              "warranty": null,
+              "quality": "incomplete",
+              "checked_at": "2026-11-16T15:31:16.720668Z",
+              "freshness": "recent",
+              "is_demo": false,
+              "product_id": "89719dbeddda4015b13ecb2c662fc542",
+              "configuration_title": "ADAM elements GRAVITY Pro 20,000 mAh Fast Charging Power Bank",
+              "source_specs": {
+                "summary": "Adam Elements GRAVITY Pro 100W Fast Charging Power Bank The ADAM elements GRAVITY Pro is a high-performance 20,000mAh power bank designed for fast, reliable charging on the go. Featuring a powerful 100W USB-C output, it can charge laptops, ",
+                "capacity_mah": 20000,
+                "output_watts": 100
+              },
+              "configuration_match": "source_identity",
+              "source_note": null
+            }
+          ],
+          "lowest_price": null,
+          "lowest_listed_price": 13000,
+          "source_product_ids": [
+            "89719dbeddda4015b13ecb2c662fc542"
+          ],
+          "comparison_basis": "source_identity",
+          "comparison_notes": [],
+          "match": "possible",
+          "match_notes": [
+            "Incomplete configuration; confirm specifications with the source."
+          ]
+        }
+      ]
+    },
+    {
+      "query": "Lenovo LOQ",
+      "lookup": {
+        "status": "completed",
+        "cache_hit": false,
+        "sources": [
+          {
+            "id": "hukut",
+            "name": "Hukut",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No accessible matching product data. The site may block crawling or require an unsupported page format."
+          },
+          {
+            "id": "maxell",
+            "name": "Maxell Computer",
+            "status": "partial",
+            "imported": 3,
+            "message": "Some pages could not be checked."
+          },
+          {
+            "id": "itti",
+            "name": "ITTI",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No accessible matching product data. The site may block crawling or require an unsupported page format."
+          },
+          {
+            "id": "oliz",
+            "name": "Oliz Store",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No accessible matching product data. The site may block crawling or require an unsupported page format."
+          }
+        ],
+        "message": "Retailer checks finished. Availability and coverage vary by source."
+      },
+      "http_status": 200,
+      "total": 3,
+      "visible_cards": 3,
+      "has_recent_price": true,
+      "screenshot": "search-2.png",
+      "results": [
+        {
+          "id": "5b50c52df8dc48acb74e085ae7f45fd8",
+          "title": "Lenovo LOQ 15ARP9 ( Ryzen 5 (7235HS) | 16GB RAM | 512GB SSD | 6GB RTX 4050 Graphics | 15.6\" FHD Display | Luna Grey | Gaming Laptop | 1 Year Warranty )",
+          "brand": "Lenovo",
+          "family": "LOQ 15",
+          "model_number": null,
+          "category": "laptop",
+          "condition": "new",
+          "is_demo": false,
+          "specs": {
+            "summary": "Buy Lenovo LOQ 15ARP9 by Lenovo Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Computer.",
+            "processor": null,
+            "gpu": "RTX 4050",
+            "ram_gb": 16,
+            "memory_layout": null,
+            "storage_gb": 512,
+            "storage_type": "SSD",
+            "display_inches": 15.6,
+            "resolution": null,
+            "refresh_hz": null,
+            "battery_mah": null,
+            "camera_mp": null,
+            "connection": null,
+            "anc": null,
+            "battery_hours": null,
+            "capacity_mah": null,
+            "output_watts": null,
+            "ports": null,
+            "accessory_type": null,
+            "compatible_with": null,
+            "color": null,
+            "region": null
+          },
+          "offers": [
+            {
+              "id": "80638492c15e42ff902df942070cf540",
+              "retailer": "Maxell Computer",
+              "source_url": "https://www.maxell.com.np/product/lenovo-loq-15arp9-ryzen-5-7235hs-16gb-ram-512gb-ssd-6gb-rtx-4050-graphics-156-fhd-display-luna-grey-gaming-laptop-1-year-warranty",
+              "image_url": null,
+              "price": 165000,
+              "currency": "NPR",
+              "availability": "in_stock",
+              "warranty": null,
+              "quality": "incomplete",
+              "checked_at": "2026-11-16T15:31:38.340325Z",
+              "freshness": "recent",
+              "is_demo": false,
+              "product_id": "5b50c52df8dc48acb74e085ae7f45fd8",
+              "configuration_title": "Lenovo LOQ 15ARP9 ( Ryzen 5 (7235HS) | 16GB RAM | 512GB SSD | 6GB RTX 4050 Graphics | 15.6\" FHD Display | Luna Grey | Gaming Laptop | 1 Year Warranty )",
+              "source_specs": {
+                "summary": "Buy Lenovo LOQ 15ARP9 by Lenovo Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Computer.",
+                "gpu": "RTX 4050",
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 15.6
+              },
+              "configuration_match": "source_identity",
+              "source_note": null
+            }
+          ],
+          "lowest_price": 165000,
+          "lowest_listed_price": 165000,
+          "source_product_ids": [
+            "5b50c52df8dc48acb74e085ae7f45fd8"
+          ],
+          "comparison_basis": "source_identity",
+          "comparison_notes": [],
+          "match": "possible",
+          "match_notes": [
+            "Incomplete configuration; confirm specifications with the source."
+          ]
+        },
+        {
+          "id": "440d6f3782264b6a9952de049f3fa18c",
+          "title": "Lenovo LOQ 15IRX9 (13th Generation Intel Core i7 13650HX Processor | 16GB RAM | 512GB SSD | NVIDIA GeForce RTX 4050 6GB Graphics | 15.6\" FHD (1920 x 1080) 144Hz 100% sRGB IPS Display | 1 Year Warranty)",
+          "brand": "Lenovo",
+          "family": "LOQ 15",
+          "model_number": null,
+          "category": "laptop",
+          "condition": "new",
+          "is_demo": false,
+          "specs": {
+            "summary": "Buy Lenovo LOQ 15IRX9 by Lenovo Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Computer.",
+            "processor": null,
+            "gpu": "RTX 4050",
+            "ram_gb": 16,
+            "memory_layout": null,
+            "storage_gb": 512,
+            "storage_type": "SSD",
+            "display_inches": 15.6,
+            "resolution": null,
+            "refresh_hz": 144,
+            "battery_mah": null,
+            "camera_mp": null,
+            "connection": null,
+            "anc": null,
+            "battery_hours": null,
+            "capacity_mah": null,
+            "output_watts": null,
+            "ports": null,
+            "accessory_type": null,
+            "compatible_with": null,
+            "color": null,
+            "region": null
+          },
+          "offers": [
+            {
+              "id": "6bd1e8683c634d12a5280f3e95a3ab7f",
+              "retailer": "Maxell Computer",
+              "source_url": "https://www.maxell.com.np/product/lenovo-loq-15irx9-13th-generation-intel-core-i7-13650hx-processor-16gb-ram-512gb-ssd-nvidia-geforce-rtx-4050-6gb-graphics-156-fhd-1920-x-1080-144hz-100-srgb-ips-display-1-year-warranty",
+              "image_url": null,
+              "price": 198000,
+              "currency": "NPR",
+              "availability": "in_stock",
+              "warranty": null,
+              "quality": "incomplete",
+              "checked_at": "2026-11-16T15:31:40.660072Z",
+              "freshness": "recent",
+              "is_demo": false,
+              "product_id": "440d6f3782264b6a9952de049f3fa18c",
+              "configuration_title": "Lenovo LOQ 15IRX9 (13th Generation Intel Core i7 13650HX Processor | 16GB RAM | 512GB SSD | NVIDIA GeForce RTX 4050 6GB Graphics | 15.6\" FHD (1920 x 1080) 144Hz 100% sRGB IPS Display | 1 Year Warranty)",
+              "source_specs": {
+                "summary": "Buy Lenovo LOQ 15IRX9 by Lenovo Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Computer.",
+                "gpu": "RTX 4050",
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 15.6,
+                "refresh_hz": 144
+              },
+              "configuration_match": "source_identity",
+              "source_note": null
+            }
+          ],
+          "lowest_price": 198000,
+          "lowest_listed_price": 198000,
+          "source_product_ids": [
+            "440d6f3782264b6a9952de049f3fa18c"
+          ],
+          "comparison_basis": "source_identity",
+          "comparison_notes": [],
+          "match": "possible",
+          "match_notes": [
+            "Incomplete configuration; confirm specifications with the source."
+          ]
+        },
+        {
+          "id": "9787a3fd041b449f9c90bac56c8d84f2",
+          "title": "Lenovo LOQ Gaming Laptop 2025 – Intel Core i7-13650HX, 16GB RAM, 512GB SSD, RTX 5050 8GB",
+          "brand": "Lenovo",
+          "family": "LOQ",
+          "model_number": null,
+          "category": "laptop",
+          "condition": "new",
+          "is_demo": false,
+          "specs": {
+            "summary": "Buy Lenovo LOQ Gaming Laptop 2025 – Intel Core i7-13650HX, 16GB RAM, 512GB SSD, RTX 5050 8GB in Lenovo LOQ. Lenovo LOQ Gaming Laptop 2025 Specifications &..",
+            "processor": "I7-13650HX",
+            "gpu": "RTX 5050",
+            "ram_gb": 16,
+            "memory_layout": null,
+            "storage_gb": 512,
+            "storage_type": "SSD",
+            "display_inches": null,
+            "resolution": null,
+            "refresh_hz": null,
+            "battery_mah": null,
+            "camera_mp": null,
+            "connection": null,
+            "anc": null,
+            "battery_hours": null,
+            "capacity_mah": null,
+            "output_watts": null,
+            "ports": null,
+            "accessory_type": null,
+            "compatible_with": null,
+            "color": null,
+            "region": null
+          },
+          "offers": [
+            {
+              "id": "9f5066a804824d48ac383d1bad33069b",
+              "retailer": "Maxell Computer",
+              "source_url": "https://www.maxell.com.np/product/lenovo-loq-gaming-laptop-2025-intel-core-i7-13650hx-16gb-ram-512gb-ssd-rtx-5050-8gb",
+              "image_url": null,
+              "price": 218000,
+              "currency": "NPR",
+              "availability": "in_stock",
+              "warranty": null,
+              "quality": "incomplete",
+              "checked_at": "2026-11-16T15:31:36.339031Z",
+              "freshness": "recent",
+              "is_demo": false,
+              "product_id": "9787a3fd041b449f9c90bac56c8d84f2",
+              "configuration_title": "Lenovo LOQ Gaming Laptop 2025 – Intel Core i7-13650HX, 16GB RAM, 512GB SSD, RTX 5050 8GB",
+              "source_specs": {
+                "summary": "Buy Lenovo LOQ Gaming Laptop 2025 – Intel Core i7-13650HX, 16GB RAM, 512GB SSD, RTX 5050 8GB in Lenovo LOQ. Lenovo LOQ Gaming Laptop 2025 Specifications &..",
+                "processor": "I7-13650HX",
+                "gpu": "RTX 5050",
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "storage_type": "SSD"
+              },
+              "configuration_match": "source_identity",
+              "source_note": null
+            }
+          ],
+          "lowest_price": 218000,
+          "lowest_listed_price": 218000,
+          "source_product_ids": [
+            "9787a3fd041b449f9c90bac56c8d84f2"
+          ],
+          "comparison_basis": "source_identity",
+          "comparison_notes": [],
+          "match": "possible",
+          "match_notes": [
+            "Incomplete configuration; confirm specifications with the source."
+          ]
+        }
+      ]
+    },
+    {
+      "query": "powerbank 5000mah",
+      "lookup": {
+        "status": "completed",
+        "cache_hit": false,
+        "sources": [
+          {
+            "id": "hukut",
+            "name": "Hukut",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No accessible matching product data. The site may block crawling or require an unsupported page format."
+          },
+          {
+            "id": "maxell",
+            "name": "Maxell Computer",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No accessible matching product data. The site may block crawling or require an unsupported page format."
+          },
+          {
+            "id": "itti",
+            "name": "ITTI",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No accessible matching product data. The site may block crawling or require an unsupported page format."
+          },
+          {
+            "id": "oliz",
+            "name": "Oliz Store",
+            "status": "completed",
+            "imported": 2,
+            "message": "Prices checked for this search."
+          }
+        ],
+        "message": "Retailer checks finished. Availability and coverage vary by source."
+      },
+      "http_status": 200,
+      "total": 2,
+      "visible_cards": 2,
+      "has_recent_price": true,
+      "screenshot": "search-3.png",
+      "results": [
+        {
+          "id": "6816b6023b12493a9499f0a40ae996c4",
+          "title": "Anker PowerCore 5000 mAh Portable Power Bank",
+          "brand": "Anker",
+          "family": null,
+          "model_number": null,
+          "category": "power_bank",
+          "condition": "unknown",
+          "is_demo": false,
+          "specs": {
+            "summary": "Anker PowerCore 5000 Portable Power Bank The Anker PowerCore 5000 is an ultra-compact portable power bank designed to provide reliable backup power for smartphones, earbuds, and other USB-powered devices. Featuring Anker's exclusive PowerIQ",
+            "processor": null,
+            "gpu": null,
+            "ram_gb": null,
+            "memory_layout": null,
+            "storage_gb": null,
+            "storage_type": null,
+            "display_inches": null,
+            "resolution": null,
+            "refresh_hz": null,
+            "battery_mah": null,
+            "camera_mp": null,
+            "connection": null,
+            "anc": null,
+            "battery_hours": null,
+            "capacity_mah": 5000,
+            "output_watts": null,
+            "ports": null,
+            "accessory_type": null,
+            "compatible_with": null,
+            "color": null,
+            "region": null
+          },
+          "offers": [
+            {
+              "id": "baf486139e1246a1b6563cc09145605f",
+              "retailer": "Oliz Store",
+              "source_url": "https://www.olizstore.com/product/anker-powercore-5000-portable-power-bank",
+              "image_url": null,
+              "price": 2500,
+              "currency": "NPR",
+              "availability": "in_stock",
+              "warranty": null,
+              "quality": "incomplete",
+              "checked_at": "2026-11-16T15:32:05.147511Z",
+              "freshness": "recent",
+              "is_demo": false,
+              "product_id": "6816b6023b12493a9499f0a40ae996c4",
+              "configuration_title": "Anker PowerCore 5000 mAh Portable Power Bank",
+              "source_specs": {
+                "summary": "Anker PowerCore 5000 Portable Power Bank The Anker PowerCore 5000 is an ultra-compact portable power bank designed to provide reliable backup power for smartphones, earbuds, and other USB-powered devices. Featuring Anker's exclusive PowerIQ",
+                "capacity_mah": 5000
+              },
+              "configuration_match": "source_identity",
+              "source_note": null
+            }
+          ],
+          "lowest_price": 2500,
+          "lowest_listed_price": 2500,
+          "source_product_ids": [
+            "6816b6023b12493a9499f0a40ae996c4"
+          ],
+          "comparison_basis": "source_identity",
+          "comparison_notes": [],
+          "match": "possible",
+          "match_notes": [
+            "Incomplete configuration; confirm specifications with the source."
+          ]
+        },
+        {
+          "id": "1bb3c93968314dd1ae563b3f8e005c6c",
+          "title": "ADAM elements VIONTA B5 5000 mAh Solid-State Power Bank with Foldable Stand",
+          "brand": "ADAM elements",
+          "family": null,
+          "model_number": null,
+          "category": "power_bank",
+          "condition": "unknown",
+          "is_demo": false,
+          "specs": {
+            "summary": "ADAM elements VIONTA B5 Solid-State Power Bank with Foldable Stand 5000mAh Black The ADAM elements VIONTA B5 is a compact solid-state magnetic power bank designed for safer and more stable everyday charging. Featuring a foldable and rotatab",
+            "processor": null,
+            "gpu": null,
+            "ram_gb": null,
+            "memory_layout": null,
+            "storage_gb": null,
+            "storage_type": null,
+            "display_inches": null,
+            "resolution": null,
+            "refresh_hz": null,
+            "battery_mah": null,
+            "camera_mp": null,
+            "connection": null,
+            "anc": null,
+            "battery_hours": null,
+            "capacity_mah": 5000,
+            "output_watts": null,
+            "ports": null,
+            "accessory_type": null,
+            "compatible_with": null,
+            "color": null,
+            "region": null
+          },
+          "offers": [
+            {
+              "id": "1d1adaa94bdc40879e628ae9ef6f6fd2",
+              "retailer": "Oliz Store",
+              "source_url": "https://www.olizstore.com/product/adam-elements-vionta-b5-5000-mah-solid-state-power-bank-with-foldable-stand",
+              "image_url": null,
+              "price": 7100,
+              "currency": "NPR",
+              "availability": "in_stock",
+              "warranty": null,
+              "quality": "incomplete",
+              "checked_at": "2026-11-16T15:32:07.154929Z",
+              "freshness": "recent",
+              "is_demo": false,
+              "product_id": "1bb3c93968314dd1ae563b3f8e005c6c",
+              "configuration_title": "ADAM elements VIONTA B5 5000 mAh Solid-State Power Bank with Foldable Stand",
+              "source_specs": {
+                "summary": "ADAM elements VIONTA B5 Solid-State Power Bank with Foldable Stand 5000mAh Black The ADAM elements VIONTA B5 is a compact solid-state magnetic power bank designed for safer and more stable everyday charging. Featuring a foldable and rotatab",
+                "capacity_mah": 5000
+              },
+              "configuration_match": "source_identity",
+              "source_note": null
+            }
+          ],
+          "lowest_price": 7100,
+          "lowest_listed_price": 7100,
+          "source_product_ids": [
+            "1bb3c93968314dd1ae563b3f8e005c6c"
+          ],
+          "comparison_basis": "source_identity",
+          "comparison_notes": [],
+          "match": "possible",
+          "match_notes": [
+            "Incomplete configuration; confirm specifications with the source."
+          ]
+        }
+      ]
+    }
+  ],
+  "browser_errors": [],
+  "homepage_api_requests": [],
+  "passed": true
+}

@@ -1,0 +1,2695 @@
+[
+  {
+    "id": "c52d6e040b1e59a393d373dd9cdbcaa8",
+    "source": "infotechs",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:58:20.097966+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "fetch",
+        "url": "https://infotechsnepal.com.np/?s=MSI+cyborg+15",
+        "code": "HTTPStatusError",
+        "http_status": 503,
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      }
+    ]
+  },
+  {
+    "id": "94fd0e63ee4d5a01911b1022cdce8809",
+    "source": "megatech",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:58:20.096044+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      }
+    ]
+  },
+  {
+    "id": "94052beaa73b5090a3c3770897eac684",
+    "source": "neostore",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:58:20.094194+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "parse",
+        "url": "https://www.neostore.com.np/product/asus-rog-strix-scar-15-g533zw-hf144w---i9-12900h-16gb-1tb-ssd-rtx-3070ti-8gb-gddr6-fhd",
+        "code": "currency_unverified",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      },
+      {
+        "stage": "budget",
+        "url": "https://www.neostore.com.np/product-category/msi-laptops",
+        "code": "time_budget",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      }
+    ]
+  },
+  {
+    "id": "8b824f711f285e10a85b554de0567d0f",
+    "source": "nagmani",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:58:20.092050+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://nagmani.com.np/asus-vivobook-go-e1504-ryzen-5-40-15-fhd-display-8gb-256gb-ssd-fingerprint-windows-11-price-in-nepal",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://nagmani.com.np/lenovo-loq-gaming-laptop-2026-amd-ryzen-7-250-rtx-5060-8gb-win-11-16gb-ram-512gb-gen4-ssd-15-3-wuxga-1920x1200-165hz-display-2-year-warranty",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://nagmani.com.np/lenovo-loq-15-gaming-laptop-2026-intel-core-i5-12450hx-rtx-3050-6gb-price-in-nepal",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://nagmani.com.np/lenovo-loq-15gaming-laptop-2026-intel-core-i7-rtx 3050-6gb-lenovo-loq-gaming-laptop-in-nepal",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://nagmani.com.np/lenovo-loq-15-loq-gaming-laptop-intel-core-i5-13450hx-rtx-3050-16gb-ram-512-price-in-nepal",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://nagmani.com.np/asus-vivobook-15-x1504va-14th-gen-core-5-120u-price-in-nepal",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      },
+      {
+        "stage": "discovery",
+        "code": "model_mismatch",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      }
+    ]
+  },
+  {
+    "id": "e78eaa8a8b3656de9c0e52b6fc8f7686",
+    "source": "mudita",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:58:20.088867+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "robots",
+        "code": "robots_denied",
+        "url": "https://mudita.com.np/catalogsearch/result/?q=MSI+cyborg+15",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://mudita.com.np/msi-cyborg-15-av13vf-price-in-nepal.html",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://mudita.com.np/msi-cyborg-15-ai-a1vfk-intel-price-nepal.html",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      },
+      {
+        "stage": "budget",
+        "url": "https://mudita.com.np/laptops-nepal/by-brand/buy-msi-laptops.html",
+        "code": "time_budget",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      }
+    ]
+  },
+  {
+    "id": "f1f075f086f0521ea8dc67c2e772c170",
+    "source": "bigbyte",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:58:20.082149+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://bigbyte.com.np/lenovo-loq-ryzen-7-laptop/",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      },
+      {
+        "stage": "parse",
+        "url": "https://bigbyte.com.np/lenovo-legion-5i-intel-core-i9-gaming-laptop/",
+        "code": "unsupported_format",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      },
+      {
+        "stage": "parse",
+        "url": "https://bigbyte.com.np/lenovo-legion-gaming-laptop-ryzen-ai-7-350-rtx-5070/",
+        "code": "unsupported_format",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      },
+      {
+        "stage": "parse",
+        "url": "https://bigbyte.com.np/lenovo-loq-15-gaming-laptop-intel-core-i5-rtx-5050/",
+        "code": "unsupported_format",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://bigbyte.com.np/msi-x870e-gaming-plus-wi-fi/",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      }
+    ]
+  },
+  {
+    "id": "68374a2bacf35bc0951d9259018b956b",
+    "source": "oliz",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:58:20.080876+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      }
+    ]
+  },
+  {
+    "id": "7777f06827805d248cd2f6a5c653f53a",
+    "source": "itti",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:58:20.079595+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "parse",
+        "url": "https://itti.com.np/product/msi-cyborg-15-ai-a1vfk-price-nepal",
+        "code": "identity_mismatch",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      },
+      {
+        "stage": "parse",
+        "url": "https://itti.com.np/product/msi-cyborg-15-ai-a1vek-price-nepal",
+        "code": "identity_mismatch",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      },
+      {
+        "stage": "parse",
+        "url": "https://itti.com.np/product/msi-cyborg-15-a13vfk-price-nepal",
+        "code": "identity_mismatch",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      }
+    ]
+  },
+  {
+    "id": "a9ac7c9da6675c4bbc663a68752c83db",
+    "source": "maxell",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:58:20.078338+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.maxell.com.np/product/lenovo-ideapad-5-2-in-1-15iph11-laptop-intel-core-ultra-5-322-16gb-ram-512gb-ssd-153-inch-touchscreen",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.maxell.com.np/product/hp-victus-15-2025-amd-ryzen-5-8645hs-gaming-laptop-16gb-ram-512gb-ssd-rtx-4050-6gb",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.maxell.com.np/product/asus-vivobook-15-x1504va-intel-core-7-150u-156-inch-full-hd-laptop",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.maxell.com.np/product/acer-aspire-lite-15-al15-72p-intel-core-i5-13420h-16gb-ram-512gb-ssd-156-inch-full-hd-laptop",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.maxell.com.np/product/lenovo-ideapad-5-2-in-1-15iph11-intel-core-ultra-5-322-16gb-ram-512gb-ssd-153-inch-touchscreen-laptop",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.maxell.com.np/product/acer-nitro-v-15-anv15-41-amd-ryzen-7-7735hs-processor-16gb-ram-512gb-ssd-nvidia-geforce-rtx-3050-6gb-graphics-card-156-fhd-1920-x-1080-ips-144hz-display-obsidian-black",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      },
+      {
+        "stage": "discovery",
+        "code": "model_mismatch",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      }
+    ]
+  },
+  {
+    "id": "a0704387a90f5064b11fe7e5412c5c3d",
+    "source": "hukut",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:58:20.075657+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "60b26b5b9bed4eff89b2b474b507a1be"
+      }
+    ]
+  },
+  {
+    "id": "18d9f7280fb352a4a084a88721e93c22",
+    "source": "infotechs",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:57:21.479296+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://infotechsnepal.com.np/product/lenovo-legion-5-15irx10-intel-core-i7-13th-gen-13650hx-processor-16gb-ram-1tb-ssd-15-inch/",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "parse",
+        "url": "https://infotechsnepal.com.np/laptops/lenovo/legion-series/",
+        "code": "unsupported_format",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "budget",
+        "url": "https://infotechsnepal.com.np/?s=Lenovo+legion+5",
+        "code": "time_budget",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      }
+    ]
+  },
+  {
+    "id": "23b14b93d3c556e6a14ffd42e4ae136c",
+    "source": "megatech",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:57:21.465885+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/lenovo-legion-r27qc-30-price-in-nepal/",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/lenovo-legion-27u-10-price-in-nepal/",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/lenovo-legion-pro-32ud-10-price-in-nepal/",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/lenovo-legion-r32qc-30-monitor-180hz-refresh-rate/",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/lenovo-legion-24-10-fhd-gaming-monitor-price-nepal/",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/lenovo-ideacentre-aio-ultra-5-226v-16gb-lpddr5x-8533-ram-512gb-ssd-27-fhd-ips-display/",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "discovery",
+        "code": "model_mismatch",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      }
+    ]
+  },
+  {
+    "id": "207589ce236b5f73ae4c616799907ecf",
+    "source": "neostore",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:57:21.464086+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "parse",
+        "url": "https://www.neostore.com.np/product/lenovo-legion-5-15irx10-13th-gen-intel-core-i7-13650hx-16gb-ram-1tb-ssd-storage-15-3-inch-100-srgb-165hz-ips-display-rtx-5050-8gb-wi-fi-6-bt-5-2-bklt-keyboard-",
+        "code": "currency_unverified",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "budget",
+        "url": "https://www.neostore.com.np/product-category/lenovo-laptop",
+        "code": "time_budget",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      }
+    ]
+  },
+  {
+    "id": "034a17fec10757908fe40246023c700c",
+    "source": "nagmani",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:57:21.462837+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://nagmani.com.np/lenovo-legion-5i-gaming-laptop-2026-intel-core-ultra-9-275hx--rtx-5070-8gb-price-in-nepal",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://nagmani.com.np/lenovo-legion-pro-7i-gaming-laptop-2026-intel-core-ultra-9-275hx-rtx-5080-windows-11-32gb-ram-1tb-ssd-price-in-nepal",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://nagmani.com.np/lenovo-laptop-legion-5-gaming-laptop-intel-core-i9-14900hx-rtx-5070-32gb-1tb-ssd-price-in-nepal",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://nagmani.com.np/lenovo-legion-pro-5-gaming-laptop-2026-core-ultra-9-275hx-rtx-5060-32gb-1tb-price-in-nepal",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://nagmani.com.np/lenovo-legion-5-gaming-laptop-2026-ryzen-7-260-rtx-5060-16gb-ram-512gb-ssd-price-in-nepal",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://nagmani.com.np/lenovo-legion-pro-5-gaming-laptop-2026-amd-ryzen-9-9955hx-rtx-5070-price-in-nepal",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "discovery",
+        "code": "model_mismatch",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      }
+    ]
+  },
+  {
+    "id": "1ba3d5fbcaef5147a78af5cbe9ebbb2f",
+    "source": "mudita",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:57:21.461741+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://mudita.com.np/lenovo-legion-5-15irx10-i7-rtx-5050.html",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://mudita.com.np/lenovo-legion-5-15irx10-i7-13650hx-rtx-5050.html",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "budget",
+        "url": "https://mudita.com.np/lenovo-legion-pro-5-16afr10-r9-9955hx-rtx-5060.html",
+        "code": "time_budget",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      }
+    ]
+  },
+  {
+    "id": "4c6be48db4715ad3834bb9b96f12cfb8",
+    "source": "bigbyte",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:57:21.457023+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "parse",
+        "url": "https://bigbyte.com.np/lenovo-legion-pro-5-gen-10-gaming-laptop/",
+        "code": "unsupported_format",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "parse",
+        "url": "https://bigbyte.com.np/lenovo-legion-5i-intel-core-i9-gaming-laptop/",
+        "code": "unsupported_format",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "parse",
+        "url": "https://bigbyte.com.np/lenovo-legion-gaming-laptop-ryzen-ai-7-350-rtx-5070/",
+        "code": "unsupported_format",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://bigbyte.com.np/lenovo-legion-5-amd-ryzen-5-5600h-rtx-3050ti/",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://bigbyte.com.np/lenovo-legion-5-with-rtx-2060-6g/",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://bigbyte.com.np/legion-5-gaming-laptop-amd-ryzen-5-4600h/",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      }
+    ]
+  },
+  {
+    "id": "f20cd21c51ec5052bdd81ca8ea64c561",
+    "source": "oliz",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:57:21.455535+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      }
+    ]
+  },
+  {
+    "id": "65c84a66a90659af9078222fb7d54ba3",
+    "source": "itti",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:57:21.454231+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://itti.com.np/product/lenovo-legion-5-2026-ryzen-ai-9-465-rtx-5060-price-nepal",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://itti.com.np/product/lenovo-legion-5-15irx10-gaming-laptop-intel-core-i9-14900hx-rtx-5070-8gb-16gb-ram-1tb-ssd-151-wqxga-oled-165hz-windows-11-home-eclipse-black",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "discovery",
+        "code": "model_mismatch",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      }
+    ]
+  },
+  {
+    "id": "c237134bf0ff54b2b0a04de129110136",
+    "source": "maxell",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:57:21.452857+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://www.maxell.com.np/product/lenovo-legion-5-15irx10-gaming-laptop-intel-core-i9-14900hx-16gb-ram-1tb-ssd-rtx-5070-8gb",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.maxell.com.np/product/lenovo-legion-5i-16iax10-2025-core-ultra-9-275hx-rtx-5060-8gb-32gb-ddr5-1tb-ssd-16-wqxga-240hz-ips-gaming-laptop",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://www.maxell.com.np/product/lenovo-legion-5-15iax10-2025-core-ultra-7-255hx-rtx-5060-8gb-16gb-ddr5-1tb-ssd-151-wqxga-165hz-oled-gaming-laptop",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.maxell.com.np/product/lenovo-legion-7i-16iax10-intel-core-ultra-7-255hx-series-2-processor-nvidia-rtx-5060-8gb-graphics-card-32gb-ram-1tb-ssd-storage-16-25k-2560-x-1600-100-dci-p3-165hz-oled-display-per-key-rgb-keyboard-wi-fi-7-bt-54-1-year-warrant",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://www.maxell.com.np/product/lenovo-legion-pro-5-16afr10-2025-ryzen-9-9955hx-rtx-5060-8gb-16gb-ddr5-1tb-ssd-16-wqxga-165hz-oled-gaming-laptop",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://www.maxell.com.np/product/lenovo-legion-pro-5-16iax10-intel-core-ultra-7-255hx-rtx-5070-8gb-gddr7-115w-graphics-32gb-ddr5-ram-1tb-nvme-gen4-ssd-16-wqxga-25601600-oled-165hz-display-windows-11-home-eclipse-black",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      },
+      {
+        "stage": "discovery",
+        "code": "model_mismatch",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      }
+    ]
+  },
+  {
+    "id": "151d37f0eb055e16807e38ae2024ff85",
+    "source": "hukut",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:57:21.451710+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "f2b5a2fe99934b01a1aa1bbf25ef4ac3"
+      }
+    ]
+  },
+  {
+    "id": "68b543659529509b9a299a1f7ce89ec7",
+    "source": "infotechs",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:56:23.204232+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://infotechsnepal.com.np/product/acer-nitro-v15-gaming-intel-core-5-210h-series-2-processor-16gb-ram-512gb-ssd-15-6-inch/",
+        "lookup_id": "c51332b3b0a64f6983203a70e4c60c8e"
+      },
+      {
+        "stage": "budget",
+        "url": "https://infotechsnepal.com.np/?s=Acer+NITRO+V+15",
+        "code": "time_budget",
+        "lookup_id": "c51332b3b0a64f6983203a70e4c60c8e"
+      }
+    ]
+  },
+  {
+    "id": "a7c85f3618355807b40e60d0eb25b5c4",
+    "source": "megatech",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:56:23.198404+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "c51332b3b0a64f6983203a70e4c60c8e"
+      }
+    ]
+  },
+  {
+    "id": "991d807775df587ba434a306a7f48adc",
+    "source": "neostore",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:56:23.191506+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "parse",
+        "url": "https://www.neostore.com.np/product/asus-rog-strix-scar-15-g533zw-hf144w---i9-12900h-16gb-1tb-ssd-rtx-3070ti-8gb-gddr6-fhd",
+        "code": "currency_unverified",
+        "lookup_id": "c51332b3b0a64f6983203a70e4c60c8e"
+      },
+      {
+        "stage": "budget",
+        "url": "https://www.neostore.com.np/product/acer-aspire-lite-15-amd-ryzen-5-7430u-16gb-ram-512gb-ssd-amd-radeon-graphics-non-backlit-keyboard-15-6-inch-fhd-display",
+        "code": "time_budget",
+        "lookup_id": "c51332b3b0a64f6983203a70e4c60c8e"
+      }
+    ]
+  },
+  {
+    "id": "5460ba03660f54a3b5031572bdd4ecbd",
+    "source": "nagmani",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:56:23.189867+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://nagmani.com.np/asus-vivobook-go-e1504-ryzen-5-40-15-fhd-display-8gb-256gb-ssd-fingerprint-windows-11-price-in-nepal",
+        "lookup_id": "c51332b3b0a64f6983203a70e4c60c8e"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://nagmani.com.np/lenovo-loq-gaming-laptop-2026-amd-ryzen-7-250-rtx-5060-8gb-win-11-16gb-ram-512gb-gen4-ssd-15-3-wuxga-1920x1200-165hz-display-2-year-warranty",
+        "lookup_id": "c51332b3b0a64f6983203a70e4c60c8e"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://nagmani.com.np/lenovo-loq-15-gaming-laptop-2026-intel-core-i5-12450hx-rtx-3050-6gb-price-in-nepal",
+        "lookup_id": "c51332b3b0a64f6983203a70e4c60c8e"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://nagmani.com.np/lenovo-loq-15gaming-laptop-2026-intel-core-i7-rtx 3050-6gb-lenovo-loq-gaming-laptop-in-nepal",
+        "lookup_id": "c51332b3b0a64f6983203a70e4c60c8e"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://nagmani.com.np/lenovo-loq-15-loq-gaming-laptop-intel-core-i5-13450hx-rtx-3050-16gb-ram-512-price-in-nepal",
+        "lookup_id": "c51332b3b0a64f6983203a70e4c60c8e"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://nagmani.com.np/asus-vivobook-15-x1504va-14th-gen-core-5-120u-price-in-nepal",
+        "lookup_id": "c51332b3b0a64f6983203a70e4c60c8e"
+      },
+      {
+        "stage": "discovery",
+        "code": "model_mismatch",
+        "lookup_id": "c51332b3b0a64f6983203a70e4c60c8e"
+      }
+    ]
+  },
+  {
+    "id": "1dbaab3ff09c54f3ac5fe2b6d3d54907",
+    "source": "mudita",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:56:23.187772+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://mudita.com.np/acer-nitro-v-15-i7-4050-price-in-nepal.html",
+        "lookup_id": "c51332b3b0a64f6983203a70e4c60c8e"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://mudita.com.np/acer-nitro-v15-core-7-240h-rtx-5050.html",
+        "lookup_id": "c51332b3b0a64f6983203a70e4c60c8e"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://mudita.com.np/acer-nitro-v15-core-5-210h-rtx-5050-price.html",
+        "lookup_id": "c51332b3b0a64f6983203a70e4c60c8e"
+      },
+      {
+        "stage": "robots",
+        "code": "robots_denied",
+        "url": "https://mudita.com.np/catalogsearch/result/?q=Acer+NITRO+V+15",
+        "lookup_id": "c51332b3b0a64f6983203a70e4c60c8e"
+      },
+      {
+        "stage": "budget",
+        "url": "https://mudita.com.np/laptops-nepal/by-brand/acer-laptops-nepal/nitro-series-in-nepal.html",
+        "code": "time_budget",
+        "lookup_id": "c51332b3b0a64f6983203a70e4c60c8e"
+      }
+    ]
+  },
+  {
+    "id": "520ff86099755af4bb6371e1bad39ed3",
+    "source": "bigbyte",
+    "status": "completed",
+    "started_at": "2026-11-23T00:56:23.186226+00:00",
+    "imported": 2,
+    "errors": []
+  },
+  {
+    "id": "95dc39abeb1c5e249fb7a1d80758289d",
+    "source": "oliz",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:56:23.185030+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "c51332b3b0a64f6983203a70e4c60c8e"
+      }
+    ]
+  },
+  {
+    "id": "b77dcf25c5b658be820e4b200502ebdd",
+    "source": "itti",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:56:23.183703+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "unsupported_page_type",
+        "lookup_id": "c51332b3b0a64f6983203a70e4c60c8e"
+      }
+    ]
+  },
+  {
+    "id": "0db3879561265d89a86e5ba8d1d1d4f2",
+    "source": "maxell",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:56:23.180401+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://www.maxell.com.np/product/acer-nitro-v-15-anv15-41-amd-ryzen-7-7735hs-processor-16gb-ram-512gb-ssd-nvidia-geforce-rtx-3050-6gb-graphics-card-156-fhd-1920-x-1080-ips-144hz-display-obsidian-black",
+        "lookup_id": "c51332b3b0a64f6983203a70e4c60c8e"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://www.maxell.com.np/product/acer-nitro-v-15-2025-intel-core-5-210h-series-2-processor-nvidia-geforce-rtx-3050-6gb-graphics-card-8gb-ddr5-ram-512gb-ssd-storage-156-fhd-1920-x-1080-165hz-ips-display-wi-fi-6-bt-51-backlit-keyboard-windows-11-1-year-warrant",
+        "lookup_id": "c51332b3b0a64f6983203a70e4c60c8e"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://www.maxell.com.np/product/acer-nitro-5-2023-i5-12450h-rtx-4050-8gb-ram-512gb-ssd-156-fhd-144hz-display",
+        "lookup_id": "c51332b3b0a64f6983203a70e4c60c8e"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.maxell.com.np/product/acer-nitro-lite-16-gaming-laptop-intel-core-i7-13620h-16gb-ram-512gb-ssd-rtx-3050-6gb",
+        "lookup_id": "c51332b3b0a64f6983203a70e4c60c8e"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.maxell.com.np/product/acer-aspire-lite-15-al15-72p-intel-core-i5-13420h-16gb-ram-512gb-ssd-156-inch-full-hd-laptop",
+        "lookup_id": "c51332b3b0a64f6983203a70e4c60c8e"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://www.maxell.com.np/product/acer-nitro-v16-2025-intel-core-i5-14th-gen-14450hx-processor-nvidia-geforce-rtx-4050-6gb-graphics-16gb-ram-512gb-ssd-amber-backlit-keyboard-16-wuxga-fhd-165hz-ips-display",
+        "lookup_id": "c51332b3b0a64f6983203a70e4c60c8e"
+      },
+      {
+        "stage": "discovery",
+        "code": "model_mismatch",
+        "lookup_id": "c51332b3b0a64f6983203a70e4c60c8e"
+      }
+    ]
+  },
+  {
+    "id": "30d1f9e6dc6555ff9e54ca194f6a20cb",
+    "source": "hukut",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:56:23.173471+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "c51332b3b0a64f6983203a70e4c60c8e"
+      }
+    ]
+  },
+  {
+    "id": "7c170b2eda4657d69d132d0b154977e0",
+    "source": "infotechs",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:55:24.950296+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "fetch",
+        "url": "https://infotechsnepal.com.np/?s=ASUS+TUF+A15",
+        "code": "HTTPStatusError",
+        "http_status": 503,
+        "lookup_id": "d973392f728a4150aedde6ae199542f6"
+      }
+    ]
+  },
+  {
+    "id": "9fcb2ca872cf5f83a471e443f3738213",
+    "source": "megatech",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:55:24.948098+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "d973392f728a4150aedde6ae199542f6"
+      }
+    ]
+  },
+  {
+    "id": "f73b84b8f295582d988e4b0eaaef6808",
+    "source": "neostore",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:55:24.946496+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "parse",
+        "url": "https://www.neostore.com.np/product/asus-tuf-gaming-t500---intel-5-210h-16-gb-512-ssd-rtx-3050-6gb-t500mv-05210h246w",
+        "code": "currency_unverified",
+        "lookup_id": "d973392f728a4150aedde6ae199542f6"
+      },
+      {
+        "stage": "parse",
+        "url": "https://www.neostore.com.np/product/asus-vivo-14-flip-wuxga-oled-touch-intel-core-ultra-5-226v-16gb-ram-512gb-ssd-intel-arc-graphics-tp3407sa-sg157w",
+        "code": "currency_unverified",
+        "lookup_id": "d973392f728a4150aedde6ae199542f6"
+      },
+      {
+        "stage": "budget",
+        "url": "https://www.neostore.com.np/product/asus-rog-strix-scar-15-g533zw-hf144w---i9-12900h-16gb-1tb-ssd-rtx-3070ti-8gb-gddr6-fhd",
+        "code": "time_budget",
+        "lookup_id": "d973392f728a4150aedde6ae199542f6"
+      }
+    ]
+  },
+  {
+    "id": "4a44839bd05e578bb3ecb65a8c426157",
+    "source": "nagmani",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:55:24.936112+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://nagmani.com.np/asus-tuf-gaming-a15-fa506nc-price-in-nepal",
+        "lookup_id": "d973392f728a4150aedde6ae199542f6"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://nagmani.com.np/asus-tuf-gaming-a15-fa506nfr-15-6-fhd-amd-r7-7435hs-price-in-nepal",
+        "lookup_id": "d973392f728a4150aedde6ae199542f6"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://nagmani.com.np/asus-tuf-gaming-a15-fa506nf-price-in-nepal",
+        "lookup_id": "d973392f728a4150aedde6ae199542f6"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://nagmani.com.np/asus-tuf-gaming-a15-fa507nu-2024-price-in-nepal",
+        "lookup_id": "d973392f728a4150aedde6ae199542f6"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://nagmani.com.np/asus-tuf-gaming-a15-2023-fa507xu-7th-amd-ryzen9-7940hs-16-gb-ram-1-tb-g4-ssd-price-in-nepal",
+        "lookup_id": "d973392f728a4150aedde6ae199542f6"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://nagmani.com.np/asus-tuf-gaming-a15-fa506ncq-15-6-fhd-amd-r7-170-16gb-ddr5-512gb-pcie-g4-ssd-rtx-3050-price-in-nepal",
+        "lookup_id": "d973392f728a4150aedde6ae199542f6"
+      },
+      {
+        "stage": "discovery",
+        "code": "model_mismatch",
+        "lookup_id": "d973392f728a4150aedde6ae199542f6"
+      }
+    ]
+  },
+  {
+    "id": "adbc657ebdb15cdca48470e9e31d33b4",
+    "source": "mudita",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:55:24.934624+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://mudita.com.np/asus-tuf-a15-ryzen-7-7435hs-rtx-3050-price-nepal.html",
+        "lookup_id": "d973392f728a4150aedde6ae199542f6"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://mudita.com.np/asus-tuf-a15-fa506ncg-r7-8845hs-rtx-3050.html",
+        "lookup_id": "d973392f728a4150aedde6ae199542f6"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://mudita.com.np/asus-tuf-a15-fa506ncq-r7-170-rtx-3050.html",
+        "lookup_id": "d973392f728a4150aedde6ae199542f6"
+      },
+      {
+        "stage": "robots",
+        "code": "robots_denied",
+        "url": "https://mudita.com.np/catalogsearch/result/?q=ASUS+TUF+A15",
+        "lookup_id": "d973392f728a4150aedde6ae199542f6"
+      },
+      {
+        "stage": "budget",
+        "url": "https://mudita.com.np/laptops-nepal/by-brand/asus/tuf-series.html",
+        "code": "time_budget",
+        "lookup_id": "d973392f728a4150aedde6ae199542f6"
+      }
+    ]
+  },
+  {
+    "id": "45bf31028d0057009c3b4d62853c1265",
+    "source": "bigbyte",
+    "status": "completed",
+    "started_at": "2026-11-23T00:55:24.933275+00:00",
+    "imported": 2,
+    "errors": []
+  },
+  {
+    "id": "660c2bec45ae5d6f9d2cf51569d0a6bb",
+    "source": "oliz",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:55:24.931955+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "d973392f728a4150aedde6ae199542f6"
+      }
+    ]
+  },
+  {
+    "id": "ceb9d4a3819c5029a0076b43d5926b54",
+    "source": "itti",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:55:24.930602+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "unsupported_page_type",
+        "lookup_id": "d973392f728a4150aedde6ae199542f6"
+      }
+    ]
+  },
+  {
+    "id": "943b960e121e5bc3a32bf4efe446cee4",
+    "source": "maxell",
+    "status": "completed",
+    "started_at": "2026-11-23T00:55:24.928988+00:00",
+    "imported": 2,
+    "errors": []
+  },
+  {
+    "id": "a94e57b3edf65c1688988af7c3d63667",
+    "source": "hukut",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:55:24.927741+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "d973392f728a4150aedde6ae199542f6"
+      }
+    ]
+  },
+  {
+    "id": "b64070231ec65f7f93000a16babced32",
+    "source": "infotechs",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:54:27.603980+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "fetch",
+        "url": "https://infotechsnepal.com.np/?s=MSI+katana+15",
+        "code": "HTTPStatusError",
+        "http_status": 503,
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      }
+    ]
+  },
+  {
+    "id": "edb019c9f54051599fe42582ac97db53",
+    "source": "megatech",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:54:27.602846+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      }
+    ]
+  },
+  {
+    "id": "7e76cbf2d6b151ad861cd69cc9d34901",
+    "source": "neostore",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:54:27.601910+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "parse",
+        "url": "https://www.neostore.com.np/product/asus-rog-strix-scar-15-g533zw-hf144w---i9-12900h-16gb-1tb-ssd-rtx-3070ti-8gb-gddr6-fhd",
+        "code": "currency_unverified",
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      },
+      {
+        "stage": "budget",
+        "url": "https://www.neostore.com.np/product-category/msi-laptops",
+        "code": "time_budget",
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      }
+    ]
+  },
+  {
+    "id": "c38f5600fbf6524e8cd6f2af63c485f7",
+    "source": "nagmani",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:54:27.600927+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://nagmani.com.np/asus-vivobook-go-e1504-ryzen-5-40-15-fhd-display-8gb-256gb-ssd-fingerprint-windows-11-price-in-nepal",
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://nagmani.com.np/lenovo-loq-gaming-laptop-2026-amd-ryzen-7-250-rtx-5060-8gb-win-11-16gb-ram-512gb-gen4-ssd-15-3-wuxga-1920x1200-165hz-display-2-year-warranty",
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://nagmani.com.np/lenovo-loq-15-gaming-laptop-2026-intel-core-i5-12450hx-rtx-3050-6gb-price-in-nepal",
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://nagmani.com.np/lenovo-loq-15gaming-laptop-2026-intel-core-i7-rtx 3050-6gb-lenovo-loq-gaming-laptop-in-nepal",
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://nagmani.com.np/lenovo-loq-15-loq-gaming-laptop-intel-core-i5-13450hx-rtx-3050-16gb-ram-512-price-in-nepal",
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://nagmani.com.np/asus-vivobook-15-x1504va-14th-gen-core-5-120u-price-in-nepal",
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      },
+      {
+        "stage": "discovery",
+        "code": "model_mismatch",
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      }
+    ]
+  },
+  {
+    "id": "fb8c9df4a7585bec934c3519077bc75d",
+    "source": "mudita",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:54:27.599476+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "robots",
+        "code": "robots_denied",
+        "url": "https://mudita.com.np/catalogsearch/result/?q=MSI+katana+15",
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://mudita.com.np/msi-modern-15-b13m-intel-core-i7-1355u-processor-16gb-ram-512gb-ssd-intel-iris-xe-graphics-15-6-fhd-display.html",
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      },
+      {
+        "stage": "budget",
+        "url": "https://mudita.com.np/msi-cyborg-15-av13vf-price-in-nepal.html",
+        "code": "time_budget",
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      }
+    ]
+  },
+  {
+    "id": "6b92a7e97fed52cd9af267da71d45567",
+    "source": "bigbyte",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:54:27.594571+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://bigbyte.com.np/lenovo-loq-ryzen-7-laptop/",
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      },
+      {
+        "stage": "parse",
+        "url": "https://bigbyte.com.np/lenovo-legion-5i-intel-core-i9-gaming-laptop/",
+        "code": "unsupported_format",
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      },
+      {
+        "stage": "parse",
+        "url": "https://bigbyte.com.np/lenovo-legion-gaming-laptop-ryzen-ai-7-350-rtx-5070/",
+        "code": "unsupported_format",
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      },
+      {
+        "stage": "parse",
+        "url": "https://bigbyte.com.np/lenovo-loq-15-gaming-laptop-intel-core-i5-rtx-5050/",
+        "code": "unsupported_format",
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://bigbyte.com.np/msi-x870e-gaming-plus-wi-fi/",
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      }
+    ]
+  },
+  {
+    "id": "930458b8909a572aa1e7b923d3a1632b",
+    "source": "oliz",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:54:27.593946+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      }
+    ]
+  },
+  {
+    "id": "d6247d45b845529bb2f15c917efdb1ed",
+    "source": "itti",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:54:27.592914+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "unsupported_page_type",
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      }
+    ]
+  },
+  {
+    "id": "ed41ef03a97b50aebe7df3e28ff4cc0c",
+    "source": "maxell",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:54:27.592151+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.maxell.com.np/product/lenovo-ideapad-5-2-in-1-15iph11-laptop-intel-core-ultra-5-322-16gb-ram-512gb-ssd-153-inch-touchscreen",
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.maxell.com.np/product/hp-victus-15-2025-amd-ryzen-5-8645hs-gaming-laptop-16gb-ram-512gb-ssd-rtx-4050-6gb",
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.maxell.com.np/product/asus-vivobook-15-x1504va-intel-core-7-150u-156-inch-full-hd-laptop",
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.maxell.com.np/product/acer-aspire-lite-15-al15-72p-intel-core-i5-13420h-16gb-ram-512gb-ssd-156-inch-full-hd-laptop",
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.maxell.com.np/product/lenovo-ideapad-5-2-in-1-15iph11-intel-core-ultra-5-322-16gb-ram-512gb-ssd-153-inch-touchscreen-laptop",
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.maxell.com.np/product/acer-nitro-v-15-anv15-41-amd-ryzen-7-7735hs-processor-16gb-ram-512gb-ssd-nvidia-geforce-rtx-3050-6gb-graphics-card-156-fhd-1920-x-1080-ips-144hz-display-obsidian-black",
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      },
+      {
+        "stage": "discovery",
+        "code": "model_mismatch",
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      }
+    ]
+  },
+  {
+    "id": "bc7d8c3c4a5150b498d201f59cf83c50",
+    "source": "hukut",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:54:27.590629+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "083b563d9f964824802bc8a671d9738d"
+      }
+    ]
+  },
+  {
+    "id": "e24b8cecfe1052c29363223709aef019",
+    "source": "infotechs",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:53:29.764833+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "fetch",
+        "url": "https://infotechsnepal.com.np/?s=Dell+alienware+m16",
+        "code": "HTTPStatusError",
+        "http_status": 503,
+        "lookup_id": "3028674be0904981982280823f846da4"
+      }
+    ]
+  },
+  {
+    "id": "1444a4def0d85041844e228c6c6ff246",
+    "source": "megatech",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:53:29.763395+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "3028674be0904981982280823f846da4"
+      }
+    ]
+  },
+  {
+    "id": "d05946da56125c128c6da8e71219fd04",
+    "source": "neostore",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:53:29.761518+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "parse",
+        "url": "https://www.neostore.com.np/product/dell-pro-14-inch-pc14250-core-5-120u-8gb-512gb-ssd-fhd-non-backlit-ubt",
+        "code": "currency_unverified",
+        "lookup_id": "3028674be0904981982280823f846da4"
+      },
+      {
+        "stage": "parse",
+        "url": "https://www.neostore.com.np/product/dell-27-monitor-gaming---s2721dgf",
+        "code": "currency_unverified",
+        "lookup_id": "3028674be0904981982280823f846da4"
+      },
+      {
+        "stage": "budget",
+        "url": "https://www.neostore.com.np/product/dell-21-5-inch-full-hd-monitor-e2222h",
+        "code": "time_budget",
+        "lookup_id": "3028674be0904981982280823f846da4"
+      }
+    ]
+  },
+  {
+    "id": "e87034fd67985456acfa6f10ebaef009",
+    "source": "nagmani",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:53:29.760530+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "unsupported_page_type",
+        "lookup_id": "3028674be0904981982280823f846da4"
+      }
+    ]
+  },
+  {
+    "id": "8d9cb0555a285c299c8a34bb16f68dc5",
+    "source": "mudita",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:53:29.759647+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "robots",
+        "code": "robots_denied",
+        "url": "https://mudita.com.np/catalogsearch/result/?q=Dell+alienware+m16",
+        "lookup_id": "3028674be0904981982280823f846da4"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://mudita.com.np/dell-alienware-m16-r2-price-in-nepal.html",
+        "lookup_id": "3028674be0904981982280823f846da4"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://mudita.com.np/dell-alienware-15-ryzen-5-220-rtx-4050.html",
+        "lookup_id": "3028674be0904981982280823f846da4"
+      },
+      {
+        "stage": "budget",
+        "url": "https://mudita.com.np/dell-alienware-15-core-7-240h-rtx-4050.html",
+        "code": "time_budget",
+        "lookup_id": "3028674be0904981982280823f846da4"
+      }
+    ]
+  },
+  {
+    "id": "b631a9e873be545a9eacb02334685860",
+    "source": "bigbyte",
+    "status": "completed",
+    "started_at": "2026-11-23T00:53:29.755186+00:00",
+    "imported": 1,
+    "errors": []
+  },
+  {
+    "id": "9ce825b082ee5bda978e6e9e6f9376c3",
+    "source": "oliz",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:53:29.754513+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "3028674be0904981982280823f846da4"
+      }
+    ]
+  },
+  {
+    "id": "cec783c552f25f959f04ae5149adf0b2",
+    "source": "itti",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:53:29.753594+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "unsupported_page_type",
+        "lookup_id": "3028674be0904981982280823f846da4"
+      }
+    ]
+  },
+  {
+    "id": "fcaaaca73c5651b8b53910f2ad29debe",
+    "source": "maxell",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:53:29.752812+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.maxell.com.np/product/dell-pro-15-pv15255-ryzen-5-7520u-laptop-price-in-nepal-8gb-ram-512gb-ssd",
+        "lookup_id": "3028674be0904981982280823f846da4"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.maxell.com.np/product/dell-alienware-16-aurora-intel-core-7-240h-processor-rtx-5050-8gb-graphics-32gb-ram-1tb-ssd-16-wqxga-120hz-display",
+        "lookup_id": "3028674be0904981982280823f846da4"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.maxell.com.np/product/dell-alienware-aurora-16-2025-intel-core-7-240h-rtx-5050-8gb-16gb-ram-1tb-ssd-120hz-wqxga-display-backlit-keyboard",
+        "lookup_id": "3028674be0904981982280823f846da4"
+      },
+      {
+        "stage": "discovery",
+        "code": "model_mismatch",
+        "lookup_id": "3028674be0904981982280823f846da4"
+      }
+    ]
+  },
+  {
+    "id": "ab952ea051b957908fcc4eca031cf3df",
+    "source": "hukut",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:53:29.752189+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "3028674be0904981982280823f846da4"
+      }
+    ]
+  },
+  {
+    "id": "cbc61cce02d25e0297fc2a3afef4d673",
+    "source": "infotechs",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:52:31.645497+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "fetch",
+        "url": "https://infotechsnepal.com.np/?s=HP+VICTUS+16",
+        "code": "HTTPStatusError",
+        "http_status": 503,
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      }
+    ]
+  },
+  {
+    "id": "e87d4dcf33a2570c90b622ea76a3a968",
+    "source": "megatech",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:52:31.637659+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/asian-battery-fujita-series-din-55-12v-55ah/",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/lenovo-ideapad-slim-5-ryzen-ai-7-445/",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/lenovo-ideapad-5-2-in-1-ultra-5-322/",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/lenovo-yoga-7-2-in-1/",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/lenovo-yoga-slim-7-intel-core-ultra-7-355-16-512-gb-14-wuxga-oled-display/",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/lenovo-ideapad-slim-5-16akp10-330/",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/thinkpad-e16-gen-3-ultra-5-16-512-gb-16-wuxga-display/",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      },
+      {
+        "stage": "discovery",
+        "code": "model_mismatch",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      }
+    ]
+  },
+  {
+    "id": "ec679df1ea5c5f079a03966acfd52e8d",
+    "source": "neostore",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:52:31.629970+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "parse",
+        "url": "https://www.neostore.com.np/product/asus-tuf-gaming-t500---intel-5-210h-16-gb-512-ssd-rtx-3050-6gb-t500mv-05210h246w",
+        "code": "currency_unverified",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      },
+      {
+        "stage": "budget",
+        "url": "https://www.neostore.com.np/product-category/hp-laptops",
+        "code": "time_budget",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      }
+    ]
+  },
+  {
+    "id": "e42f3bd57d1c53ecab311da40c926310",
+    "source": "nagmani",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:52:31.628173+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://nagmani.com.np/asus-rog-zephyrus-duo-g16-gx651ax-ultra-9-386h-64gb-ram-1tb-nvme-ssd-18-0-wqxga-240hz-display-nvidia-rtx-5090-24gb-price-in-nepal",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://nagmani.com.np/asus-rog-strix-g16-g614pp-ryzen-9-8940hx-16gb-ram-1tb-nvme-ssd-16-0-wqxga-rtx5070-price-in-nepal",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://nagmani.com.np/asus-rog-zephyrus-g16-gu605cm-15th-gen-intel-core-ultra-7-255h-rtx-5060-16gb-ram-1tb-ssd-price-in-nepal",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://nagmani.com.np/asus-rog-strix-scar16-g635lw-intel-core-ultra-9-275-hx-price-in-nepal",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://nagmani.com.np/asus-rog-strix-g16-2024-g614jir-core-i9-14900hx-price-in-nepal",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://nagmani.com.np/lenovo-legion-5i-gaming-laptop-2026-intel-core-ultra-9-275hx--rtx-5070-8gb-price-in-nepal",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      },
+      {
+        "stage": "discovery",
+        "code": "model_mismatch",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      }
+    ]
+  },
+  {
+    "id": "a4e7f08c2d485e24bcb8925e121599c0",
+    "source": "mudita",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:52:31.627086+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "robots",
+        "code": "robots_denied",
+        "url": "https://mudita.com.np/catalogsearch/result/?q=HP+VICTUS+16",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://mudita.com.np/buy-hp-victus-15-i5-3050-in-nepal.html",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://mudita.com.np/hp-victus-15-2024-price-in-nepal.html",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      },
+      {
+        "stage": "budget",
+        "url": "https://mudita.com.np/hp-victus-15-i5-13420h-rtx-4050.html",
+        "code": "time_budget",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      }
+    ]
+  },
+  {
+    "id": "ce3a2a99ddb25124a49c994a017d5257",
+    "source": "bigbyte",
+    "status": "completed",
+    "started_at": "2026-11-23T00:52:31.625936+00:00",
+    "imported": 1,
+    "errors": []
+  },
+  {
+    "id": "0cd1e833848e5e3f84997743d391f4a4",
+    "source": "oliz",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:52:31.620679+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      }
+    ]
+  },
+  {
+    "id": "8ac73e656dde5848914daf54370ee211",
+    "source": "itti",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:52:31.619500+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "unsupported_page_type",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      }
+    ]
+  },
+  {
+    "id": "a83d1bd95a4e5db298d75d55a74a851a",
+    "source": "maxell",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:52:31.618236+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://www.maxell.com.np/product/hp-victus-15-2025-amd-ryzen-5-8645hs-gaming-laptop-16gb-ram-512gb-ssd-rtx-4050-6gb",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://www.maxell.com.np/product/2025s-hp-victus-15-gaming-laptop-amd-ryzen-5-8645hs-processor-nvidia-geforce-rtx-3050-graphics-card-16gb-ram-512gb-ssd-156-fhd-1920-x-1080-144hz-ips-display-backlit-keyboard-wi-fi-6-bt-53-1-year-warranty",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://www.maxell.com.np/product/hp-victus-15-gaming-laptop-amd-ryzen-7-7445hs-processor-nvidia-rtx-4050-6gb-graphics-16gb-ram-512-ssd-156-fhd-1920-x-1080-ips-display-white-backlit-keyboard-1-year-warranty",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.maxell.com.np/product/hp-omen-16-am0279tx-2025-intel-core-i9-14900hx-processor-rtx-5060-graphics-32gb-ram-1tb-ssd-16-qhd-240hz-display",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://www.maxell.com.np/product/hp-victus-15-2023-intel-core-i5-13420h-processor-16gb-ram-512gb-storage-nvidia-rtx-3050-graphics-156-fhd-144hz-display",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      },
+      {
+        "stage": "discovery",
+        "code": "model_mismatch",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      }
+    ]
+  },
+  {
+    "id": "93068287e5855cf1a2e35f969bb03828",
+    "source": "hukut",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:52:31.615390+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "3160887dda58457190ff3bdbaa42b556"
+      }
+    ]
+  },
+  {
+    "id": "0c4bc30414cf5d3faa4bab135509e3f2",
+    "source": "infotechs",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:51:32.889451+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://infotechsnepal.com.np/product/lenovo-loq-15-15arp9-ryzen-5-7235hs-16gb-ram-512gb-ssd-nvidia-rtx-4050-6gb-dedicated-graphics-15-6-fhd/",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://infotechsnepal.com.np/product/lenovo-loq-15-15arp9-amd-ryzen-5-7235hs-12gb-ram-512gb-ssd-rtx-3050-15-6-inch/",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://infotechsnepal.com.np/product/lenovo-loq-15-15arp11-amd-ryzen-7-170-series-1-processor-16gb-ram-512gb-ssd-15-6-inch/",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "budget",
+        "url": "https://infotechsnepal.com.np/?s=Lenovo+LOQ+15",
+        "code": "time_budget",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      }
+    ]
+  },
+  {
+    "id": "6222f34ed9d455d9890817dee7d0da6f",
+    "source": "megatech",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:51:32.887663+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://www.megatech.com.np/product/lenovo-loq-27q-10-monitor-27-display/",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/lenovo-ideacentre-aio-ultra-5-226v-16gb-lpddr5x-8533-ram-512gb-ssd-27-fhd-ips-display/",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/lenovo-ideacentre-aio-ultra-5-226v-16gb-lpddr5x-ram-512gb-ssd-integrated-intel-arc-graphics-130v-23-8-fhd-ips-display/",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/lenovo-legion-r27qc-30-price-in-nepal/",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/lenovo-legion-27u-10-price-in-nepal/",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/lenovo-legion-pro-32ud-10-price-in-nepal/",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "discovery",
+        "code": "model_mismatch",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      }
+    ]
+  },
+  {
+    "id": "a70df2cda44851458ac9e4485597a765",
+    "source": "neostore",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:51:32.885969+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "parse",
+        "url": "https://www.neostore.com.np/product/asus-rog-strix-scar-15-g533zw-hf144w---i9-12900h-16gb-1tb-ssd-rtx-3070ti-8gb-gddr6-fhd",
+        "code": "currency_unverified",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "budget",
+        "url": "https://www.neostore.com.np/product/lenovo-loq-2025-13th-generation-intel-core-i7-13700hx-processor-24gb-ram-512gb-ssd-nvidia-geforce-rt-5060-8gb-graphics-15-6-inch-fhd-144hz-100-srgb-ips-display",
+        "code": "time_budget",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      }
+    ]
+  },
+  {
+    "id": "7fa3ef3678c15b6783d56431a3b02bec",
+    "source": "nagmani",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:51:32.884081+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://nagmani.com.np/lenovo-loq-gaming-laptop-2026-amd-ryzen-7-250-rtx-5060-8gb-win-11-16gb-ram-512gb-gen4-ssd-15-3-wuxga-1920x1200-165hz-display-2-year-warranty",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://nagmani.com.np/lenovo-loq-15-gaming-laptop-2026-intel-core-i5-12450hx-rtx-3050-6gb-price-in-nepal",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://nagmani.com.np/lenovo-loq-15gaming-laptop-2026-intel-core-i7-rtx 3050-6gb-lenovo-loq-gaming-laptop-in-nepal",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://nagmani.com.np/lenovo-loq-15-loq-gaming-laptop-intel-core-i5-13450hx-rtx-3050-16gb-ram-512-price-in-nepal",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://nagmani.com.np/lenovo-loq-15-gaming-laptop-ax9e-intel-core-i7-12650hx-rtx-4050-price-in-nepal",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://nagmani.com.np/lenovo-loq-gaming-laptop-2026-intel-core-i7-13650hx-rtx-5050-8gb-windows-11-16gb-ram-512gb-ssd-price-in-nepal",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "discovery",
+        "code": "model_mismatch",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      }
+    ]
+  },
+  {
+    "id": "06960d6896bd58bebd1b61b7acba3c50",
+    "source": "mudita",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:51:32.875302+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://mudita.com.np/lenovo-loq-15irx9-i5-13450hx-3050-16gb.html",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://mudita.com.np/lenovo-loq-15ahp9-ryzen-7-4050-price-nepal.html",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://mudita.com.np/lenovo-loq-15ahp10-r5-rtx-5050.html",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "budget",
+        "url": "https://mudita.com.np/lenovo-loq-15irx10-i7-rtx-5060-price-nepal.html",
+        "code": "time_budget",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      }
+    ]
+  },
+  {
+    "id": "a1e4b70592ec557e9cc18af4d50261f8",
+    "source": "bigbyte",
+    "status": "partial",
+    "started_at": "2026-11-23T00:51:32.873710+00:00",
+    "imported": 2,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://bigbyte.com.np/lenovo-loq-ryzen-7-laptop/",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "parse",
+        "url": "https://bigbyte.com.np/lenovo-loq-15-gaming-laptop-intel-core-i5-rtx-5050/",
+        "code": "unsupported_format",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://bigbyte.com.np/lenovo-loq-15-gaming-laptop-ryzen-7-8845hs/",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "budget",
+        "url": "https://bigbyte.com.np/lenovo-loq-15ahp9-2024-gaming-laptop-amd/",
+        "code": "time_budget",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      }
+    ]
+  },
+  {
+    "id": "b3e5329874e354b69dfa39585b0593a9",
+    "source": "oliz",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:51:32.872358+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      }
+    ]
+  },
+  {
+    "id": "54ddbc9572475874ac6c7fa022410a02",
+    "source": "itti",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:51:32.870813+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "parse",
+        "url": "https://itti.com.np/product/lenovo-loq-gaming-laptop-i7-4050-price-nepal",
+        "code": "identity_mismatch",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://itti.com.np/product/lenovo-loq-gaming-laptop-i7-5060-price-nepal",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://itti.com.np/product/lenovo-loq-15-2025-i7-14700hx-rtx-5050-price-nepal",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://itti.com.np/product/lenovo-loq-15-i5-13450hx-rtx-3050-price-nepal",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://itti.com.np/product/lenovo-loq-15irx10-intel-core-i7-13650hx-rtx-5050-8gb-16gb-ram-512gb-ssd-15-6-inch-fhd-144hz-display-windows-11-home",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "parse",
+        "url": "https://itti.com.np/product/lenovo-loq-gaming-laptop-i5-3050-price-nepal",
+        "code": "identity_mismatch",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://itti.com.np/product/lenovo-loq-15arp10e-ryzen-7-170-rtx-3050-price-nepal",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      }
+    ]
+  },
+  {
+    "id": "a66bfd36c5a95143afab149215815e82",
+    "source": "maxell",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:51:32.869306+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://www.maxell.com.np/product/lenovo-loq-15arp9-ryzen-5-7235hs-16gb-ram-512gb-ssd-6gb-rtx-4050-graphics-156-fhd-display-luna-grey-gaming-laptop-1-year-warranty",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://www.maxell.com.np/product/lenovo-loq-15irx9-13th-generation-intel-core-i7-13650hx-processor-16gb-ram-512gb-ssd-nvidia-geforce-rtx-4050-6gb-graphics-156-fhd-1920-x-1080-144hz-100-srgb-ips-display-1-year-warranty",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://www.maxell.com.np/product/lenovo-loq-15ahp10-2025-amd-ryzen-7-250-processor-nvidia-geforce-rtx-5050-8gb-graphics-card-16gb-ram-512gb-ssd-storage-156-fhd-1920-x-1080-100-srgb-144hz-ips-display-white-backlit-keyboard-wi-fi-6-bt-53-windows-11-1-year-warr",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://www.maxell.com.np/product/lenovo-loq-15-ax9e-gaming-laptop-2025-intel-core-i5-12450hx-processor-rtx-3050-6gb-graphics-cards-16gb-ram-512-ssd-156-fhd-1920x1080-144hz-display-white-backlit-keyboard-windows-11-1-year-warranty",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://www.maxell.com.np/product/lenovo-loq-15irx9-intel-core-i5-13450hx-processor-16gb-ram-512gb-ssd-nvidia-geforce-rtx-3050-6gb-graphics-card-156-fhd-1920-x-1080-100-srgb-144hz-ips-display-1-year-warranty",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://www.maxell.com.np/product/lenovo-loq-15irx9-gaming-laptop-intel-core-i5-13450hx-13th-gen-processor-16gb-ddr5-ram-512gb-ssd-nvidia-rtx-3050-6gb-graphics-156-fhd-ips-144hz-display",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://www.maxell.com.np/product/lenovo-loq-15arp9-amd-ryzen-7-7435hs-processor-16gb-ram-512gb-ssd-nvidia-geforce-rtx-4060-8gb-graphics-card-156-inch-fhd-1920-x-1080-144hz-display-1-year-warranty",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      },
+      {
+        "stage": "discovery",
+        "code": "model_mismatch",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      }
+    ]
+  },
+  {
+    "id": "67ecc87c8b4d5f3ca9ca8045e2513d4a",
+    "source": "hukut",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:51:32.867173+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "7e76310dc3334af0a024da5760ea2f08"
+      }
+    ]
+  },
+  {
+    "id": "5ceb760de4d25b5da36f6903481f497f",
+    "source": "infotechs",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:50:34.737104+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "fetch",
+        "url": "https://infotechsnepal.com.np/?s=Acer+predator+helios+neo+16",
+        "code": "HTTPStatusError",
+        "http_status": 503,
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      }
+    ]
+  },
+  {
+    "id": "6422ba8781905febba85d2d5265bfd5b",
+    "source": "megatech",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:50:34.735502+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/asian-battery-fujita-series-din-55-12v-55ah/",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/lenovo-ideapad-slim-5-ryzen-ai-7-445/",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/lenovo-ideapad-5-2-in-1-ultra-5-322/",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/lenovo-yoga-7-2-in-1/",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/lenovo-yoga-slim-7-intel-core-ultra-7-355-16-512-gb-14-wuxga-oled-display/",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/lenovo-ideapad-slim-5-16akp10-330/",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/thinkpad-e16-gen-3-ultra-5-16-512-gb-16-wuxga-display/",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "discovery",
+        "code": "model_mismatch",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      }
+    ]
+  },
+  {
+    "id": "8cb97825a46f58e3a3f707abcc371cf2",
+    "source": "neostore",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:50:34.730585+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "parse",
+        "url": "https://www.neostore.com.np/product/asus-tuf-gaming-t500---intel-5-210h-16-gb-512-ssd-rtx-3050-6gb-t500mv-05210h246w",
+        "code": "currency_unverified",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "parse",
+        "url": "https://www.neostore.com.np/product/neo-rgb-gaming-mouse-pad",
+        "code": "currency_unverified",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "budget",
+        "url": "https://www.neostore.com.np/product-category/acer",
+        "code": "time_budget",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      }
+    ]
+  },
+  {
+    "id": "ad164aacd57b58368ec1bebf7d2e5500",
+    "source": "nagmani",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:50:34.724245+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://nagmani.com.np/lenovo-desktop-all-in-one-thinkcentre-neo-50a-24-gen-5-13th-gen-intel-core-i5-13420h-price-in-nepal",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://nagmani.com.np/lenovo-desktop-all-in-one-thinkcentre-neo-50a-24-gen-5-13th-gen-intel-core-i7-13620h-price-in-nepal",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://nagmani.com.np/asus-rog-zephyrus-duo-g16-gx651ax-ultra-9-386h-64gb-ram-1tb-nvme-ssd-18-0-wqxga-240hz-display-nvidia-rtx-5090-24gb-price-in-nepal",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://nagmani.com.np/asus-rog-strix-g16-g614pp-ryzen-9-8940hx-16gb-ram-1tb-nvme-ssd-16-0-wqxga-rtx5070-price-in-nepal",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://nagmani.com.np/asus-rog-zephyrus-g16-gu605cm-15th-gen-intel-core-ultra-7-255h-rtx-5060-16gb-ram-1tb-ssd-price-in-nepal",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://nagmani.com.np/gaming-desktop-ram-hyperx-predatora",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "discovery",
+        "code": "model_mismatch",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      }
+    ]
+  },
+  {
+    "id": "a6ed0dc9d69c58e0894e9ff82328e447",
+    "source": "mudita",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:50:34.723074+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://mudita.com.np/acer-predator-helios-neo-16s-ai-ultra-9-5060.html",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "robots",
+        "code": "robots_denied",
+        "url": "https://mudita.com.np/catalogsearch/result/?q=Acer+predator+helios+neo+16",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://mudita.com.np/acer-predator-helios-neo-18-ai-u9-275hx-price-nepal.html",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://mudita.com.np/acer-predator-helios-neo-16s-ai-oled-ultra-9-5070ti.html",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "budget",
+        "url": "https://mudita.com.np/laptops-nepal/by-brand/acer-laptops-nepal/predator-series.html",
+        "code": "time_budget",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      }
+    ]
+  },
+  {
+    "id": "0a421891b6a05e02b94669cf3a2cdd30",
+    "source": "bigbyte",
+    "status": "partial",
+    "started_at": "2026-11-23T00:50:34.721199+00:00",
+    "imported": 1,
+    "errors": [
+      {
+        "stage": "parse",
+        "url": "https://bigbyte.com.np/acer-predator-helios-neo-16s-ai-gaming-laptop/",
+        "code": "unsupported_format",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://bigbyte.com.np/acer-predator-helios-neo-16-i7-13700h-rtx-4050/",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://bigbyte.com.np/acer-predator-helios-neo-16-13th-gen-i9-13900hx/",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://bigbyte.com.np/acer-predator-helios-16-2023-i7-13th-gen-i7/",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "budget",
+        "url": "https://bigbyte.com.np/acer-predator-helios-neo-16-i9-13900hx-rtx-4060-8gb/",
+        "code": "time_budget",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      }
+    ]
+  },
+  {
+    "id": "6815aa58173c5adabb4271b1003e4dae",
+    "source": "oliz",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:50:34.719663+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      }
+    ]
+  },
+  {
+    "id": "dcc585189f285a9ead5a135524595002",
+    "source": "itti",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:50:34.718113+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "unsupported_page_type",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      }
+    ]
+  },
+  {
+    "id": "f94f9b38af6556bda0eebcb5aa5f2479",
+    "source": "maxell",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:50:34.715834+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.maxell.com.np/product/acer-nitro-lite-16-gaming-laptop-intel-core-i7-13620h-16gb-ram-512gb-ssd-rtx-3050-6gb",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.maxell.com.np/product/acer-nitro-v16-2025-intel-core-i5-14th-gen-14450hx-processor-nvidia-geforce-rtx-4050-6gb-graphics-16gb-ram-512gb-ssd-amber-backlit-keyboard-16-wuxga-fhd-165hz-ips-display",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://www.maxell.com.np/product/acer-predator-helios-neo-16-intel-core-i9-14900hx-processor-16gb-ram-1tb-ssd-nvidia-geforce-rtx-4060-8gb-graphics-card-16-inch-wqxga-2560-x-1600-240hz-display-3-years-hardware-warranty",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://www.maxell.com.np/product/acer-predator-helios-neo-16-intel-core-i7-13650hx-processor-16gb-ram-512gb-ssd-nvidia-rtx-4060-8gb-graphics-card-16-wuxga-1920-x-1200-165hz-ips-display",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.maxell.com.np/product/acer-aspire-14-intel-core-5-210h-processor-16-gb-ram-512-gb-ssd-wuxga-ips-143556-cm-display-windows-11-home-mso-pure-silver-144-kg-as14h-53-backlit-keyboard-thin-and-light-laptop",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.maxell.com.np/product/acer-nitro-v16-intel-core-i7-14th-gen-14650hx-processor-nvidia-geforce-rtx-4050-6gb-graphics-16gb-ram-512gb-ssd-rgb-backlit-keyboard-16-wuxga-180hz-display-2-years-warranty",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      },
+      {
+        "stage": "discovery",
+        "code": "model_mismatch",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      }
+    ]
+  },
+  {
+    "id": "ccfc7d41fee45584a46f0f06ef8c38d3",
+    "source": "hukut",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:50:34.714436+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "ca065289f3ac405a855371d4b83608a1"
+      }
+    ]
+  },
+  {
+    "id": "6f4153395ec65bb4878e84e912b9bbec",
+    "source": "infotechs",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:49:35.622743+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "fetch",
+        "url": "https://infotechsnepal.com.np/?s=ASUS+rog+strix+g16",
+        "code": "HTTPStatusError",
+        "http_status": 503,
+        "lookup_id": "81a827dd5750414ab9893ad04ce0a213"
+      }
+    ]
+  },
+  {
+    "id": "2a2b277aed065c79a76340fef69abc3c",
+    "source": "megatech",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:49:35.621485+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "81a827dd5750414ab9893ad04ce0a213"
+      }
+    ]
+  },
+  {
+    "id": "cbdc392a10da5294ad10aa4b6db00fe1",
+    "source": "neostore",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:49:35.619679+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "parse",
+        "url": "https://www.neostore.com.np/product/asus-rog-strix-scar-15-g533zw-hf144w---i9-12900h-16gb-1tb-ssd-rtx-3070ti-8gb-gddr6-fhd",
+        "code": "currency_unverified",
+        "lookup_id": "81a827dd5750414ab9893ad04ce0a213"
+      },
+      {
+        "stage": "parse",
+        "url": "https://www.neostore.com.np/product/asus-tuf-gaming-t500---intel-5-210h-16-gb-512-ssd-rtx-3050-6gb-t500mv-05210h246w",
+        "code": "currency_unverified",
+        "lookup_id": "81a827dd5750414ab9893ad04ce0a213"
+      },
+      {
+        "stage": "budget",
+        "url": "https://www.neostore.com.np/product/asus-vivo-14-flip-wuxga-oled-touch-intel-core-ultra-5-226v-16gb-ram-512gb-ssd-intel-arc-graphics-tp3407sa-sg157w",
+        "code": "time_budget",
+        "lookup_id": "81a827dd5750414ab9893ad04ce0a213"
+      }
+    ]
+  },
+  {
+    "id": "360b4a294314524bae296ac2b01aec4b",
+    "source": "nagmani",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:49:35.617573+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://nagmani.com.np/asus-rog-strix-g16-g614pp-ryzen-9-8940hx-16gb-ram-1tb-nvme-ssd-16-0-wqxga-rtx5070-price-in-nepal",
+        "lookup_id": "81a827dd5750414ab9893ad04ce0a213"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://nagmani.com.np/asus-rog-strix-g16-2023-price-nepal",
+        "lookup_id": "81a827dd5750414ab9893ad04ce0a213"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://nagmani.com.np/asus-rog-strix-g16-g614pm-ryzen-9-8940hx-16gb-ram-1tb-price-in-nepal",
+        "lookup_id": "81a827dd5750414ab9893ad04ce0a213"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://nagmani.com.np/asus-rog-strix-g16-g614fm-ryzen-9-9955hx-16gb-ram-1tb-nvme-ssd-rtx-5060-price-in-nepal",
+        "lookup_id": "81a827dd5750414ab9893ad04ce0a213"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://nagmani.com.np/asus-rog-strix-g16-2024-g614jir-core-i9-14900hx-price-in-nepal",
+        "lookup_id": "81a827dd5750414ab9893ad04ce0a213"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://nagmani.com.np/asus-rog-strix-g16-g615jhr-intel-core-i7-14650hx-16gb-ram-1tb-nvme-ssd-16-0-wqxga-240hz-display-nvidia-rtx-5050-price-in-nepal",
+        "lookup_id": "81a827dd5750414ab9893ad04ce0a213"
+      },
+      {
+        "stage": "discovery",
+        "code": "model_mismatch",
+        "lookup_id": "81a827dd5750414ab9893ad04ce0a213"
+      }
+    ]
+  },
+  {
+    "id": "529e86007356587691a18e89d72eced3",
+    "source": "mudita",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:49:35.616071+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://mudita.com.np/asus-rog-strix-g16-r9-9955hx-rtx-5060.html",
+        "lookup_id": "81a827dd5750414ab9893ad04ce0a213"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://mudita.com.np/rog-strix-g16-g615jmr-i7-14650hx-5060.html",
+        "lookup_id": "81a827dd5750414ab9893ad04ce0a213"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://mudita.com.np/asus-rog-strix-g16-r9-8940hx-5070.html",
+        "lookup_id": "81a827dd5750414ab9893ad04ce0a213"
+      },
+      {
+        "stage": "budget",
+        "url": "https://mudita.com.np/asus-rog-strix-oled-xg27aqdmgz-price-nepal-1.html",
+        "code": "time_budget",
+        "lookup_id": "81a827dd5750414ab9893ad04ce0a213"
+      }
+    ]
+  },
+  {
+    "id": "cf143845c0a955369f57a38579d82265",
+    "source": "bigbyte",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:49:35.614332+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "parse",
+        "url": "https://bigbyte.com.np/asus-tuf-a14-gaming-laptop-amd-ryzen-9-hx-rtx-4060/",
+        "code": "unsupported_format",
+        "lookup_id": "81a827dd5750414ab9893ad04ce0a213"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://bigbyte.com.np/amd-ryzen-7-3800x-32gb-ram-512gb-ssd-1tb-hdd-rtx-3060-12gb-oc/",
+        "lookup_id": "81a827dd5750414ab9893ad04ce0a213"
+      },
+      {
+        "stage": "parse",
+        "url": "https://bigbyte.com.np/compact-ultra-slim-asus-zenbook-ryzen-7-512-ssd/",
+        "code": "unsupported_format",
+        "lookup_id": "81a827dd5750414ab9893ad04ce0a213"
+      }
+    ]
+  },
+  {
+    "id": "bc16e8ddc7315782bc268e276ea5d4d6",
+    "source": "oliz",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:49:35.610800+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "81a827dd5750414ab9893ad04ce0a213"
+      }
+    ]
+  },
+  {
+    "id": "cdb7f979be5055c48e608a955b459aad",
+    "source": "itti",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:49:35.598013+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "unsupported_page_type",
+        "lookup_id": "81a827dd5750414ab9893ad04ce0a213"
+      }
+    ]
+  },
+  {
+    "id": "806b57bd27695e2f97a980805af328ab",
+    "source": "maxell",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:49:35.596185+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.maxell.com.np/product/asus-rog-strix-scar-16-g635lw-core-ultra-9-275hx-rtx-5080-16gb-32gb-ram-2tb-ssd-laptop",
+        "lookup_id": "81a827dd5750414ab9893ad04ce0a213"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.maxell.com.np/product/asus-vivobook-15-x1504va-intel-core-7-150u-156-inch-full-hd-laptop",
+        "lookup_id": "81a827dd5750414ab9893ad04ce0a213"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.maxell.com.np/product/asus-vivo-14-flip-tp3407aa-sg065w-core-ultra-7-355-16gb-ram-512gb-ssd-oled-touchscreen-laptop",
+        "lookup_id": "81a827dd5750414ab9893ad04ce0a213"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://www.maxell.com.np/product/asus-rog-strix-g16-2023-g614ju-n3122w-intel-core-i7-13650hx-processor-16gb-ram-1tb-ssd-storage-nvidia-rtx-4050-graphics-16-wuxga-165hz-display-2-years-authorized-warranty",
+        "lookup_id": "81a827dd5750414ab9893ad04ce0a213"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.maxell.com.np/product/asus-rog-zephyrus-g16-gu605cr-2025-intel-ultra-9-285h-processor-32gb-ram-2tb-ssd-nvidia-geforce-rtx-5070ti-12gb-graphics-16-25k-2560-x-1600-240hz-100-dci-p3-oled-display-2-years-international-warranty-1-year-asus-perfect-warranty",
+        "lookup_id": "81a827dd5750414ab9893ad04ce0a213"
+      },
+      {
+        "stage": "discovery",
+        "code": "model_mismatch",
+        "lookup_id": "81a827dd5750414ab9893ad04ce0a213"
+      }
+    ]
+  },
+  {
+    "id": "8639cc54ae415c6e84ababb85c7ecfe5",
+    "source": "hukut",
+    "status": "unavailable",
+    "started_at": "2026-11-23T00:49:35.593330+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "81a827dd5750414ab9893ad04ce0a213"
+      }
+    ]
+  }
+]

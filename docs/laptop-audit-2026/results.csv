@@ -1,0 +1,51 @@
+number,query,lookup_http,search_http,total,visible_cards,priced_results,price_range_first_page,seconds,outcome,screenshot
+1,MacBook Air 13 M5,200,200,0,0,0,—,17.4,no_results,search-01.png
+2,MacBook Air 15 M5,200,200,0,0,0,—,16.8,no_results,search-02.png
+3,MacBook Pro 14 M5,200,200,0,0,0,—,17.8,no_results,search-03.png
+4,MacBook Pro 14 M5 Pro,200,200,0,0,0,—,17.8,no_results,search-04.png
+5,MacBook Pro 16 M5 Max,200,200,0,0,0,—,17.8,no_results,search-05.png
+6,ASUS Zenbook 14 OLED,200,200,1,1,1,"NPR 164,000–164,000",17.7,results_need_identity_review,search-06.png
+7,ASUS Zenbook S 14,200,200,0,0,0,—,17.9,no_results,search-07.png
+8,ASUS Vivobook S 14 OLED,200,200,0,0,0,—,17.9,no_results,search-08.png
+9,ASUS ProArt P16,200,200,0,0,0,—,17.6,no_results,search-09.png
+10,ASUS ROG Zephyrus G14,200,200,0,0,0,—,17.8,no_results,search-10.png
+11,Dell XPS 13,200,200,1,2,1,"NPR 147,000–147,000",17.6,results_need_identity_review,search-11.png
+12,Dell XPS 14,200,200,0,0,0,—,17.9,no_results,search-12.png
+13,Dell XPS 16,200,200,0,0,0,—,17.9,no_results,search-13.png
+14,Dell Inspiron 14 Plus,200,200,0,0,0,—,17.5,no_results,search-14.png
+15,Dell Alienware 16,200,200,1,2,1,"NPR 178,000–178,000",17.6,results_need_identity_review,search-15.png
+16,HP OmniBook Ultra Flip 14,200,200,1,1,1,"NPR 142,000–142,000",17.9,results_need_identity_review,search-16.png
+17,HP OmniBook X 14,200,200,2,2,2,"NPR 142,000–142,000",15.7,results_need_identity_review,search-17.png
+18,HP Spectre x360 14,200,200,0,0,0,—,5.8,no_results,search-18.png
+19,HP Envy 16,200,200,0,0,0,—,6.0,no_results,search-19.png
+20,HP Omen 16,200,200,0,0,0,—,5.8,no_results,search-20.png
+21,Lenovo Yoga Slim 7i,200,200,0,0,0,—,18.0,no_results,search-21.png
+22,Lenovo Yoga Pro 9i,200,200,0,0,0,—,17.8,no_results,search-22.png
+23,Lenovo ThinkPad X1 Carbon,200,200,0,0,0,—,17.8,no_results,search-23.png
+24,Lenovo ThinkPad T14,200,200,0,0,0,—,17.8,no_results,search-24.png
+25,Lenovo Legion Pro 7i,200,200,0,0,0,—,17.7,no_results,search-25.png
+26,Acer Swift Go 14,200,200,0,0,0,—,17.6,no_results,search-26.png
+27,Acer Swift 16 AI,200,200,0,0,0,—,18.0,no_results,search-27.png
+28,Acer Aspire 16 AI,200,200,0,0,0,—,17.6,no_results,search-28.png
+29,Acer Nitro V 16,200,200,0,0,0,—,17.6,no_results,search-29.png
+30,Acer Predator Helios Neo 16,200,200,0,0,0,—,18.0,no_results,search-30.png
+31,MSI Prestige 14 AI Evo,200,200,0,0,0,—,17.9,no_results,search-31.png
+32,MSI Stealth 16 AI Studio,200,200,0,0,0,—,17.9,no_results,search-32.png
+33,MSI Raider 18 HX,200,200,0,0,0,—,17.9,no_results,search-33.png
+34,MSI Cyborg 15,200,200,2,2,2,"NPR 100,000–109,000",17.5,results_need_identity_review,search-34.png
+35,MSI Vector 16 HX,200,200,0,0,0,—,18.0,no_results,search-35.png
+36,Samsung Galaxy Book6 Ultra,200,200,0,0,0,—,18.0,no_results,search-36.png
+37,Samsung Galaxy Book6 Pro,200,200,0,0,0,—,17.8,no_results,search-37.png
+38,Microsoft Surface Laptop,200,200,0,0,0,—,17.7,no_results,search-38.png
+39,Microsoft Surface Pro,200,200,0,0,0,—,17.9,no_results,search-39.png
+40,Framework Laptop 13,200,200,0,0,0,—,17.9,no_results,search-40.png
+41,Framework Laptop 16,200,200,0,0,0,—,17.9,no_results,search-41.png
+42,Razer Blade 14,200,200,0,0,0,—,5.8,no_results,search-42.png
+43,Razer Blade 16,200,200,0,0,0,—,10.7,no_results,search-43.png
+44,LG Gram Pro 16,200,200,0,0,0,—,17.8,no_results,search-44.png
+45,Huawei MateBook X Pro,200,200,0,0,0,—,17.9,no_results,search-45.png
+46,Microsoft Surface Laptop Studio 2,200,200,0,0,0,—,18.1,no_results,search-46.png
+47,Gigabyte Aero 16 OLED,200,200,0,0,0,—,18.0,no_results,search-47.png
+48,Gigabyte Aorus Master 16,200,200,0,0,0,—,17.9,no_results,search-48.png
+49,Microsoft Surface Laptop Go,200,200,0,0,0,—,17.9,no_results,search-49.png
+50,Apple MacBook Neo,200,200,0,0,0,—,18.1,no_results,search-50.png

@@ -1,0 +1,11 @@
+# Application versions exercised locally; psycopg needs networked deployment verification.
+fastapi==0.141.1
+uvicorn==0.54.0
+SQLAlchemy==2.0.51
+psycopg[binary]==3.3.6
+pydantic==2.13.4
+pydantic-settings==2.15.0
+beautifulsoup4==4.15.0
+httpx==0.28.1
+httpcore==1.0.9
+

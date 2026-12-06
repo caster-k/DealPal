@@ -1,0 +1,460 @@
+[
+  {
+    "source": "infotechs",
+    "status": "unavailable",
+    "started_at": "2026-11-22T14:34:49.175367+00:00",
+    "finished_at": "2026-11-22T14:35:29.458429+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "fetch",
+        "url": "https://infotechsnepal.com.np/?s=Apple+MacBook+Pro",
+        "code": "HTTPStatusError",
+        "http_status": 503,
+        "lookup_id": "65562644d8b446e7bdd35bfa2d4140af"
+      }
+    ]
+  },
+  {
+    "source": "megatech",
+    "status": "unavailable",
+    "started_at": "2026-11-22T14:34:49.175061+00:00",
+    "finished_at": "2026-11-22T14:34:51.553130+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "65562644d8b446e7bdd35bfa2d4140af"
+      }
+    ]
+  },
+  {
+    "source": "neostore",
+    "status": "unavailable",
+    "started_at": "2026-11-22T14:34:49.174670+00:00",
+    "finished_at": "2026-11-22T14:35:30.217544+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "budget",
+        "url": "https://www.neostore.com.np/product/apple-macbook-air-m5-8-core-gpu-10-core-cpu-16gb-unified-memory-512gb-ssd-13-6-inch-liquid-display",
+        "code": "time_budget",
+        "lookup_id": "65562644d8b446e7bdd35bfa2d4140af"
+      }
+    ]
+  },
+  {
+    "source": "nagmani",
+    "status": "unavailable",
+    "started_at": "2026-11-22T14:34:49.174348+00:00",
+    "finished_at": "2026-11-22T14:34:55.686844+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://nagmani.com.np/rapoo-pd20i-typec-to-lightning-cable",
+        "lookup_id": "65562644d8b446e7bdd35bfa2d4140af"
+      },
+      {
+        "stage": "discovery",
+        "code": "model_mismatch",
+        "lookup_id": "65562644d8b446e7bdd35bfa2d4140af"
+      }
+    ]
+  },
+  {
+    "source": "mudita",
+    "status": "partial",
+    "started_at": "2026-11-22T14:34:49.174080+00:00",
+    "finished_at": "2026-11-22T14:35:32.070112+00:00",
+    "imported": 1,
+    "errors": [
+      {
+        "stage": "budget",
+        "url": "https://mudita.com.np/apple-macbook-neo-8gb-256gb-citrus.html",
+        "code": "time_budget",
+        "lookup_id": "65562644d8b446e7bdd35bfa2d4140af"
+      }
+    ]
+  },
+  {
+    "source": "bigbyte",
+    "status": "partial",
+    "started_at": "2026-11-22T14:34:49.173807+00:00",
+    "finished_at": "2026-11-22T14:35:08.675063+00:00",
+    "imported": 5,
+    "errors": [
+      {
+        "stage": "parse",
+        "url": "https://bigbyte.com.np/apple-macbook-pro-16-m2-pro-12-core-16gb-1tb/",
+        "code": "unsupported_format",
+        "lookup_id": "65562644d8b446e7bdd35bfa2d4140af"
+      }
+    ]
+  },
+  {
+    "source": "oliz",
+    "status": "completed",
+    "started_at": "2026-11-22T14:34:49.171977+00:00",
+    "finished_at": "2026-11-22T14:35:05.443176+00:00",
+    "imported": 10,
+    "errors": []
+  },
+  {
+    "source": "itti",
+    "status": "unavailable",
+    "started_at": "2026-11-22T14:34:49.171767+00:00",
+    "finished_at": "2026-11-22T14:34:53.724027+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "unsupported_page_type",
+        "lookup_id": "65562644d8b446e7bdd35bfa2d4140af"
+      }
+    ]
+  },
+  {
+    "source": "maxell",
+    "status": "completed",
+    "started_at": "2026-11-22T14:34:49.171445+00:00",
+    "finished_at": "2026-11-22T14:35:06.203600+00:00",
+    "imported": 4,
+    "errors": []
+  },
+  {
+    "source": "hukut",
+    "status": "unavailable",
+    "started_at": "2026-11-22T14:34:49.171150+00:00",
+    "finished_at": "2026-11-22T14:34:52.649864+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "65562644d8b446e7bdd35bfa2d4140af"
+      }
+    ]
+  },
+  {
+    "source": "infotechs",
+    "status": "partial",
+    "started_at": "2026-11-22T14:33:52.527142+00:00",
+    "finished_at": "2026-11-22T14:34:32.821182+00:00",
+    "imported": 3,
+    "errors": [
+      {
+        "stage": "budget",
+        "url": "https://infotechsnepal.com.np/laptops/lenovo/loq-series/",
+        "code": "time_budget",
+        "lookup_id": "bed1fc52344c42769a2fa58ec56e02b5"
+      }
+    ]
+  },
+  {
+    "source": "megatech",
+    "status": "unavailable",
+    "started_at": "2026-11-22T14:33:52.526926+00:00",
+    "finished_at": "2026-11-22T14:34:09.227124+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://www.megatech.com.np/product/lenovo-loq-27q-10-monitor-27-display/",
+        "lookup_id": "bed1fc52344c42769a2fa58ec56e02b5"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/lenovo-ideacentre-aio-ultra-5-226v-16gb-lpddr5x-8533-ram-512gb-ssd-27-fhd-ips-display/",
+        "lookup_id": "bed1fc52344c42769a2fa58ec56e02b5"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/lenovo-ideacentre-aio-ultra-5-226v-16gb-lpddr5x-ram-512gb-ssd-integrated-intel-arc-graphics-130v-23-8-fhd-ips-display/",
+        "lookup_id": "bed1fc52344c42769a2fa58ec56e02b5"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/lenovo-legion-r27qc-30-price-in-nepal/",
+        "lookup_id": "bed1fc52344c42769a2fa58ec56e02b5"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/lenovo-legion-27u-10-price-in-nepal/",
+        "lookup_id": "bed1fc52344c42769a2fa58ec56e02b5"
+      },
+      {
+        "stage": "matching",
+        "code": "model_mismatch",
+        "url": "https://www.megatech.com.np/product/lenovo-legion-pro-32ud-10-price-in-nepal/",
+        "lookup_id": "bed1fc52344c42769a2fa58ec56e02b5"
+      },
+      {
+        "stage": "discovery",
+        "code": "model_mismatch",
+        "lookup_id": "bed1fc52344c42769a2fa58ec56e02b5"
+      }
+    ]
+  },
+  {
+    "source": "neostore",
+    "status": "unavailable",
+    "started_at": "2026-11-22T14:33:52.526701+00:00",
+    "finished_at": "2026-11-22T14:34:33.809461+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "parse",
+        "url": "https://www.neostore.com.np/product/lenovo-loq-2025-13th-generation-intel-core-i7-13700hx-processor-24gb-ram-512gb-ssd-nvidia-geforce-rt-5060-8gb-graphics-15-6-inch-fhd-144hz-100-srgb-ips-display",
+        "code": "currency_unverified",
+        "lookup_id": "bed1fc52344c42769a2fa58ec56e02b5"
+      },
+      {
+        "stage": "budget",
+        "url": "https://www.neostore.com.np/product-category/lenovo-laptop",
+        "code": "time_budget",
+        "lookup_id": "bed1fc52344c42769a2fa58ec56e02b5"
+      }
+    ]
+  },
+  {
+    "source": "nagmani",
+    "status": "completed",
+    "started_at": "2026-11-22T14:33:52.525855+00:00",
+    "finished_at": "2026-11-22T14:34:09.916913+00:00",
+    "imported": 6,
+    "errors": []
+  },
+  {
+    "source": "mudita",
+    "status": "partial",
+    "started_at": "2026-11-22T14:33:52.523747+00:00",
+    "finished_at": "2026-11-22T14:34:36.101080+00:00",
+    "imported": 1,
+    "errors": [
+      {
+        "stage": "budget",
+        "url": "https://mudita.com.np/lenovo-loq-15ahp9-ryzen-7-4050-price-nepal.html",
+        "code": "time_budget",
+        "lookup_id": "bed1fc52344c42769a2fa58ec56e02b5"
+      }
+    ]
+  },
+  {
+    "source": "bigbyte",
+    "status": "partial",
+    "started_at": "2026-11-22T14:33:52.523403+00:00",
+    "finished_at": "2026-11-22T14:34:10.544953+00:00",
+    "imported": 5,
+    "errors": [
+      {
+        "stage": "parse",
+        "url": "https://bigbyte.com.np/lenovo-loq-15-gaming-laptop-intel-core-i5-rtx-5050/",
+        "code": "unsupported_format",
+        "lookup_id": "bed1fc52344c42769a2fa58ec56e02b5"
+      }
+    ]
+  },
+  {
+    "source": "oliz",
+    "status": "unavailable",
+    "started_at": "2026-11-22T14:33:52.523034+00:00",
+    "finished_at": "2026-11-22T14:33:54.977759+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "bed1fc52344c42769a2fa58ec56e02b5"
+      }
+    ]
+  },
+  {
+    "source": "itti",
+    "status": "partial",
+    "started_at": "2026-11-22T14:33:52.522758+00:00",
+    "finished_at": "2026-11-22T14:34:09.261836+00:00",
+    "imported": 6,
+    "errors": [
+      {
+        "stage": "parse",
+        "url": "https://itti.com.np/product/lenovo-loq-gaming-laptop-i7-4050-price-nepal",
+        "code": "identity_mismatch",
+        "lookup_id": "bed1fc52344c42769a2fa58ec56e02b5"
+      }
+    ]
+  },
+  {
+    "source": "maxell",
+    "status": "completed",
+    "started_at": "2026-11-22T14:33:52.522418+00:00",
+    "finished_at": "2026-11-22T14:34:09.475039+00:00",
+    "imported": 6,
+    "errors": []
+  },
+  {
+    "source": "hukut",
+    "status": "unavailable",
+    "started_at": "2026-11-22T14:33:52.522101+00:00",
+    "finished_at": "2026-11-22T14:33:54.598098+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "bed1fc52344c42769a2fa58ec56e02b5"
+      }
+    ]
+  },
+  {
+    "source": "infotechs",
+    "status": "unavailable",
+    "started_at": "2026-11-22T14:32:55.608062+00:00",
+    "finished_at": "2026-11-22T14:33:36.196181+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "fetch",
+        "url": "https://infotechsnepal.com.np/?s=ASUS+TUF+A15",
+        "code": "HTTPStatusError",
+        "http_status": 503,
+        "lookup_id": "20c9945ae1c4429faa38624b10af4209"
+      }
+    ]
+  },
+  {
+    "source": "megatech",
+    "status": "unavailable",
+    "started_at": "2026-11-22T14:32:55.607724+00:00",
+    "finished_at": "2026-11-22T14:32:58.047238+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "20c9945ae1c4429faa38624b10af4209"
+      }
+    ]
+  },
+  {
+    "source": "neostore",
+    "status": "unavailable",
+    "started_at": "2026-11-22T14:32:55.607401+00:00",
+    "finished_at": "2026-11-22T14:33:37.270485+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "parse",
+        "url": "https://www.neostore.com.np/product/asus-tuf-gaming-t500---intel-5-210h-16-gb-512-ssd-rtx-3050-6gb-t500mv-05210h246w",
+        "code": "currency_unverified",
+        "lookup_id": "20c9945ae1c4429faa38624b10af4209"
+      },
+      {
+        "stage": "parse",
+        "url": "https://www.neostore.com.np/product/asus-vivo-14-flip-wuxga-oled-touch-intel-core-ultra-5-226v-16gb-ram-512gb-ssd-intel-arc-graphics-tp3407sa-sg157w",
+        "code": "currency_unverified",
+        "lookup_id": "20c9945ae1c4429faa38624b10af4209"
+      },
+      {
+        "stage": "budget",
+        "url": "https://www.neostore.com.np/product/asus-rog-strix-scar-15-g533zw-hf144w---i9-12900h-16gb-1tb-ssd-rtx-3070ti-8gb-gddr6-fhd",
+        "code": "time_budget",
+        "lookup_id": "20c9945ae1c4429faa38624b10af4209"
+      }
+    ]
+  },
+  {
+    "source": "nagmani",
+    "status": "completed",
+    "started_at": "2026-11-22T14:32:55.606452+00:00",
+    "finished_at": "2026-11-22T14:33:12.662565+00:00",
+    "imported": 4,
+    "errors": []
+  },
+  {
+    "source": "mudita",
+    "status": "partial",
+    "started_at": "2026-11-22T14:32:55.606145+00:00",
+    "finished_at": "2026-11-22T14:33:39.387567+00:00",
+    "imported": 3,
+    "errors": [
+      {
+        "stage": "robots",
+        "code": "robots_denied",
+        "url": "https://mudita.com.np/catalogsearch/result/?q=ASUS+TUF+A15",
+        "lookup_id": "20c9945ae1c4429faa38624b10af4209"
+      },
+      {
+        "stage": "budget",
+        "url": "https://mudita.com.np/laptops-nepal/by-brand/asus/tuf-series.html",
+        "code": "time_budget",
+        "lookup_id": "20c9945ae1c4429faa38624b10af4209"
+      }
+    ]
+  },
+  {
+    "source": "bigbyte",
+    "status": "completed",
+    "started_at": "2026-11-22T14:32:55.605837+00:00",
+    "finished_at": "2026-11-22T14:33:14.010323+00:00",
+    "imported": 6,
+    "errors": []
+  },
+  {
+    "source": "oliz",
+    "status": "unavailable",
+    "started_at": "2026-11-22T14:32:55.605490+00:00",
+    "finished_at": "2026-11-22T14:32:58.402610+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "20c9945ae1c4429faa38624b10af4209"
+      }
+    ]
+  },
+  {
+    "source": "itti",
+    "status": "unavailable",
+    "started_at": "2026-11-22T14:32:55.605259+00:00",
+    "finished_at": "2026-11-22T14:33:00.486444+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "unsupported_page_type",
+        "lookup_id": "20c9945ae1c4429faa38624b10af4209"
+      }
+    ]
+  },
+  {
+    "source": "maxell",
+    "status": "completed",
+    "started_at": "2026-11-22T14:32:55.604828+00:00",
+    "finished_at": "2026-11-22T14:33:12.750717+00:00",
+    "imported": 5,
+    "errors": []
+  },
+  {
+    "source": "hukut",
+    "status": "unavailable",
+    "started_at": "2026-11-22T14:32:55.604372+00:00",
+    "finished_at": "2026-11-22T14:32:58.078136+00:00",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates",
+        "lookup_id": "20c9945ae1c4429faa38624b10af4209"
+      }
+    ]
+  }
+]

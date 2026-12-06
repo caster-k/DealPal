@@ -1,0 +1,2465 @@
+{
+  "description": "400 distinct product search inputs. Earbuds are split 25 wired / 25 wireless. Model names include historical and international products; no current Nepal stock, prices or retailer coverage are assumed. Queries are not imported into the catalog.",
+  "source_notes": "Manufacturer catalogues used to cross-check representative names; not every model has an individually verified retailer listing.",
+  "reference_catalogues": [
+    "https://help.goalzero.com/hc/en-us/sections/38334417074075-Power-Bank-User-Guides",
+    "https://www.anker.com/uk/collections/power-banks",
+    "https://us.ugreen.com/collections/power-bank",
+    "https://www.fiio.com/earphones",
+    "https://vornado.com/collections/circulators-fans-manuals",
+    "https://www.honeywellairs.com/product-category/fans/",
+    "https://www.mi.com/global/product/xiaomi-smart-desktop-air-circulation-fan/"
+  ],
+  "cases": [
+    {
+      "id": "smartphones-01",
+      "group": "smartphones",
+      "query": "samsung s25 ultra 12gb ram 256gb",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-02",
+      "group": "smartphones",
+      "query": "s25",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-03",
+      "group": "smartphones",
+      "query": "Samsung Galaxy A56 8GB RAM 256GB",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-04",
+      "group": "smartphones",
+      "query": "OnePlus 13",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-05",
+      "group": "smartphones",
+      "query": "Samsung Galaxy S24 Ultra",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-06",
+      "group": "smartphones",
+      "query": "Samsung Galaxy S24",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-07",
+      "group": "smartphones",
+      "query": "Samsung Galaxy S23 Ultra",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-08",
+      "group": "smartphones",
+      "query": "Samsung Galaxy S23 FE",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-09",
+      "group": "smartphones",
+      "query": "Samsung Galaxy S22 Ultra",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-10",
+      "group": "smartphones",
+      "query": "Samsung Galaxy A55",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-11",
+      "group": "smartphones",
+      "query": "Samsung Galaxy A54",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-12",
+      "group": "smartphones",
+      "query": "Samsung Galaxy A35",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-13",
+      "group": "smartphones",
+      "query": "Samsung Galaxy A25",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-14",
+      "group": "smartphones",
+      "query": "Samsung Galaxy A15",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-15",
+      "group": "smartphones",
+      "query": "Samsung Galaxy Z Fold6",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-16",
+      "group": "smartphones",
+      "query": "Samsung Galaxy Z Flip6",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-17",
+      "group": "smartphones",
+      "query": "iPhone 16 Pro Max",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-18",
+      "group": "smartphones",
+      "query": "iPhone 16 Pro",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-19",
+      "group": "smartphones",
+      "query": "iPhone 16",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-20",
+      "group": "smartphones",
+      "query": "iPhone 15 Pro Max",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-21",
+      "group": "smartphones",
+      "query": "iPhone 15",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-22",
+      "group": "smartphones",
+      "query": "iPhone 14",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-23",
+      "group": "smartphones",
+      "query": "iPhone 13",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-24",
+      "group": "smartphones",
+      "query": "iPhone SE 2022",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-25",
+      "group": "smartphones",
+      "query": "Google Pixel 9 Pro",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-26",
+      "group": "smartphones",
+      "query": "Google Pixel 9",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-27",
+      "group": "smartphones",
+      "query": "Google Pixel 8 Pro",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-28",
+      "group": "smartphones",
+      "query": "Google Pixel 8a",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-29",
+      "group": "smartphones",
+      "query": "Google Pixel 7a",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-30",
+      "group": "smartphones",
+      "query": "OnePlus 12",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-31",
+      "group": "smartphones",
+      "query": "OnePlus 12R",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-32",
+      "group": "smartphones",
+      "query": "OnePlus Nord 4",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-33",
+      "group": "smartphones",
+      "query": "Nothing Phone 2",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-34",
+      "group": "smartphones",
+      "query": "Nothing Phone 2a",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-35",
+      "group": "smartphones",
+      "query": "CMF Phone 1",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-36",
+      "group": "smartphones",
+      "query": "Xiaomi 14",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-37",
+      "group": "smartphones",
+      "query": "Xiaomi 14 Ultra",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-38",
+      "group": "smartphones",
+      "query": "Redmi Note 13 Pro",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-39",
+      "group": "smartphones",
+      "query": "Redmi Note 13",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-40",
+      "group": "smartphones",
+      "query": "POCO X6 Pro",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-41",
+      "group": "smartphones",
+      "query": "POCO F6",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-42",
+      "group": "smartphones",
+      "query": "Realme GT 6",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-43",
+      "group": "smartphones",
+      "query": "Realme 12 Pro",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-44",
+      "group": "smartphones",
+      "query": "Vivo V30",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-45",
+      "group": "smartphones",
+      "query": "Vivo X100 Pro",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-46",
+      "group": "smartphones",
+      "query": "Oppo Reno12",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-47",
+      "group": "smartphones",
+      "query": "Oppo Find X7 Ultra",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-48",
+      "group": "smartphones",
+      "query": "Motorola Edge 50 Pro",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-49",
+      "group": "smartphones",
+      "query": "Honor 200",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "smartphones-50",
+      "group": "smartphones",
+      "query": "Asus ROG Phone 8",
+      "expected_category": "smartphone"
+    },
+    {
+      "id": "powerbanks-01",
+      "group": "powerbanks",
+      "query": "Anker 737 Power Bank 24000mAh",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-02",
+      "group": "powerbanks",
+      "query": "Anker Prime Power Bank 27650mAh 250W",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-03",
+      "group": "powerbanks",
+      "query": "Anker Prime Power Bank 20000mAh 200W",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-04",
+      "group": "powerbanks",
+      "query": "Anker Prime Power Bank 12000mAh 130W",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-05",
+      "group": "powerbanks",
+      "query": "Anker 733 Power Bank",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-06",
+      "group": "powerbanks",
+      "query": "Anker 633 Magnetic Power Bank",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-07",
+      "group": "powerbanks",
+      "query": "Anker 622 Magnetic Power Bank",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-08",
+      "group": "powerbanks",
+      "query": "Anker 621 Magnetic Power Bank",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-09",
+      "group": "powerbanks",
+      "query": "Anker MagGo Power Bank 10000mAh 15W",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-10",
+      "group": "powerbanks",
+      "query": "Anker MagGo Power Bank 6600mAh",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-11",
+      "group": "powerbanks",
+      "query": "Anker Nano Power Bank 10000mAh 30W",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-12",
+      "group": "powerbanks",
+      "query": "Anker Nano Power Bank 5000mAh USB C",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-13",
+      "group": "powerbanks",
+      "query": "Anker PowerCore 10000 Power Bank",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-14",
+      "group": "powerbanks",
+      "query": "Anker PowerCore 20100 Power Bank",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-15",
+      "group": "powerbanks",
+      "query": "Anker PowerCore Essential 20000 Power Bank",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-16",
+      "group": "powerbanks",
+      "query": "Anker PowerCore Slim 10000 PD Power Bank",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-17",
+      "group": "powerbanks",
+      "query": "Anker PowerCore III Elite 25600 Power Bank",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-18",
+      "group": "powerbanks",
+      "query": "Goal Zero Venture 35 Power Bank",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-19",
+      "group": "powerbanks",
+      "query": "Goal Zero Venture 75 Power Bank",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-20",
+      "group": "powerbanks",
+      "query": "Goal Zero Sherpa 100AC Power Bank",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-21",
+      "group": "powerbanks",
+      "query": "UGREEN Nexode Power Bank 25000mAh 200W",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-22",
+      "group": "powerbanks",
+      "query": "UGREEN Nexode Power Bank 20000mAh 130W",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-23",
+      "group": "powerbanks",
+      "query": "UGREEN Nexode Power Bank 12000mAh 100W",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-24",
+      "group": "powerbanks",
+      "query": "UGREEN Power Bank 25000mAh 145W",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-25",
+      "group": "powerbanks",
+      "query": "UGREEN Magnetic Power Bank 10000mAh",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-26",
+      "group": "powerbanks",
+      "query": "UGREEN Nexode Power Bank 20000mAh 165W",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-27",
+      "group": "powerbanks",
+      "query": "Xiaomi Power Bank 3 20000mAh",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-28",
+      "group": "powerbanks",
+      "query": "Xiaomi Power Bank 3 Ultra Compact 10000mAh",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-29",
+      "group": "powerbanks",
+      "query": "Xiaomi 33W Power Bank 10000mAh Pocket Edition Pro",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-30",
+      "group": "powerbanks",
+      "query": "Xiaomi 22.5W Power Bank 10000mAh",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-31",
+      "group": "powerbanks",
+      "query": "Xiaomi 50W Power Bank 20000mAh",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-32",
+      "group": "powerbanks",
+      "query": "Redmi Power Bank 10000mAh",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-33",
+      "group": "powerbanks",
+      "query": "Redmi Power Bank 20000mAh",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-34",
+      "group": "powerbanks",
+      "query": "Baseus Blade Power Bank 100W 20000mAh",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-35",
+      "group": "powerbanks",
+      "query": "Baseus Blade HD Power Bank 100W",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-36",
+      "group": "powerbanks",
+      "query": "Baseus Adaman Power Bank 20000mAh 65W",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-37",
+      "group": "powerbanks",
+      "query": "Baseus Adaman Power Bank 20000mAh 22.5W",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-38",
+      "group": "powerbanks",
+      "query": "Baseus Bipow Power Bank 10000mAh",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-39",
+      "group": "powerbanks",
+      "query": "Baseus Bipow Power Bank 20000mAh",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-40",
+      "group": "powerbanks",
+      "query": "Baseus Magnetic Mini Power Bank 6000mAh",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-41",
+      "group": "powerbanks",
+      "query": "Belkin BoostCharge Power Bank 10000mAh",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-42",
+      "group": "powerbanks",
+      "query": "Belkin BoostCharge Power Bank 20000mAh",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-43",
+      "group": "powerbanks",
+      "query": "Belkin BoostCharge Magnetic Power Bank 5000mAh",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-44",
+      "group": "powerbanks",
+      "query": "Samsung EB-P3400 Power Bank 10000mAh",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-45",
+      "group": "powerbanks",
+      "query": "Samsung EB-P4520 Power Bank 20000mAh",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-46",
+      "group": "powerbanks",
+      "query": "Samsung EB-U3300 Wireless Power Bank",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-47",
+      "group": "powerbanks",
+      "query": "Nitecore NB10000 Power Bank",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-48",
+      "group": "powerbanks",
+      "query": "Nitecore NB20000 Power Bank",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-49",
+      "group": "powerbanks",
+      "query": "Sharge Shargeek 100 Power Bank",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "powerbanks-50",
+      "group": "powerbanks",
+      "query": "Zendure SuperTank Pro Power Bank",
+      "expected_category": "power_bank"
+    },
+    {
+      "id": "earphones-01",
+      "group": "earphones",
+      "query": "Sony MDR EX15AP earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-02",
+      "group": "earphones",
+      "query": "Sony MDR EX155AP earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-03",
+      "group": "earphones",
+      "query": "Sony MDR EX255AP earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-04",
+      "group": "earphones",
+      "query": "Sony MDR XB55AP earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-05",
+      "group": "earphones",
+      "query": "Sony WI C100 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-06",
+      "group": "earphones",
+      "query": "Sony WI C200 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-07",
+      "group": "earphones",
+      "query": "Sony WI C310 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-08",
+      "group": "earphones",
+      "query": "Sony WI XB400 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-09",
+      "group": "earphones",
+      "query": "JBL C100SI earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-10",
+      "group": "earphones",
+      "query": "JBL C150SI earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-11",
+      "group": "earphones",
+      "query": "JBL C200SI earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-12",
+      "group": "earphones",
+      "query": "JBL Endurance Run earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-13",
+      "group": "earphones",
+      "query": "JBL Endurance Run 2 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-14",
+      "group": "earphones",
+      "query": "JBL Tune 110 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-15",
+      "group": "earphones",
+      "query": "JBL Tune 160 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-16",
+      "group": "earphones",
+      "query": "JBL Tune 205 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-17",
+      "group": "earphones",
+      "query": "JBL Tune 210 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-18",
+      "group": "earphones",
+      "query": "JBL Tune 290 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-19",
+      "group": "earphones",
+      "query": "JBL Tune 310C earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-20",
+      "group": "earphones",
+      "query": "JBL Tune 125BT earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-21",
+      "group": "earphones",
+      "query": "Sennheiser CX 80S earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-22",
+      "group": "earphones",
+      "query": "Sennheiser CX 300S earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-23",
+      "group": "earphones",
+      "query": "Sennheiser IE 100 Pro earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-24",
+      "group": "earphones",
+      "query": "Sennheiser IE 200 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-25",
+      "group": "earphones",
+      "query": "Sennheiser IE 300 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-26",
+      "group": "earphones",
+      "query": "Sennheiser IE 600 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-27",
+      "group": "earphones",
+      "query": "Sennheiser IE 900 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-28",
+      "group": "earphones",
+      "query": "Shure SE215 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-29",
+      "group": "earphones",
+      "query": "Shure SE425 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-30",
+      "group": "earphones",
+      "query": "Shure SE535 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-31",
+      "group": "earphones",
+      "query": "Shure SE846 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-32",
+      "group": "earphones",
+      "query": "Audio Technica ATH E40 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-33",
+      "group": "earphones",
+      "query": "Audio Technica ATH E50 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-34",
+      "group": "earphones",
+      "query": "Audio Technica ATH E70 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-35",
+      "group": "earphones",
+      "query": "Final Audio E1000 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-36",
+      "group": "earphones",
+      "query": "Final Audio E2000 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-37",
+      "group": "earphones",
+      "query": "Final Audio E3000 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-38",
+      "group": "earphones",
+      "query": "Final Audio E4000 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-39",
+      "group": "earphones",
+      "query": "Final Audio E5000 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-40",
+      "group": "earphones",
+      "query": "FiiO FD1 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-41",
+      "group": "earphones",
+      "query": "FiiO FD3 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-42",
+      "group": "earphones",
+      "query": "FiiO FD5 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-43",
+      "group": "earphones",
+      "query": "FiiO FD7 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-44",
+      "group": "earphones",
+      "query": "FiiO FH3 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-45",
+      "group": "earphones",
+      "query": "FiiO FH5s earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-46",
+      "group": "earphones",
+      "query": "FiiO FH7s earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-47",
+      "group": "earphones",
+      "query": "FiiO FH9 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-48",
+      "group": "earphones",
+      "query": "FiiO JH3 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-49",
+      "group": "earphones",
+      "query": "FiiO JD3 earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earphones-50",
+      "group": "earphones",
+      "query": "FiiO FA7S earphones",
+      "expected_category": "headphones"
+    },
+    {
+      "id": "earbuds_wired_wireless-01",
+      "group": "earbuds_wired_wireless",
+      "query": "Apple EarPods USB C wired earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wired"
+    },
+    {
+      "id": "earbuds_wired_wireless-02",
+      "group": "earbuds_wired_wireless",
+      "query": "Apple EarPods Lightning wired earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wired"
+    },
+    {
+      "id": "earbuds_wired_wireless-03",
+      "group": "earbuds_wired_wireless",
+      "query": "Apple EarPods 3.5mm wired earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wired"
+    },
+    {
+      "id": "earbuds_wired_wireless-04",
+      "group": "earbuds_wired_wireless",
+      "query": "FiiO FF1 wired earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wired"
+    },
+    {
+      "id": "earbuds_wired_wireless-05",
+      "group": "earbuds_wired_wireless",
+      "query": "FiiO FF3 wired earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wired"
+    },
+    {
+      "id": "earbuds_wired_wireless-06",
+      "group": "earbuds_wired_wireless",
+      "query": "FiiO FF3S wired earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wired"
+    },
+    {
+      "id": "earbuds_wired_wireless-07",
+      "group": "earbuds_wired_wireless",
+      "query": "FiiO FF5 wired earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wired"
+    },
+    {
+      "id": "earbuds_wired_wireless-08",
+      "group": "earbuds_wired_wireless",
+      "query": "FiiO EM5 wired earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wired"
+    },
+    {
+      "id": "earbuds_wired_wireless-09",
+      "group": "earbuds_wired_wireless",
+      "query": "JBL Tune 305C wired earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wired"
+    },
+    {
+      "id": "earbuds_wired_wireless-10",
+      "group": "earbuds_wired_wireless",
+      "query": "JBL T205 wired earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wired"
+    },
+    {
+      "id": "earbuds_wired_wireless-11",
+      "group": "earbuds_wired_wireless",
+      "query": "VE Monk Plus wired earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wired"
+    },
+    {
+      "id": "earbuds_wired_wireless-12",
+      "group": "earbuds_wired_wireless",
+      "query": "VE Monk Lite wired earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wired"
+    },
+    {
+      "id": "earbuds_wired_wireless-13",
+      "group": "earbuds_wired_wireless",
+      "query": "Yincrow X6 wired earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wired"
+    },
+    {
+      "id": "earbuds_wired_wireless-14",
+      "group": "earbuds_wired_wireless",
+      "query": "NiceHCK EB2S wired earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wired"
+    },
+    {
+      "id": "earbuds_wired_wireless-15",
+      "group": "earbuds_wired_wireless",
+      "query": "NiceHCK EB2 wired earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wired"
+    },
+    {
+      "id": "earbuds_wired_wireless-16",
+      "group": "earbuds_wired_wireless",
+      "query": "Moondrop Chaconne wired earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wired"
+    },
+    {
+      "id": "earbuds_wired_wireless-17",
+      "group": "earbuds_wired_wireless",
+      "query": "Moondrop VX Classic wired earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wired"
+    },
+    {
+      "id": "earbuds_wired_wireless-18",
+      "group": "earbuds_wired_wireless",
+      "query": "Moondrop U2 wired earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wired"
+    },
+    {
+      "id": "earbuds_wired_wireless-19",
+      "group": "earbuds_wired_wireless",
+      "query": "Sennheiser MX 375 wired earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wired"
+    },
+    {
+      "id": "earbuds_wired_wireless-20",
+      "group": "earbuds_wired_wireless",
+      "query": "Sennheiser MX 365 wired earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wired"
+    },
+    {
+      "id": "earbuds_wired_wireless-21",
+      "group": "earbuds_wired_wireless",
+      "query": "Sony MDR E9LP wired earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wired"
+    },
+    {
+      "id": "earbuds_wired_wireless-22",
+      "group": "earbuds_wired_wireless",
+      "query": "Panasonic RP HV094 wired earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wired"
+    },
+    {
+      "id": "earbuds_wired_wireless-23",
+      "group": "earbuds_wired_wireless",
+      "query": "Philips SHE1350 wired earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wired"
+    },
+    {
+      "id": "earbuds_wired_wireless-24",
+      "group": "earbuds_wired_wireless",
+      "query": "Edifier H180 wired earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wired"
+    },
+    {
+      "id": "earbuds_wired_wireless-25",
+      "group": "earbuds_wired_wireless",
+      "query": "Edifier H185 wired earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wired"
+    },
+    {
+      "id": "earbuds_wired_wireless-26",
+      "group": "earbuds_wired_wireless",
+      "query": "Apple AirPods Pro 2 wireless earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wireless"
+    },
+    {
+      "id": "earbuds_wired_wireless-27",
+      "group": "earbuds_wired_wireless",
+      "query": "Apple AirPods 4 wireless earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wireless"
+    },
+    {
+      "id": "earbuds_wired_wireless-28",
+      "group": "earbuds_wired_wireless",
+      "query": "Apple AirPods 3 wireless earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wireless"
+    },
+    {
+      "id": "earbuds_wired_wireless-29",
+      "group": "earbuds_wired_wireless",
+      "query": "Samsung Galaxy Buds3 Pro wireless earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wireless"
+    },
+    {
+      "id": "earbuds_wired_wireless-30",
+      "group": "earbuds_wired_wireless",
+      "query": "Samsung Galaxy Buds3 wireless earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wireless"
+    },
+    {
+      "id": "earbuds_wired_wireless-31",
+      "group": "earbuds_wired_wireless",
+      "query": "Samsung Galaxy Buds2 Pro wireless earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wireless"
+    },
+    {
+      "id": "earbuds_wired_wireless-32",
+      "group": "earbuds_wired_wireless",
+      "query": "Samsung Galaxy Buds FE wireless earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wireless"
+    },
+    {
+      "id": "earbuds_wired_wireless-33",
+      "group": "earbuds_wired_wireless",
+      "query": "Sony WF 1000XM5 wireless earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wireless"
+    },
+    {
+      "id": "earbuds_wired_wireless-34",
+      "group": "earbuds_wired_wireless",
+      "query": "Sony WF C700N wireless earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wireless"
+    },
+    {
+      "id": "earbuds_wired_wireless-35",
+      "group": "earbuds_wired_wireless",
+      "query": "Sony WF C500 wireless earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wireless"
+    },
+    {
+      "id": "earbuds_wired_wireless-36",
+      "group": "earbuds_wired_wireless",
+      "query": "Google Pixel Buds Pro 2 wireless earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wireless"
+    },
+    {
+      "id": "earbuds_wired_wireless-37",
+      "group": "earbuds_wired_wireless",
+      "query": "Google Pixel Buds A Series wireless earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wireless"
+    },
+    {
+      "id": "earbuds_wired_wireless-38",
+      "group": "earbuds_wired_wireless",
+      "query": "Nothing Ear 2024 wireless earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wireless"
+    },
+    {
+      "id": "earbuds_wired_wireless-39",
+      "group": "earbuds_wired_wireless",
+      "query": "Nothing Ear a wireless earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wireless"
+    },
+    {
+      "id": "earbuds_wired_wireless-40",
+      "group": "earbuds_wired_wireless",
+      "query": "OnePlus Buds Pro 3 wireless earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wireless"
+    },
+    {
+      "id": "earbuds_wired_wireless-41",
+      "group": "earbuds_wired_wireless",
+      "query": "OnePlus Buds 3 wireless earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wireless"
+    },
+    {
+      "id": "earbuds_wired_wireless-42",
+      "group": "earbuds_wired_wireless",
+      "query": "JBL Tune Buds wireless earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wireless"
+    },
+    {
+      "id": "earbuds_wired_wireless-43",
+      "group": "earbuds_wired_wireless",
+      "query": "JBL Live Pro 2 wireless earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wireless"
+    },
+    {
+      "id": "earbuds_wired_wireless-44",
+      "group": "earbuds_wired_wireless",
+      "query": "JBL Wave Beam wireless earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wireless"
+    },
+    {
+      "id": "earbuds_wired_wireless-45",
+      "group": "earbuds_wired_wireless",
+      "query": "Soundcore Liberty 4 NC wireless earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wireless"
+    },
+    {
+      "id": "earbuds_wired_wireless-46",
+      "group": "earbuds_wired_wireless",
+      "query": "Soundcore P20i wireless earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wireless"
+    },
+    {
+      "id": "earbuds_wired_wireless-47",
+      "group": "earbuds_wired_wireless",
+      "query": "Soundcore A20i wireless earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wireless"
+    },
+    {
+      "id": "earbuds_wired_wireless-48",
+      "group": "earbuds_wired_wireless",
+      "query": "Redmi Buds 5 Pro wireless earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wireless"
+    },
+    {
+      "id": "earbuds_wired_wireless-49",
+      "group": "earbuds_wired_wireless",
+      "query": "Realme Buds Air 5 Pro wireless earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wireless"
+    },
+    {
+      "id": "earbuds_wired_wireless-50",
+      "group": "earbuds_wired_wireless",
+      "query": "Bose QuietComfort Ultra wireless earbuds",
+      "expected_category": "headphones",
+      "expected_connection": "wireless"
+    },
+    {
+      "id": "tablets-01",
+      "group": "tablets",
+      "query": "iPad A16",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-02",
+      "group": "tablets",
+      "query": "Apple iPad 10th generation tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-03",
+      "group": "tablets",
+      "query": "Apple iPad 9th generation tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-04",
+      "group": "tablets",
+      "query": "Apple iPad 8th generation tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-05",
+      "group": "tablets",
+      "query": "Apple iPad 7th generation tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-06",
+      "group": "tablets",
+      "query": "Apple iPad Air M2 11 inch tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-07",
+      "group": "tablets",
+      "query": "Apple iPad Air M2 13 inch tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-08",
+      "group": "tablets",
+      "query": "Apple iPad Air 5 tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-09",
+      "group": "tablets",
+      "query": "Apple iPad Air 4 tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-10",
+      "group": "tablets",
+      "query": "Apple iPad mini 6 tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-11",
+      "group": "tablets",
+      "query": "Apple iPad mini A17 Pro tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-12",
+      "group": "tablets",
+      "query": "Apple iPad Pro M4 11 inch tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-13",
+      "group": "tablets",
+      "query": "Apple iPad Pro M4 13 inch tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-14",
+      "group": "tablets",
+      "query": "Apple iPad Pro M2 11 inch tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-15",
+      "group": "tablets",
+      "query": "Apple iPad Pro M2 12.9 inch tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-16",
+      "group": "tablets",
+      "query": "Samsung Galaxy Tab S10 Ultra",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-17",
+      "group": "tablets",
+      "query": "Samsung Galaxy Tab S10 Plus",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-18",
+      "group": "tablets",
+      "query": "Samsung Galaxy Tab S9 Ultra",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-19",
+      "group": "tablets",
+      "query": "Samsung Galaxy Tab S9 Plus",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-20",
+      "group": "tablets",
+      "query": "Samsung Galaxy Tab S9",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-21",
+      "group": "tablets",
+      "query": "Samsung Galaxy Tab S9 FE",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-22",
+      "group": "tablets",
+      "query": "Samsung Galaxy Tab S8 Ultra",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-23",
+      "group": "tablets",
+      "query": "Samsung Galaxy Tab S8 Plus",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-24",
+      "group": "tablets",
+      "query": "Samsung Galaxy Tab S8",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-25",
+      "group": "tablets",
+      "query": "Samsung Galaxy Tab A9",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-26",
+      "group": "tablets",
+      "query": "Samsung Galaxy Tab A9 Plus",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-27",
+      "group": "tablets",
+      "query": "Samsung Galaxy Tab A8",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-28",
+      "group": "tablets",
+      "query": "Samsung Galaxy Tab A7 Lite",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-29",
+      "group": "tablets",
+      "query": "Samsung Galaxy Tab S6 Lite",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-30",
+      "group": "tablets",
+      "query": "Xiaomi Pad 6 tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-31",
+      "group": "tablets",
+      "query": "Xiaomi Pad 6S Pro tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-32",
+      "group": "tablets",
+      "query": "Xiaomi Pad 5 tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-33",
+      "group": "tablets",
+      "query": "Redmi Pad SE tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-34",
+      "group": "tablets",
+      "query": "Redmi Pad Pro tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-35",
+      "group": "tablets",
+      "query": "Redmi Pad tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-36",
+      "group": "tablets",
+      "query": "OnePlus Pad tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-37",
+      "group": "tablets",
+      "query": "OnePlus Pad 2 tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-38",
+      "group": "tablets",
+      "query": "OnePlus Pad Go tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-39",
+      "group": "tablets",
+      "query": "Lenovo Tab P12 tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-40",
+      "group": "tablets",
+      "query": "Lenovo Tab P11 Pro Gen 2 tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-41",
+      "group": "tablets",
+      "query": "Lenovo Tab M11 tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-42",
+      "group": "tablets",
+      "query": "Lenovo Tab M10 Plus Gen 3 tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-43",
+      "group": "tablets",
+      "query": "Lenovo Tab M9 tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-44",
+      "group": "tablets",
+      "query": "Lenovo Legion Tab Y700 tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-45",
+      "group": "tablets",
+      "query": "Honor Pad 9 tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-46",
+      "group": "tablets",
+      "query": "Honor Pad X9 tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-47",
+      "group": "tablets",
+      "query": "Huawei MatePad 11.5 tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-48",
+      "group": "tablets",
+      "query": "Huawei MatePad SE tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-49",
+      "group": "tablets",
+      "query": "Amazon Fire HD 10 tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "tablets-50",
+      "group": "tablets",
+      "query": "Nokia T20 tablet",
+      "expected_category": "tablet"
+    },
+    {
+      "id": "laptops-01",
+      "group": "laptops",
+      "query": "Lenovo LOQ 15IRX9 i5-13450HX 16GB RAM 512GB SSD RTX 4050",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-02",
+      "group": "laptops",
+      "query": "ASUS TUF A15 RTX 3060 16GB RAM 1TB SSD",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-03",
+      "group": "laptops",
+      "query": "ASUS TUF F15 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-04",
+      "group": "laptops",
+      "query": "ASUS TUF A16 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-05",
+      "group": "laptops",
+      "query": "ASUS ROG Strix G16 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-06",
+      "group": "laptops",
+      "query": "ASUS ROG Strix G18 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-07",
+      "group": "laptops",
+      "query": "ASUS ROG Zephyrus G14 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-08",
+      "group": "laptops",
+      "query": "ASUS ROG Zephyrus G16 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-09",
+      "group": "laptops",
+      "query": "ASUS Vivobook 15 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-10",
+      "group": "laptops",
+      "query": "ASUS Vivobook S15 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-11",
+      "group": "laptops",
+      "query": "ASUS Zenbook 14 OLED laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-12",
+      "group": "laptops",
+      "query": "ASUS Zenbook Duo laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-13",
+      "group": "laptops",
+      "query": "Lenovo LOQ 15APH8 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-14",
+      "group": "laptops",
+      "query": "Lenovo LOQ 15IAX9 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-15",
+      "group": "laptops",
+      "query": "Lenovo Legion 5 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-16",
+      "group": "laptops",
+      "query": "Lenovo Legion Pro 5i laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-17",
+      "group": "laptops",
+      "query": "Lenovo Legion Slim 5 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-18",
+      "group": "laptops",
+      "query": "Lenovo Legion 7i laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-19",
+      "group": "laptops",
+      "query": "Lenovo IdeaPad Slim 3 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-20",
+      "group": "laptops",
+      "query": "Lenovo IdeaPad Slim 5 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-21",
+      "group": "laptops",
+      "query": "Lenovo IdeaPad Gaming 3 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-22",
+      "group": "laptops",
+      "query": "Lenovo ThinkPad E14 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-23",
+      "group": "laptops",
+      "query": "Lenovo ThinkPad T14 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-24",
+      "group": "laptops",
+      "query": "Lenovo Yoga 7i laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-25",
+      "group": "laptops",
+      "query": "HP Victus 15 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-26",
+      "group": "laptops",
+      "query": "HP Victus 16 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-27",
+      "group": "laptops",
+      "query": "HP Omen 16 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-28",
+      "group": "laptops",
+      "query": "HP Pavilion 15 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-29",
+      "group": "laptops",
+      "query": "HP Envy x360 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-30",
+      "group": "laptops",
+      "query": "HP Spectre x360 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-31",
+      "group": "laptops",
+      "query": "HP ProBook 450 G10 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-32",
+      "group": "laptops",
+      "query": "Dell Inspiron 15 3530 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-33",
+      "group": "laptops",
+      "query": "Dell Inspiron 14 5430 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-34",
+      "group": "laptops",
+      "query": "Dell XPS 13 9340 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-35",
+      "group": "laptops",
+      "query": "Dell XPS 15 9530 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-36",
+      "group": "laptops",
+      "query": "Dell G15 5530 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-37",
+      "group": "laptops",
+      "query": "Dell Latitude 5440 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-38",
+      "group": "laptops",
+      "query": "Acer Nitro V15 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-39",
+      "group": "laptops",
+      "query": "Acer Nitro 5 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-40",
+      "group": "laptops",
+      "query": "Acer Predator Helios Neo 16 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-41",
+      "group": "laptops",
+      "query": "Acer Aspire 5 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-42",
+      "group": "laptops",
+      "query": "Acer Swift Go 14 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-43",
+      "group": "laptops",
+      "query": "MSI Thin GF63 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-44",
+      "group": "laptops",
+      "query": "MSI Katana 15 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-45",
+      "group": "laptops",
+      "query": "MSI Cyborg 15 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-46",
+      "group": "laptops",
+      "query": "MSI Modern 14 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-47",
+      "group": "laptops",
+      "query": "Apple MacBook Air M2 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-48",
+      "group": "laptops",
+      "query": "Apple MacBook Air M3 laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-49",
+      "group": "laptops",
+      "query": "Apple MacBook Pro M3 Pro laptop",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "laptops-50",
+      "group": "laptops",
+      "query": "Microsoft Surface Laptop 7",
+      "expected_category": "laptop"
+    },
+    {
+      "id": "fans-01",
+      "group": "fans",
+      "query": "Xiaomi Mi Smart Standing Fan 1C",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-02",
+      "group": "fans",
+      "query": "Xiaomi Mi Smart Standing Fan 2",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-03",
+      "group": "fans",
+      "query": "Xiaomi Mi Smart Standing Fan 2 Lite",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-04",
+      "group": "fans",
+      "query": "Xiaomi Smart Standing Fan 2 Pro",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-05",
+      "group": "fans",
+      "query": "Xiaomi Smart Standing Air Circulation Fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-06",
+      "group": "fans",
+      "query": "Xiaomi Smart Desktop Air Circulation Fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-07",
+      "group": "fans",
+      "query": "Vornado 133 fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-08",
+      "group": "fans",
+      "query": "Vornado 133DC fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-09",
+      "group": "fans",
+      "query": "Vornado 143 tower fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-10",
+      "group": "fans",
+      "query": "Vornado 154 tower fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-11",
+      "group": "fans",
+      "query": "Vornado 160 fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-12",
+      "group": "fans",
+      "query": "Vornado 173 tower fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-13",
+      "group": "fans",
+      "query": "Vornado 184 tower fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-14",
+      "group": "fans",
+      "query": "Vornado 270 fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-15",
+      "group": "fans",
+      "query": "Vornado 279T fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-16",
+      "group": "fans",
+      "query": "Vornado 293 fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-17",
+      "group": "fans",
+      "query": "Vornado 460 fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-18",
+      "group": "fans",
+      "query": "Vornado 530 fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-19",
+      "group": "fans",
+      "query": "Vornado 533 fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-20",
+      "group": "fans",
+      "query": "Vornado 560 fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-21",
+      "group": "fans",
+      "query": "Vornado 573 fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-22",
+      "group": "fans",
+      "query": "Vornado 630 fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-23",
+      "group": "fans",
+      "query": "Vornado 633 fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-24",
+      "group": "fans",
+      "query": "Vornado 660 fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-25",
+      "group": "fans",
+      "query": "Vornado 660 AE fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-26",
+      "group": "fans",
+      "query": "Vornado 683 pedestal fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-27",
+      "group": "fans",
+      "query": "Vornado 733 fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-28",
+      "group": "fans",
+      "query": "Vornado 783 pedestal fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-29",
+      "group": "fans",
+      "query": "Honeywell HT-900 fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-30",
+      "group": "fans",
+      "query": "Honeywell HT-904 fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-31",
+      "group": "fans",
+      "query": "Honeywell HYF290B tower fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-32",
+      "group": "fans",
+      "query": "Honeywell HYF260 tower fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-33",
+      "group": "fans",
+      "query": "Honeywell HTF210B fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-34",
+      "group": "fans",
+      "query": "Honeywell HTF090B fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-35",
+      "group": "fans",
+      "query": "Honeywell HF910 fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-36",
+      "group": "fans",
+      "query": "Honeywell HT-908 fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-37",
+      "group": "fans",
+      "query": "Honeywell HYF500 fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-38",
+      "group": "fans",
+      "query": "Honeywell HT-900E fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-39",
+      "group": "fans",
+      "query": "Dyson AM06 desk fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-40",
+      "group": "fans",
+      "query": "Dyson AM07 tower fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-41",
+      "group": "fans",
+      "query": "Dyson AM08 pedestal fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-42",
+      "group": "fans",
+      "query": "Dyson AM09 hot cool fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-43",
+      "group": "fans",
+      "query": "Dyson TP07 purifier fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-44",
+      "group": "fans",
+      "query": "Dreo Nomad One tower fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-45",
+      "group": "fans",
+      "query": "Dreo Pilot Max tower fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-46",
+      "group": "fans",
+      "query": "Dreo PolyFan 513S fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-47",
+      "group": "fans",
+      "query": "Dreo PolyFan 704S fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-48",
+      "group": "fans",
+      "query": "Dreo PolyFan 502 fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-49",
+      "group": "fans",
+      "query": "Lasko Wind Machine 3300 fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "fans-50",
+      "group": "fans",
+      "query": "Lasko B20200 box fan",
+      "expected_category": "fan"
+    },
+    {
+      "id": "other_accessories-01",
+      "group": "other_accessories",
+      "query": "Samsung Galaxy A56 screen protector",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-02",
+      "group": "other_accessories",
+      "query": "iPad A16 cover",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-03",
+      "group": "other_accessories",
+      "query": "Logitech Combo Touch iPad",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-04",
+      "group": "other_accessories",
+      "query": "Samsung Galaxy S25 Ultra screen guard",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-05",
+      "group": "other_accessories",
+      "query": "Samsung Galaxy S25 Ultra cover",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-06",
+      "group": "other_accessories",
+      "query": "Samsung Galaxy S25 screen protector",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-07",
+      "group": "other_accessories",
+      "query": "Samsung Galaxy S24 Ultra case",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-08",
+      "group": "other_accessories",
+      "query": "iPhone 16 Pro Max case",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-09",
+      "group": "other_accessories",
+      "query": "iPhone 15 screen protector",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-10",
+      "group": "other_accessories",
+      "query": "Samsung Galaxy Tab S9 cover",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-11",
+      "group": "other_accessories",
+      "query": "Spigen Liquid Air Galaxy S25 Ultra case",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-12",
+      "group": "other_accessories",
+      "query": "Spigen Ultra Hybrid iPhone 16 case",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-13",
+      "group": "other_accessories",
+      "query": "ESR iPad Air M2 case",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-14",
+      "group": "other_accessories",
+      "query": "Apple Magic Keyboard iPad Pro",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-15",
+      "group": "other_accessories",
+      "query": "Apple Pencil Pro stylus",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-16",
+      "group": "other_accessories",
+      "query": "Apple Pencil 2 stylus",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-17",
+      "group": "other_accessories",
+      "query": "Logitech Crayon stylus",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-18",
+      "group": "other_accessories",
+      "query": "Samsung S Pen stylus",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-19",
+      "group": "other_accessories",
+      "query": "Logitech MX Master 3S mouse",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-20",
+      "group": "other_accessories",
+      "query": "Logitech MX Anywhere 3 mouse",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-21",
+      "group": "other_accessories",
+      "query": "Logitech G502 Hero mouse",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-22",
+      "group": "other_accessories",
+      "query": "Logitech G305 mouse",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-23",
+      "group": "other_accessories",
+      "query": "Logitech M185 mouse",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-24",
+      "group": "other_accessories",
+      "query": "Logitech M170 mouse",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-25",
+      "group": "other_accessories",
+      "query": "Razer DeathAdder V3 mouse",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-26",
+      "group": "other_accessories",
+      "query": "Razer Basilisk V3 mouse",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-27",
+      "group": "other_accessories",
+      "query": "SteelSeries Rival 3 mouse",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-28",
+      "group": "other_accessories",
+      "query": "Logitech MX Keys keyboard",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-29",
+      "group": "other_accessories",
+      "query": "Logitech K380 keyboard",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-30",
+      "group": "other_accessories",
+      "query": "Logitech K120 keyboard",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-31",
+      "group": "other_accessories",
+      "query": "Keychron K2 keyboard",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-32",
+      "group": "other_accessories",
+      "query": "Keychron K6 keyboard",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-33",
+      "group": "other_accessories",
+      "query": "Redragon K552 keyboard",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-34",
+      "group": "other_accessories",
+      "query": "Razer BlackWidow V4 keyboard",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-35",
+      "group": "other_accessories",
+      "query": "Logitech C920 webcam",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-36",
+      "group": "other_accessories",
+      "query": "Logitech C270 webcam",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-37",
+      "group": "other_accessories",
+      "query": "Logitech Brio 500 webcam",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-38",
+      "group": "other_accessories",
+      "query": "Razer Kiyo webcam",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-39",
+      "group": "other_accessories",
+      "query": "Anker 735 charger",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-40",
+      "group": "other_accessories",
+      "query": "Anker Nano 20W charger",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-41",
+      "group": "other_accessories",
+      "query": "Samsung 25W charger",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-42",
+      "group": "other_accessories",
+      "query": "Samsung 45W charger",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-43",
+      "group": "other_accessories",
+      "query": "Apple 20W USB C charger",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-44",
+      "group": "other_accessories",
+      "query": "UGREEN Nexode 65W charger",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-45",
+      "group": "other_accessories",
+      "query": "Baseus GaN5 65W charger",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-46",
+      "group": "other_accessories",
+      "query": "Anker PowerLine III USB cable",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-47",
+      "group": "other_accessories",
+      "query": "UGREEN USB C charging cable",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-48",
+      "group": "other_accessories",
+      "query": "Apple USB C charging cable",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-49",
+      "group": "other_accessories",
+      "query": "Belkin BoostCharge USB cable",
+      "expected_category": "accessory"
+    },
+    {
+      "id": "other_accessories-50",
+      "group": "other_accessories",
+      "query": "Baseus Cafule USB cable",
+      "expected_category": "accessory"
+    }
+  ]
+}

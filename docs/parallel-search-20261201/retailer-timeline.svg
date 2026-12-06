@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1220" viewBox="0 0 1100 1220">
+<rect width="100%" height="100%" fill="#fafcfb"/>
+<g font-family="Times New Roman,serif" fill="#173d35">
+<text x="28" y="32" font-size="25" font-weight="bold">DealPal: ten retailer checks in parallel</text>
+<text x="28" y="56" font-size="15">Five live product searches. Each bar shows one retailer worker; aligned starts show concurrent checks.</text>
+<text x="28" y="90" font-size="18" font-weight="bold">ASUS TUF A15 — peak 10 checks; start spread 132 ms</text>
+<path d="M190.0,102 V276" stroke="#dde5e0"/><text x="190.0" y="294" font-size="12" text-anchor="middle">0s</text>
+<path d="M352.0,102 V276" stroke="#dde5e0"/><text x="352.0" y="294" font-size="12" text-anchor="middle">5s</text>
+<path d="M514.0,102 V276" stroke="#dde5e0"/><text x="514.0" y="294" font-size="12" text-anchor="middle">10s</text>
+<path d="M676.0,102 V276" stroke="#dde5e0"/><text x="676.0" y="294" font-size="12" text-anchor="middle">15s</text>
+<path d="M838.0,102 V276" stroke="#dde5e0"/><text x="838.0" y="294" font-size="12" text-anchor="middle">20s</text>
+<path d="M1000.0,102 V276" stroke="#dde5e0"/><text x="1000.0" y="294" font-size="12" text-anchor="middle">25s</text>
+<text x="180" y="118" font-size="13" text-anchor="end">Hukut</text>
+<rect x="190.0" y="107" width="45.9" height="12" rx="2" fill="#9aa7a3"/>
+<text x="240.9" y="118" font-size="12">1.4s · 0 listings</text>
+<text x="180" y="135" font-size="13" text-anchor="end">Maxell Computer</text>
+<rect x="190.0" y="124" width="334.1" height="12" rx="2" fill="#287c69"/>
+<text x="529.2" y="135" font-size="12">10.3s · 3 listings</text>
+<text x="180" y="152" font-size="13" text-anchor="end">ITTI</text>
+<rect x="191.0" y="141" width="91.7" height="12" rx="2" fill="#9aa7a3"/>
+<text x="287.7" y="152" font-size="12">2.8s · 0 listings</text>
+<text x="180" y="169" font-size="13" text-anchor="end">Oliz Store</text>
+<rect x="191.5" y="158" width="46.4" height="12" rx="2" fill="#9aa7a3"/>
+<text x="242.9" y="169" font-size="12">1.4s · 0 listings</text>
+<text x="180" y="186" font-size="13" text-anchor="end">Bigbyte IT World</text>
+<rect x="192.0" y="175" width="290.7" height="12" rx="2" fill="#287c69"/>
+<text x="487.7" y="186" font-size="12">9.0s · 6 listings</text>
+<text x="180" y="203" font-size="13" text-anchor="end">Mudita Store</text>
+<rect x="192.5" y="192" width="423.7" height="12" rx="2" fill="#9aa7a3"/>
+<text x="621.2" y="203" font-size="12">13.1s · 0 listings</text>
+<text x="180" y="220" font-size="13" text-anchor="end">Nagmani</text>
+<rect x="192.7" y="209" width="283.9" height="12" rx="2" fill="#287c69"/>
+<text x="481.6" y="220" font-size="12">8.8s · 4 listings</text>
+<text x="180" y="237" font-size="13" text-anchor="end">NeoStore</text>
+<rect x="193.6" y="226" width="28.2" height="12" rx="2" fill="#9aa7a3"/>
+<text x="226.8" y="237" font-size="12">0.9s · 0 listings</text>
+<text x="180" y="254" font-size="13" text-anchor="end">Megatech</text>
+<rect x="193.8" y="243" width="96.5" height="12" rx="2" fill="#9aa7a3"/>
+<text x="295.2" y="254" font-size="12">3.0s · 0 listings</text>
+<text x="180" y="271" font-size="13" text-anchor="end">InfoTechs Nepal</text>
+<rect x="194.3" y="260" width="648.1" height="12" rx="2" fill="#c58a28"/>
+<text x="847.4" y="271" font-size="12">20.0s · 5 listings</text>
+<text x="28" y="310" font-size="18" font-weight="bold">Lenovo LOQ — peak 10 checks; start spread 37 ms</text>
+<path d="M190.0,322 V496" stroke="#dde5e0"/><text x="190.0" y="514" font-size="12" text-anchor="middle">0s</text>
+<path d="M352.0,322 V496" stroke="#dde5e0"/><text x="352.0" y="514" font-size="12" text-anchor="middle">5s</text>
+<path d="M514.0,322 V496" stroke="#dde5e0"/><text x="514.0" y="514" font-size="12" text-anchor="middle">10s</text>
+<path d="M676.0,322 V496" stroke="#dde5e0"/><text x="676.0" y="514" font-size="12" text-anchor="middle">15s</text>
+<path d="M838.0,322 V496" stroke="#dde5e0"/><text x="838.0" y="514" font-size="12" text-anchor="middle">20s</text>
+<path d="M1000.0,322 V496" stroke="#dde5e0"/><text x="1000.0" y="514" font-size="12" text-anchor="middle">25s</text>
+<text x="180" y="338" font-size="13" text-anchor="end">Hukut</text>
+<rect x="190.0" y="327" width="9.0" height="12" rx="2" fill="#9aa7a3"/>
+<text x="204.0" y="338" font-size="12">0.3s · 0 listings</text>
+<text x="180" y="355" font-size="13" text-anchor="end">Maxell Computer</text>
+<rect x="190.0" y="344" width="164.1" height="12" rx="2" fill="#287c69"/>
+<text x="359.1" y="355" font-size="12">5.1s · 3 listings</text>
+<text x="180" y="372" font-size="13" text-anchor="end">ITTI</text>
+<rect x="190.0" y="361" width="291.3" height="12" rx="2" fill="#c58a28"/>
+<text x="486.4" y="372" font-size="12">9.0s · 5 listings</text>
+<text x="180" y="389" font-size="13" text-anchor="end">Oliz Store</text>
+<rect x="190.4" y="378" width="41.8" height="12" rx="2" fill="#9aa7a3"/>
+<text x="237.2" y="389" font-size="12">1.3s · 0 listings</text>
+<text x="180" y="406" font-size="13" text-anchor="end">Bigbyte IT World</text>
+<rect x="190.4" y="395" width="346.6" height="12" rx="2" fill="#c58a28"/>
+<text x="542.0" y="406" font-size="12">10.7s · 4 listings</text>
+<text x="180" y="423" font-size="13" text-anchor="end">Mudita Store</text>
+<rect x="190.5" y="412" width="421.6" height="12" rx="2" fill="#c58a28"/>
+<text x="617.1" y="423" font-size="12">13.0s · 1 listings</text>
+<text x="180" y="440" font-size="13" text-anchor="end">Nagmani</text>
+<rect x="190.5" y="429" width="318.4" height="12" rx="2" fill="#c58a28"/>
+<text x="513.9" y="440" font-size="12">9.8s · 5 listings</text>
+<text x="180" y="457" font-size="13" text-anchor="end">NeoStore</text>
+<rect x="190.7" y="446" width="87.4" height="12" rx="2" fill="#9aa7a3"/>
+<text x="283.1" y="457" font-size="12">2.7s · 0 listings</text>
+<text x="180" y="474" font-size="13" text-anchor="end">Megatech</text>
+<rect x="191.0" y="463" width="328.5" height="12" rx="2" fill="#9aa7a3"/>
+<text x="524.5" y="474" font-size="12">10.1s · 0 listings</text>
+<text x="180" y="491" font-size="13" text-anchor="end">InfoTechs Nepal</text>
+<rect x="191.2" y="480" width="601.2" height="12" rx="2" fill="#c58a28"/>
+<text x="797.4" y="491" font-size="12">18.6s · 5 listings</text>
+<text x="28" y="530" font-size="18" font-weight="bold">HP Victus 15 — peak 10 checks; start spread 359 ms</text>
+<path d="M190.0,542 V716" stroke="#dde5e0"/><text x="190.0" y="734" font-size="12" text-anchor="middle">0s</text>
+<path d="M352.0,542 V716" stroke="#dde5e0"/><text x="352.0" y="734" font-size="12" text-anchor="middle">5s</text>
+<path d="M514.0,542 V716" stroke="#dde5e0"/><text x="514.0" y="734" font-size="12" text-anchor="middle">10s</text>
+<path d="M676.0,542 V716" stroke="#dde5e0"/><text x="676.0" y="734" font-size="12" text-anchor="middle">15s</text>
+<path d="M838.0,542 V716" stroke="#dde5e0"/><text x="838.0" y="734" font-size="12" text-anchor="middle">20s</text>
+<path d="M1000.0,542 V716" stroke="#dde5e0"/><text x="1000.0" y="734" font-size="12" text-anchor="middle">25s</text>
+<text x="180" y="558" font-size="13" text-anchor="end">Hukut</text>
+<rect x="190.0" y="547" width="28.1" height="12" rx="2" fill="#9aa7a3"/>
+<text x="223.1" y="558" font-size="12">0.9s · 0 listings</text>
+<text x="180" y="575" font-size="13" text-anchor="end">Maxell Computer</text>
+<rect x="190.0" y="564" width="304.2" height="12" rx="2" fill="#287c69"/>
+<text x="499.2" y="575" font-size="12">9.4s · 5 listings</text>
+<text x="180" y="592" font-size="13" text-anchor="end">ITTI</text>
+<rect x="190.2" y="581" width="73.6" height="12" rx="2" fill="#287c69"/>
+<text x="268.8" y="592" font-size="12">2.3s · 1 listings</text>
+<text x="180" y="609" font-size="13" text-anchor="end">Oliz Store</text>
+<rect x="190.4" y="598" width="52.0" height="12" rx="2" fill="#9aa7a3"/>
+<text x="247.4" y="609" font-size="12">1.6s · 0 listings</text>
+<text x="180" y="626" font-size="13" text-anchor="end">Bigbyte IT World</text>
+<rect x="190.4" y="615" width="409.5" height="12" rx="2" fill="#287c69"/>
+<text x="604.9" y="626" font-size="12">12.6s · 4 listings</text>
+<text x="180" y="643" font-size="13" text-anchor="end">Mudita Store</text>
+<rect x="190.5" y="632" width="435.3" height="12" rx="2" fill="#c58a28"/>
+<text x="630.8" y="643" font-size="12">13.4s · 2 listings</text>
+<text x="180" y="660" font-size="13" text-anchor="end">Nagmani</text>
+<rect x="190.7" y="649" width="257.2" height="12" rx="2" fill="#9aa7a3"/>
+<text x="452.9" y="660" font-size="12">7.9s · 0 listings</text>
+<text x="180" y="677" font-size="13" text-anchor="end">NeoStore</text>
+<rect x="191.5" y="666" width="77.4" height="12" rx="2" fill="#9aa7a3"/>
+<text x="273.9" y="677" font-size="12">2.4s · 0 listings</text>
+<text x="180" y="694" font-size="13" text-anchor="end">Megatech</text>
+<rect x="192.1" y="683" width="39.9" height="12" rx="2" fill="#9aa7a3"/>
+<text x="237.0" y="694" font-size="12">1.2s · 0 listings</text>
+<text x="180" y="711" font-size="13" text-anchor="end">InfoTechs Nepal</text>
+<rect x="201.6" y="700" width="577.2" height="12" rx="2" fill="#287c69"/>
+<text x="783.9" y="711" font-size="12">17.8s · 6 listings</text>
+<text x="28" y="750" font-size="18" font-weight="bold">Acer Swift Go 14 — peak 10 checks; start spread 19 ms</text>
+<path d="M190.0,762 V936" stroke="#dde5e0"/><text x="190.0" y="954" font-size="12" text-anchor="middle">0s</text>
+<path d="M352.0,762 V936" stroke="#dde5e0"/><text x="352.0" y="954" font-size="12" text-anchor="middle">5s</text>
+<path d="M514.0,762 V936" stroke="#dde5e0"/><text x="514.0" y="954" font-size="12" text-anchor="middle">10s</text>
+<path d="M676.0,762 V936" stroke="#dde5e0"/><text x="676.0" y="954" font-size="12" text-anchor="middle">15s</text>
+<path d="M838.0,762 V936" stroke="#dde5e0"/><text x="838.0" y="954" font-size="12" text-anchor="middle">20s</text>
+<path d="M1000.0,762 V936" stroke="#dde5e0"/><text x="1000.0" y="954" font-size="12" text-anchor="middle">25s</text>
+<text x="180" y="778" font-size="13" text-anchor="end">Hukut</text>
+<rect x="190.0" y="767" width="20.8" height="12" rx="2" fill="#9aa7a3"/>
+<text x="215.8" y="778" font-size="12">0.6s · 0 listings</text>
+<text x="180" y="795" font-size="13" text-anchor="end">Maxell Computer</text>
+<rect x="190.0" y="784" width="420.1" height="12" rx="2" fill="#9aa7a3"/>
+<text x="615.1" y="795" font-size="12">13.0s · 0 listings</text>
+<text x="180" y="812" font-size="13" text-anchor="end">ITTI</text>
+<rect x="190.0" y="801" width="60.9" height="12" rx="2" fill="#9aa7a3"/>
+<text x="255.9" y="812" font-size="12">1.9s · 0 listings</text>
+<text x="180" y="829" font-size="13" text-anchor="end">Oliz Store</text>
+<rect x="190.2" y="818" width="204.8" height="12" rx="2" fill="#9aa7a3"/>
+<text x="400.1" y="829" font-size="12">6.3s · 0 listings</text>
+<text x="180" y="846" font-size="13" text-anchor="end">Bigbyte IT World</text>
+<rect x="190.3" y="835" width="576.2" height="12" rx="2" fill="#c58a28"/>
+<text x="771.5" y="846" font-size="12">17.8s · 1 listings</text>
+<text x="180" y="863" font-size="13" text-anchor="end">Mudita Store</text>
+<rect x="190.4" y="852" width="468.0" height="12" rx="2" fill="#c58a28"/>
+<text x="663.3" y="863" font-size="12">14.4s · 1 listings</text>
+<text x="180" y="880" font-size="13" text-anchor="end">Nagmani</text>
+<rect x="190.5" y="869" width="401.5" height="12" rx="2" fill="#9aa7a3"/>
+<text x="597.1" y="880" font-size="12">12.4s · 0 listings</text>
+<text x="180" y="897" font-size="13" text-anchor="end">NeoStore</text>
+<rect x="190.6" y="886" width="91.1" height="12" rx="2" fill="#9aa7a3"/>
+<text x="286.7" y="897" font-size="12">2.8s · 0 listings</text>
+<text x="180" y="914" font-size="13" text-anchor="end">Megatech</text>
+<rect x="190.6" y="903" width="384.9" height="12" rx="2" fill="#9aa7a3"/>
+<text x="580.5" y="914" font-size="12">11.9s · 0 listings</text>
+<text x="180" y="931" font-size="13" text-anchor="end">InfoTechs Nepal</text>
+<rect x="190.6" y="920" width="640.2" height="12" rx="2" fill="#287c69"/>
+<text x="835.8" y="931" font-size="12">19.8s · 5 listings</text>
+<text x="28" y="970" font-size="18" font-weight="bold">MacBook Air M3 — peak 10 checks; start spread 18 ms</text>
+<path d="M190.0,982 V1156" stroke="#dde5e0"/><text x="190.0" y="1174" font-size="12" text-anchor="middle">0s</text>
+<path d="M352.0,982 V1156" stroke="#dde5e0"/><text x="352.0" y="1174" font-size="12" text-anchor="middle">5s</text>
+<path d="M514.0,982 V1156" stroke="#dde5e0"/><text x="514.0" y="1174" font-size="12" text-anchor="middle">10s</text>
+<path d="M676.0,982 V1156" stroke="#dde5e0"/><text x="676.0" y="1174" font-size="12" text-anchor="middle">15s</text>
+<path d="M838.0,982 V1156" stroke="#dde5e0"/><text x="838.0" y="1174" font-size="12" text-anchor="middle">20s</text>
+<path d="M1000.0,982 V1156" stroke="#dde5e0"/><text x="1000.0" y="1174" font-size="12" text-anchor="middle">25s</text>
+<text x="180" y="998" font-size="13" text-anchor="end">Hukut</text>
+<rect x="190.0" y="987" width="17.4" height="12" rx="2" fill="#9aa7a3"/>
+<text x="212.4" y="998" font-size="12">0.5s · 0 listings</text>
+<text x="180" y="1015" font-size="13" text-anchor="end">Maxell Computer</text>
+<rect x="190.0" y="1004" width="303.4" height="12" rx="2" fill="#287c69"/>
+<text x="498.4" y="1015" font-size="12">9.4s · 4 listings</text>
+<text x="180" y="1032" font-size="13" text-anchor="end">ITTI</text>
+<rect x="190.0" y="1021" width="118.0" height="12" rx="2" fill="#9aa7a3"/>
+<text x="313.1" y="1032" font-size="12">3.6s · 0 listings</text>
+<text x="180" y="1049" font-size="13" text-anchor="end">Oliz Store</text>
+<rect x="190.1" y="1038" width="281.0" height="12" rx="2" fill="#287c69"/>
+<text x="476.0" y="1049" font-size="12">8.7s · 12 listings</text>
+<text x="180" y="1066" font-size="13" text-anchor="end">Bigbyte IT World</text>
+<rect x="190.4" y="1055" width="253.4" height="12" rx="2" fill="#c58a28"/>
+<text x="448.8" y="1066" font-size="12">7.8s · 5 listings</text>
+<text x="180" y="1083" font-size="13" text-anchor="end">Mudita Store</text>
+<rect x="190.4" y="1072" width="506.1" height="12" rx="2" fill="#9aa7a3"/>
+<text x="701.4" y="1083" font-size="12">15.6s · 0 listings</text>
+<text x="180" y="1100" font-size="13" text-anchor="end">Nagmani</text>
+<rect x="190.4" y="1089" width="148.9" height="12" rx="2" fill="#9aa7a3"/>
+<text x="344.3" y="1100" font-size="12">4.6s · 0 listings</text>
+<text x="180" y="1117" font-size="13" text-anchor="end">NeoStore</text>
+<rect x="190.4" y="1106" width="128.7" height="12" rx="2" fill="#9aa7a3"/>
+<text x="324.1" y="1117" font-size="12">4.0s · 0 listings</text>
+<text x="180" y="1134" font-size="13" text-anchor="end">Megatech</text>
+<rect x="190.6" y="1123" width="47.4" height="12" rx="2" fill="#9aa7a3"/>
+<text x="243.0" y="1134" font-size="12">1.5s · 0 listings</text>
+<text x="180" y="1151" font-size="13" text-anchor="end">InfoTechs Nepal</text>
+<rect x="190.6" y="1140" width="261.5" height="12" rx="2" fill="#287c69"/>
+<text x="457.1" y="1151" font-size="12">8.1s · 3 listings</text>
+<text x="28" y="1210" font-size="13">Green: completed · Gold: partial · Gray: unavailable. A completed check does not guarantee a matching or in-stock product.</text></g></svg>

@@ -1,0 +1,18 @@
+[
+  {
+    "device": "desktop",
+    "product_id": "72870cafaec247bba5ce26ec10e11cd8",
+    "retailer_posts": 0,
+    "errors": [],
+    "horizontal_overflow": false,
+    "passed": true
+  },
+  {
+    "device": "mobile",
+    "product_id": "72870cafaec247bba5ce26ec10e11cd8",
+    "retailer_posts": 0,
+    "errors": [],
+    "horizontal_overflow": false,
+    "passed": true
+  }
+]

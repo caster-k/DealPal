@@ -1,0 +1,446 @@
+[
+  {
+    "number": 1,
+    "query": "asus tuf a15 ryzen 7 rtx 4060",
+    "baseline_total": 0,
+    "style": "concise"
+  },
+  {
+    "number": 2,
+    "query": "asus tuf a15 ryzen 7 rtx 4050",
+    "baseline_total": 4,
+    "style": "concise"
+  },
+  {
+    "number": 3,
+    "query": "asus tuf a15 ryzen 7 rtx 3050",
+    "baseline_total": 9,
+    "style": "concise"
+  },
+  {
+    "number": 4,
+    "query": "lenovo loq i5 rtx 4050",
+    "baseline_total": 3,
+    "style": "concise"
+  },
+  {
+    "number": 5,
+    "query": "lenovo loq ryzen 7 rtx 4050",
+    "baseline_total": 2,
+    "style": "concise"
+  },
+  {
+    "number": 6,
+    "query": "lenovo loq i7 rtx 4060",
+    "baseline_total": 0,
+    "style": "concise"
+  },
+  {
+    "number": 7,
+    "query": "acer nitro v 15 i5 rtx 4050",
+    "baseline_total": 1,
+    "style": "concise"
+  },
+  {
+    "number": 8,
+    "query": "acer nitro v 15 ryzen 7 rtx 3050",
+    "baseline_total": 2,
+    "style": "concise"
+  },
+  {
+    "number": 9,
+    "query": "hp victus 15 i5 rtx 4050",
+    "baseline_total": 2,
+    "style": "concise"
+  },
+  {
+    "number": 10,
+    "query": "hp victus 15 ryzen 5 rtx 2050",
+    "baseline_total": 2,
+    "style": "concise"
+  },
+  {
+    "number": 11,
+    "query": "msi cyborg 15 i5 rtx 2050",
+    "baseline_total": 2,
+    "style": "concise"
+  },
+  {
+    "number": 12,
+    "query": "apple macbook air m3",
+    "baseline_total": 1,
+    "style": "concise"
+  },
+  {
+    "number": 13,
+    "query": "laptop",
+    "baseline_total": 197,
+    "style": "broad"
+  },
+  {
+    "number": 14,
+    "query": "Lenovo LOQ 15 i5-13450HX RTX 4050 16GB RAM 512GB SSD 15.6 inch 144Hz",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 15,
+    "query": "Lenovo LOQ RTX 4050 16GB RAM 512GB SSD",
+    "baseline_total": 6,
+    "style": "full_spec"
+  },
+  {
+    "number": 16,
+    "query": "ASUS TUF A15 FA507NU Ryzen 7 7735HS RTX 4050 16GB RAM 512GB SSD",
+    "baseline_total": 1,
+    "style": "full_spec"
+  },
+  {
+    "number": 17,
+    "query": "Acer Nitro V 15 ANV15-51 i5-13420H RTX 4050 16GB RAM 512GB SSD 144Hz",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 18,
+    "query": "Apple MacBook Air M3 16GB RAM 512GB SSD 13.6 inch",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 19,
+    "query": "Apple MacBook Air M3 16GB RAM 512GB SSD",
+    "baseline_total": 1,
+    "style": "full_spec"
+  },
+  {
+    "number": 20,
+    "query": "HP Victus 15 Ryzen 5 7535HS RTX 2050 16GB RAM 512GB SSD",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 21,
+    "query": "Dell Inspiron 15 3520 i5-1235U 16GB RAM 512GB SSD 15.6 inch",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 22,
+    "query": "MSI Cyborg 15 A13VF i7-13620H RTX 4060 16GB RAM 512GB SSD 144Hz",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 23,
+    "query": "ASUS Zenbook 14 OLED Core Ultra 7 155H 16GB RAM 1TB SSD under NPR 200000",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 24,
+    "query": "Razer Blade 16 i9-14900HX RTX 4080 32GB RAM 2TB SSD 240Hz",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 25,
+    "query": "asus tuf f15 i7 rtx 4060",
+    "baseline_total": 1,
+    "style": "concise"
+  },
+  {
+    "number": 26,
+    "query": "asus rog strix g16 i7 rtx 4060",
+    "baseline_total": 1,
+    "style": "concise"
+  },
+  {
+    "number": 27,
+    "query": "asus zephyrus g14 ryzen 9 rtx 4060",
+    "baseline_total": 2,
+    "style": "concise"
+  },
+  {
+    "number": 28,
+    "query": "asus vivobook 16x i5 rtx 3050",
+    "baseline_total": 0,
+    "style": "concise"
+  },
+  {
+    "number": 29,
+    "query": "asus proart p16 ryzen ai 9 rtx 4060",
+    "baseline_total": 0,
+    "style": "concise"
+  },
+  {
+    "number": 30,
+    "query": "lenovo legion 5 i7 rtx 4060",
+    "baseline_total": 0,
+    "style": "concise"
+  },
+  {
+    "number": 31,
+    "query": "lenovo legion pro 5 i9 rtx 4070",
+    "baseline_total": 0,
+    "style": "concise"
+  },
+  {
+    "number": 32,
+    "query": "lenovo ideapad slim 3 ryzen 5",
+    "baseline_total": 4,
+    "style": "concise"
+  },
+  {
+    "number": 33,
+    "query": "lenovo ideapad slim 5 core ultra 5",
+    "baseline_total": 0,
+    "style": "concise"
+  },
+  {
+    "number": 34,
+    "query": "lenovo yoga 7 core ultra 7",
+    "baseline_total": 0,
+    "style": "concise"
+  },
+  {
+    "number": 35,
+    "query": "lenovo thinkpad e14 core i5",
+    "baseline_total": 0,
+    "style": "concise"
+  },
+  {
+    "number": 36,
+    "query": "acer predator helios neo 16 i7 rtx 4060",
+    "baseline_total": 1,
+    "style": "concise"
+  },
+  {
+    "number": 37,
+    "query": "acer nitro v 16 i7 rtx 4050",
+    "baseline_total": 2,
+    "style": "concise"
+  },
+  {
+    "number": 38,
+    "query": "acer swift go 14 core ultra 5",
+    "baseline_total": 1,
+    "style": "concise"
+  },
+  {
+    "number": 39,
+    "query": "acer aspire 5 i5 rtx 2050",
+    "baseline_total": 0,
+    "style": "concise"
+  },
+  {
+    "number": 40,
+    "query": "hp omen 16 i7 rtx 4060",
+    "baseline_total": 0,
+    "style": "concise"
+  },
+  {
+    "number": 41,
+    "query": "hp victus 16 ryzen 7 rtx 4060",
+    "baseline_total": 1,
+    "style": "concise"
+  },
+  {
+    "number": 42,
+    "query": "hp omnibook x 14 core ultra 7",
+    "baseline_total": 0,
+    "style": "concise"
+  },
+  {
+    "number": 43,
+    "query": "hp envy x360 14 core ultra 7",
+    "baseline_total": 0,
+    "style": "concise"
+  },
+  {
+    "number": 44,
+    "query": "dell g15 i7 rtx 4060",
+    "baseline_total": 0,
+    "style": "concise"
+  },
+  {
+    "number": 45,
+    "query": "dell xps 13 core ultra 7",
+    "baseline_total": 0,
+    "style": "concise"
+  },
+  {
+    "number": 46,
+    "query": "dell alienware 16 core i7 rtx 4060",
+    "baseline_total": 0,
+    "style": "concise"
+  },
+  {
+    "number": 47,
+    "query": "msi katana 15 i7 rtx 4060",
+    "baseline_total": 1,
+    "style": "concise"
+  },
+  {
+    "number": 48,
+    "query": "msi thin 15 i5 rtx 3050",
+    "baseline_total": 0,
+    "style": "concise"
+  },
+  {
+    "number": 49,
+    "query": "apple macbook pro 14 m4",
+    "baseline_total": 1,
+    "style": "concise"
+  },
+  {
+    "number": 50,
+    "query": "Lenovo LOQ 15IRX9 i7-13650HX RTX 4060 16GB RAM 512GB SSD 15.6 inch 144Hz",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 51,
+    "query": "Lenovo LOQ 15 Ryzen 7 8845HS RTX 4060 16GB RAM 512GB SSD 15.6 inch 144Hz",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 52,
+    "query": "Lenovo Legion 5i 16 i7-14650HX RTX 4060 16GB RAM 1TB SSD 16 inch 165Hz",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 53,
+    "query": "Lenovo IdeaPad Gaming 3 15 Ryzen 5 6600H RTX 3050 16GB RAM 512GB SSD 15.6 inch 120Hz",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 54,
+    "query": "Lenovo ThinkPad T14 Core Ultra 7 155U 16GB RAM 512GB SSD 14 inch",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 55,
+    "query": "ASUS TUF A16 Ryzen 7 7735HS RTX 4050 16GB RAM 512GB SSD 16 inch 165Hz",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 56,
+    "query": "#01",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 57,
+    "query": "#02",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 58,
+    "query": "ASUS Zephyrus G16 Core Ultra 9 185H RTX 4070 32GB RAM 1TB SSD 16 inch 240Hz",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 59,
+    "query": "ASUS Vivobook S 14 OLED Core Ultra 5 125H 16GB RAM 512GB SSD 14 inch 120Hz",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 60,
+    "query": "Acer Nitro 5 i5-12500H RTX 3050 16GB RAM 512GB SSD 15.6 inch 144Hz",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 61,
+    "query": "#13",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 62,
+    "query": "Acer Predator Helios 16 i9-14900HX RTX 4080 32GB RAM 1TB SSD 16 inch 240Hz",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 63,
+    "query": "Acer Swift Go 14 Core Ultra 7 155H 16GB RAM 1TB SSD 14 inch 90Hz",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 64,
+    "query": "#17",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 65,
+    "query": "HP Omen Transcend 14 Core Ultra 7 155H RTX 4060 16GB RAM 1TB SSD 14 inch 120Hz",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 66,
+    "query": "HP Spectre x360 14 Core Ultra 7 155H 16GB RAM 1TB SSD 14 inch 120Hz",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 67,
+    "query": "Dell Inspiron 14 Plus 7440 Core Ultra 7 155H 16GB RAM 1TB SSD 14 inch",
+    "baseline_total": 2,
+    "style": "full_spec"
+  },
+  {
+    "number": 68,
+    "query": "Dell XPS 14 Core Ultra 7 155H RTX 4050 16GB RAM 1TB SSD 14.5 inch 120Hz",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 69,
+    "query": "Dell Latitude 5440 i5-1335U 16GB RAM 512GB SSD 14 inch",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 70,
+    "query": "MSI Stealth 16 Core Ultra 9 185H RTX 4070 32GB RAM 1TB SSD 16 inch 240Hz",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 71,
+    "query": "MSI Modern 14 i5-1335U 16GB RAM 512GB SSD 14 inch",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 72,
+    "query": "Apple MacBook Air 15 M4 16GB RAM 512GB SSD 15.3 inch",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 73,
+    "query": "Apple MacBook Pro 16 M4 Pro 24GB RAM 512GB SSD 16.2 inch 120Hz",
+    "baseline_total": 0,
+    "style": "full_spec"
+  },
+  {
+    "number": 74,
+    "query": "Gigabyte Aorus 16X i7-14650HX RTX 4060 16GB RAM 1TB SSD 16 inch 165Hz",
+    "baseline_total": 0,
+    "style": "full_spec"
+  }
+]

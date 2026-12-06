@@ -1,0 +1,295 @@
+[
+  {
+    "query": "ASUS ROG Strix G16 \u2013 Core i7, 16GB RAM, 1TB SSD, RTX 4060",
+    "interpreted": {
+      "category": "laptop",
+      "brand": "ASUS",
+      "family": null,
+      "model_number": null,
+      "processor": "CORE I7",
+      "gpu": "RTX 4060",
+      "ram_gb": 16,
+      "storage_gb": 1024,
+      "storage_type": "SSD",
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: rog, strix, g16"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "rog",
+        "strix",
+        "g16"
+      ]
+    },
+    "retailer_query": "ASUS rog strix g16"
+  },
+  {
+    "query": "Acer Predator Helios Neo 16 \u2013 Core i7, 16GB RAM, 1TB SSD, RTX 4060",
+    "interpreted": {
+      "category": "laptop",
+      "brand": "Acer",
+      "family": null,
+      "model_number": null,
+      "processor": "CORE I7",
+      "gpu": "RTX 4060",
+      "ram_gb": 16,
+      "storage_gb": 1024,
+      "storage_type": "SSD",
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: predator, helios, neo, 16"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "predator",
+        "helios",
+        "neo",
+        "16"
+      ]
+    },
+    "retailer_query": "Acer predator helios neo 16"
+  },
+  {
+    "query": "Lenovo LOQ 15 \u2013 Core i5, 16GB RAM, 512GB SSD, RTX 4050",
+    "interpreted": {
+      "category": "laptop",
+      "brand": "Lenovo",
+      "family": "LOQ 15",
+      "model_number": null,
+      "processor": "CORE I5",
+      "gpu": "RTX 4050",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "storage_type": "SSD",
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": []
+    },
+    "retailer_query": "Lenovo LOQ 15"
+  },
+  {
+    "query": "HP Victus 16 \u2013 Ryzen 7, 16GB RAM, 512GB SSD, RTX 4060",
+    "interpreted": {
+      "category": "laptop",
+      "brand": "HP",
+      "family": "VICTUS 16",
+      "model_number": null,
+      "processor": "RYZEN 7",
+      "gpu": "RTX 4060",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "storage_type": "SSD",
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": []
+    },
+    "retailer_query": "HP VICTUS 16"
+  },
+  {
+    "query": "Dell Alienware m16 \u2013 Core i9, 32GB RAM, 1TB SSD, RTX 4070",
+    "interpreted": {
+      "category": "laptop",
+      "brand": "Dell",
+      "family": null,
+      "model_number": null,
+      "processor": "CORE I9",
+      "gpu": "RTX 4070",
+      "ram_gb": 32,
+      "storage_gb": 1024,
+      "storage_type": "SSD",
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: alienware, m16"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "alienware",
+        "m16"
+      ]
+    },
+    "retailer_query": "Dell alienware m16"
+  },
+  {
+    "query": "MSI Katana 15 \u2013 Core i7, 16GB RAM, 1TB SSD, RTX 4060",
+    "interpreted": {
+      "category": "laptop",
+      "brand": "MSI",
+      "family": null,
+      "model_number": null,
+      "processor": "CORE I7",
+      "gpu": "RTX 4060",
+      "ram_gb": 16,
+      "storage_gb": 1024,
+      "storage_type": "SSD",
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: katana, 15"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "katana",
+        "15"
+      ]
+    },
+    "retailer_query": "MSI katana 15"
+  },
+  {
+    "query": "ASUS TUF Gaming A15 \u2013 Ryzen 7, 16GB RAM, 512GB SSD, RTX 4050",
+    "interpreted": {
+      "category": "laptop",
+      "brand": "ASUS",
+      "family": "TUF A15",
+      "model_number": null,
+      "processor": "RYZEN 7",
+      "gpu": "RTX 4050",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "storage_type": "SSD",
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": []
+    },
+    "retailer_query": "ASUS TUF A15"
+  },
+  {
+    "query": "Acer Nitro V 15 \u2013 Core i5, 16GB RAM, 512GB SSD, RTX 4050",
+    "interpreted": {
+      "category": "laptop",
+      "brand": "Acer",
+      "family": "NITRO V 15",
+      "model_number": null,
+      "processor": "CORE I5",
+      "gpu": "RTX 4050",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "storage_type": "SSD",
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": []
+    },
+    "retailer_query": "Acer NITRO V 15"
+  },
+  {
+    "query": "Lenovo Legion 5 \u2013 Ryzen 7, 16GB RAM, 1TB SSD, RTX 4060",
+    "interpreted": {
+      "category": "laptop",
+      "brand": "Lenovo",
+      "family": null,
+      "model_number": null,
+      "processor": "RYZEN 7",
+      "gpu": "RTX 4060",
+      "ram_gb": 16,
+      "storage_gb": 1024,
+      "storage_type": "SSD",
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: legion, 5"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "legion",
+        "5"
+      ]
+    },
+    "retailer_query": "Lenovo legion 5"
+  },
+  {
+    "query": "MSI Cyborg 15 \u2013 Core i7, 16GB RAM, 512GB SSD, RTX 4050",
+    "interpreted": {
+      "category": "laptop",
+      "brand": "MSI",
+      "family": null,
+      "model_number": null,
+      "processor": "CORE I7",
+      "gpu": "RTX 4050",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "storage_type": "SSD",
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: cyborg, 15"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "cyborg",
+        "15"
+      ]
+    },
+    "retailer_query": "MSI cyborg 15"
+  }
+]

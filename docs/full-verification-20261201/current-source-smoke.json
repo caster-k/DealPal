@@ -1,0 +1,500 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "path": "/compare",
+      "status": 200
+    },
+    {
+      "path": "/methodology",
+      "status": 200
+    },
+    {
+      "path": "/assets/index-C0KhHTgO.js",
+      "status": 200
+    },
+    {
+      "path": "/assets/index-2tJUmzTh.css",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/health",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/sources",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/products/search?q=",
+      "status": 200,
+      "query": "",
+      "count": 464,
+      "interpreted": {
+        "category": null,
+        "brand": null,
+        "family": null,
+        "model_number": null,
+        "processor": null,
+        "gpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "display_inches": null,
+        "refresh_hz": null,
+        "min_price": null,
+        "max_price": null,
+        "condition": null,
+        "gpu_or_better": false,
+        "warnings": [],
+        "accessory_type": null,
+        "capacity_mah": null,
+        "output_watts": null,
+        "title_terms": []
+      },
+      "products": [
+        {
+          "title": "MSI Modern 14 i3 11th gen 8GB ram 512GB 14 FULL HD Laptop",
+          "category": "laptop",
+          "ram_gb": 8,
+          "storage_gb": 512,
+          "offers": [
+            {
+              "id": "ea58fa68ee2b4311b92ce9772280ca23",
+              "retailer": "Bigbyte IT World",
+              "source_url": "https://bigbyte.com.np/msi-modern-14-i3-laptop-in-nepal/",
+              "image_url": null,
+              "price": 74800.0,
+              "currency": "NPR",
+              "availability": "in_stock",
+              "warranty": null,
+              "quality": "incomplete",
+              "checked_at": "2026-12-01T03:51:12.527995Z",
+              "freshness": "recent",
+              "is_demo": false,
+              "product_id": "18731df0f2904ecc81c4dbbbfd2df330",
+              "configuration_title": "MSI Modern 14 i3 11th gen 8GB ram 512GB 14 FULL HD Laptop",
+              "source_specs": {
+                "evidence": "processor: product title; ram_gb: product title; storage_gb: product title",
+                "summary": "Buy MSI Modern 14 Professional Laptop 14\" IPS Intel Core i3 11th Gen,  8GB RAM, 512GB NVMe SSD, Carbon Gray in Nepal at bigbyte.com.np",
+                "processor": "I3",
+                "ram_gb": 8,
+                "storage_gb": 512
+              },
+              "configuration_match": "source_identity",
+              "source_note": null
+            }
+          ]
+        },
+        {
+          "title": "MSI Laptop Modern 14 i7 11th Gen 1165G7  8GB 512 GB SSD",
+          "category": "laptop",
+          "ram_gb": 8,
+          "storage_gb": 512,
+          "offers": [
+            {
+              "id": "513c53c7be534f5181656b42f94d2fbe",
+              "retailer": "Bigbyte IT World",
+              "source_url": "https://bigbyte.com.np/msi-laptop-modern-14-i7-11th-gen-8gb-512-ssd/",
+              "image_url": null,
+              "price": 116800.0,
+              "currency": "NPR",
+              "availability": "in_stock",
+              "warranty": null,
+              "quality": "incomplete",
+              "checked_at": "2026-12-01T03:51:14.687765Z",
+              "freshness": "recent",
+              "is_demo": false,
+              "product_id": "a69bac6ef1ad43458518495cde852312",
+              "configuration_title": "MSI Laptop Modern 14 i7 11th Gen 1165G7  8GB 512 GB SSD",
+              "source_specs": {
+                "evidence": "processor: product title; ram_gb: product title; storage_gb: product title; storage_type: product title",
+                "summary": "Buy MSI Laptop Modern 14 Intel Core i7 11th Gen 1165G7  8GB Memory 512 GB NVMe SSD Intel Iris Xe Graphics 14.0\" Windows 10 Home 64-bit",
+                "processor": "I7",
+                "ram_gb": 8,
+                "storage_gb": 512,
+                "storage_type": "SSD"
+              },
+              "configuration_match": "source_identity",
+              "source_note": null
+            }
+          ]
+        },
+        {
+          "title": "Buy Acer Nitro v15 Ryzen 5 7535HS 8GB 512GB RTX 3050",
+          "category": "laptop",
+          "ram_gb": 8,
+          "storage_gb": 512,
+          "offers": [
+            {
+              "id": "e4ddce4423ee4322ae4743114713b959",
+              "retailer": "Bigbyte IT World",
+              "source_url": "https://bigbyte.com.np/acer-nitro-v15-ryzen-5-7535hs-8gb-512gb-rtx-3050/",
+              "image_url": null,
+              "price": 142800.0,
+              "currency": "NPR",
+              "availability": "in_stock",
+              "warranty": null,
+              "quality": "incomplete",
+              "checked_at": "2026-12-01T15:11:00.160175Z",
+              "freshness": "recent",
+              "is_demo": false,
+              "product_id": "f377279fa8034be788d03eee5db5abd4",
+              "configuration_title": "Buy Acer Nitro v15 Ryzen 5 7535HS 8GB 512GB RTX 3050",
+              "source_specs": {
+                "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title",
+                "summary": "Discover the Acer Nitro v15 Ryzen 5 7535HS 8GB 512GB RTX 3050 at BigByte IT World in Kathmandu, Putalisadak.",
+                "processor": "RYZEN 5 7535HS",
+                "gpu": "RTX 3050",
+                "ram_gb": 8,
+                "storage_gb": 512
+              },
+              "configuration_match": "source_identity",
+              "source_note": null
+            }
+          ]
+        },
+        {
+          "title": "HP Victus 15-fa2013dx (Intel Core i5 13th Gen 13420H Processor | 8GB RAM | 512GB SSD | NVIDIA GeForce RTX 3050 6GB Graphics | White Backlit Keyboard | 15.6\" FHD 144Hz IPS Display)",
+          "category": "laptop",
+          "ram_gb": 8,
+          "storage_gb": 512,
+          "offers": [
+            {
+              "id": "693f7f9d207f48e481807d1d513c6d64",
+              "retailer": "InfoTechs Nepal",
+              "source_url": "https://infotechsnepal.com.np/product/hp-victus-15-fa2013dx-intel-core-i5-13th-gen-13420h-processor-8gb-ram-512gb-ssd-15-6-inch/",
+              "image_url": null,
+              "price": 143999.0,
+              "currency": "NPR",
+              "availability": "in_stock",
+              "warranty": null,
+              "quality": "incomplete",
+              "checked_at": "2026-12-01T15:12:08.788864Z",
+              "freshness": "recent",
+              "is_demo": false,
+              "product_id": "64a4255dd7914c98919b06f8f3cd725c",
+              "configuration_title": "HP Victus 15-fa2013dx (Intel Core i5 13th Gen 13420H Processor | 8GB RAM | 512GB SSD | NVIDIA GeForce RTX 3050 6GB Graphics | White Backlit Keyboard | 15.6\" FHD 144Hz IPS Display)",
+              "source_specs": {
+                "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                "summary": "Explore the latest laptop price in Nepal from brands like Dell, Asus, MSI, HP, Lenovo, MSI, Acer, Apple & More. Shop genuine laptops at best deals and free delivery all over Nepal from InfoTechs Nepal.",
+                "processor": "I5-13420H",
+                "gpu": "RTX 3050",
+                "ram_gb": 8,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 15.6,
+                "refresh_hz": 144
+              },
+              "configuration_match": "source_identity",
+              "source_note": null
+            }
+          ]
+        },
+        {
+          "title": "HP Victus 15 Gaming Laptop (13th Gen Intel Core i5 13420H Processor | 15.6\u2033 FHD (1920 \u00d7 1080) 144Hz IPS Display | 8GB RAM | 512GB SSD | NVIDIA GeForce RTX 3050 6GB Graphics | White Backlit Keyboard | 1 Year Warranty)",
+          "category": "laptop",
+          "ram_gb": 8,
+          "storage_gb": 512,
+          "offers": [
+            {
+              "id": "e039b074886a4848a556fdd7979e1912",
+              "retailer": "Mudita Store",
+              "source_url": "https://mudita.com.np/buy-hp-victus-15-i5-3050-in-nepal.html",
+              "image_url": null,
+              "price": 144999.0,
+              "currency": "NPR",
+              "availability": "in_stock",
+              "warranty": null,
+              "quality": "incomplete",
+              "checked_at": "2026-12-01T15:13:25.763298Z",
+              "freshness": "recent",
+              "is_demo": false,
+              "product_id": "f0012394ef4e417cb95830633eed1d76",
+              "configuration_title": "HP Victus 15 Gaming Laptop (13th Gen Intel Core i5 13420H Processor | 15.6\u2033 FHD (1920 \u00d7 1080) 144Hz IPS Display | 8GB RAM | 512GB SSD | NVIDIA GeForce RTX 3050 6GB Graphics | White Backlit Keyboard | 1 Year Warranty)",
+              "source_specs": {
+                "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                "summary": "For NPR 137,999, buy HP Victus 15 featuring Intel Core i5 13420H Processor and RTX 3050 6GB Graphics Card at Mudita Store.",
+                "processor": "I5-13420H",
+                "gpu": "RTX 3050",
+                "ram_gb": 8,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 15.6,
+                "refresh_hz": 144
+              },
+              "configuration_match": "source_identity",
+              "source_note": null
+            }
+          ]
+        },
+        {
+          "title": "HP Victus 15-FA2013 (Intel Core i5 13th Gen 13420H Processor | 16GB RAM | 512GB SSD | NVIDIA GeForce RTX 3050 6GB Graphics | White Backlit Keyboard | 15.6\" FHD 144Hz IPS Display)",
+          "category": "laptop",
+          "ram_gb": 16,
+          "storage_gb": 512,
+          "offers": [
+            {
+              "id": "80e0584ad7f04008835c50f9285f24af",
+              "retailer": "InfoTechs Nepal",
+              "source_url": "https://infotechsnepal.com.np/product/hp-victus-15-fa2013-i5-13th-gen-13420h-16gb-ram-512gb-ssd-rtx-3050-6gb-graphics-15-6-fhd/",
+              "image_url": null,
+              "price": 146999.0,
+              "currency": "NPR",
+              "availability": "in_stock",
+              "warranty": null,
+              "quality": "incomplete",
+              "checked_at": "2026-12-01T15:12:11.512141Z",
+              "freshness": "recent",
+              "is_demo": false,
+              "product_id": "c623a1207aac4f438da7e3525f21d774",
+              "configuration_title": "HP Victus 15-FA2013 (Intel Core i5 13th Gen 13420H Processor | 16GB RAM | 512GB SSD | NVIDIA GeForce RTX 3050 6GB Graphics | White Backlit Keyboard | 15.6\" FHD 144Hz IPS Display)",
+              "source_specs": {
+                "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                "summary": "Explore the latest laptop price in Nepal from brands like Dell, Asus, MSI, HP, Lenovo, MSI, Acer, Apple & More. Shop genuine laptops at best deals and free delivery all over Nepal from InfoTechs Nepal.",
+                "processor": "I5-13420H",
+                "gpu": "RTX 3050",
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 15.6,
+                "refresh_hz": 144
+              },
+              "configuration_match": "source_identity",
+              "source_note": null
+            }
+          ]
+        },
+        {
+          "title": "Lenovo LOQ 15 AI Gaming PC (AMD Ryzen 5 7235HS Processor | 12GB RAM | 512GB SSD | NVIDIA GeForce RTX 3050 4GB Graphics | 15.6\" FHD IPS 144Hz 100% sRGB Display)",
+          "category": "laptop",
+          "ram_gb": 12,
+          "storage_gb": 512,
+          "offers": [
+            {
+              "id": "ab483d2d46a54b6d8f0edc89dc36f744",
+              "retailer": "InfoTechs Nepal",
+              "source_url": "https://infotechsnepal.com.np/product/lenovo-loq-15-15arp9-amd-ryzen-5-7235hs-12gb-ram-512gb-ssd-rtx-3050-15-6-inch/",
+              "image_url": null,
+              "price": 148999.0,
+              "currency": "NPR",
+              "availability": "in_stock",
+              "warranty": null,
+              "quality": "incomplete",
+              "checked_at": "2026-12-01T15:08:49.195068Z",
+              "freshness": "recent",
+              "is_demo": false,
+              "product_id": "ff289f0b115c4cb698c48f89b0cc48de",
+              "configuration_title": "Lenovo LOQ 15 AI Gaming PC (AMD Ryzen 5 7235HS Processor | 12GB RAM | 512GB SSD | NVIDIA GeForce RTX 3050 4GB Graphics | 15.6\" FHD IPS 144Hz 100% sRGB Display)",
+              "source_specs": {
+                "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                "summary": "Discover the Lenovo LOQ 15 Gaming laptop with an Ryzen 5 7235HS processor, RTX 3050 , 12GB RAM and 512GB SSD. Get it now at InfoTechs Nepal!",
+                "processor": "RYZEN 5 7235HS",
+                "gpu": "RTX 3050",
+                "ram_gb": 12,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 15.6,
+                "refresh_hz": 144
+              },
+              "configuration_match": "source_identity",
+              "source_note": null
+            }
+          ]
+        },
+        {
+          "title": "ASUS TUF A15 FA506 (AMD Ryzen 7 7445HS Processor | RTX 3050 Graphics Card | 16GB RAM | 512GB SSD | 15.6\" FHD (1920 x 1080) 144Hz IPS Display | 1-zone RGB Keyboard | 2 Years ASUS International & 1 Year ASUS Perfect Warranty)",
+          "category": "laptop",
+          "ram_gb": 16,
+          "storage_gb": 512,
+          "offers": [
+            {
+              "id": "0eccebc01192468e9775922d0f8830cb",
+              "retailer": "Maxell Computer",
+              "source_url": "https://www.maxell.com.np/product/asus-tuf-a15-fa506-amd-ryzen-7-7445hs-processor-rtx-3050-graphics-card-16gb-ram-512gb-ssd-156-fhd-1920-x-1080-144hz-ips-display-1-zone-rgb-keyboard-2-years-asus-international-1-year-asus-perfect-warranty",
+              "image_url": null,
+              "price": 149000.0,
+              "currency": "NPR",
+              "availability": "in_stock",
+              "warranty": null,
+              "quality": "incomplete",
+              "checked_at": "2026-12-01T15:03:28.507142Z",
+              "freshness": "recent",
+              "is_demo": false,
+              "product_id": "8c6e33c2e1214badb6a2551c08baa7d1",
+              "configuration_title": "ASUS TUF A15 FA506 (AMD Ryzen 7 7445HS Processor | RTX 3050 Graphics Card | 16GB RAM | 512GB SSD | 15.6\" FHD (1920 x 1080) 144Hz IPS Display | 1-zone RGB Keyboard | 2 Years ASUS International & 1 Year ASUS Perfect Warranty)",
+              "source_specs": {
+                "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                "summary": "Buy ASUS TUF A15 FA506 by ASUS Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Computer.",
+                "processor": "RYZEN 7 7445HS",
+                "gpu": "RTX 3050",
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 15.6,
+                "refresh_hz": 144
+              },
+              "configuration_match": "source_identity",
+              "source_note": null
+            }
+          ]
+        },
+        {
+          "title": "Acer Nitro V 15 2025 (Intel Core 5 210H Series 2 Processor | NVIDIA GeForce RTX 3050 6GB Graphics Card | 8GB DDR5 RAM | 512GB SSD Storage | 15.6\" (FHD, 1920 x 1080) 165Hz IPS Display | Wi-Fi 6 & BT 5.1 | Backlit Keyboard | Windows 11 | 1 Year Warranty)",
+          "category": "laptop",
+          "ram_gb": 8,
+          "storage_gb": 512,
+          "offers": [
+            {
+              "id": "83dc0033b3364908a7688ddd93719fed",
+              "retailer": "Maxell Computer",
+              "source_url": "https://www.maxell.com.np/product/acer-nitro-v-15-2025-intel-core-5-210h-series-2-processor-nvidia-geforce-rtx-3050-6gb-graphics-card-8gb-ddr5-ram-512gb-ssd-storage-156-fhd-1920-x-1080-165hz-ips-display-wi-fi-6-bt-51-backlit-keyboard-windows-11-1-year-warrant",
+              "image_url": null,
+              "price": 155000.0,
+              "currency": "NPR",
+              "availability": "in_stock",
+              "warranty": null,
+              "quality": "incomplete",
+              "checked_at": "2026-12-01T15:10:54.437096Z",
+              "freshness": "recent",
+              "is_demo": false,
+              "product_id": "13259958de7e424d905a67a6e1801050",
+              "configuration_title": "Acer Nitro V 15 2025 (Intel Core 5 210H Series 2 Processor | NVIDIA GeForce RTX 3050 6GB Graphics Card | 8GB DDR5 RAM | 512GB SSD Storage | 15.6\" (FHD, 1920 x 1080) 165Hz IPS Display | Wi-Fi 6 & BT 5.1 | Backlit Keyboard | Windows 11 | 1 Year Warranty)",
+              "source_specs": {
+                "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                "summary": "Buy Acer Nitro V 15 2025 by Acer Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Computer.",
+                "processor": "CORE 5 210H",
+                "gpu": "RTX 3050",
+                "ram_gb": 8,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 15.6,
+                "refresh_hz": 165
+              },
+              "configuration_match": "source_identity",
+              "source_note": null
+            }
+          ]
+        },
+        {
+          "title": "Dell Inspiron 14 Plus 7440 Laptop - Intel Core Ultra 7 155H | 16GB LPDDR5x RAM | 1TB SSD | Intel Arc Graphics | 14\" 2.2K IPS Display | Backlit Keyboard | Fingerprint Reader",
+          "category": "laptop",
+          "ram_gb": 16,
+          "storage_gb": 1024,
+          "offers": [
+            {
+              "id": "e1cb232e76df485eb655d01c73922a4f",
+              "retailer": "ITTI",
+              "source_url": "https://itti.com.np/product/dell-inspiron-14-plus-7440-ultra-7-155h-price-nepal",
+              "image_url": null,
+              "price": 155000.0,
+              "currency": "NPR",
+              "availability": "in_stock",
+              "warranty": null,
+              "quality": "incomplete",
+              "checked_at": "2026-12-01T03:47:25.572098Z",
+              "freshness": "recent",
+              "is_demo": false,
+              "product_id": "4689e4388a7f4734b2c54039a0f00c3b",
+              "configuration_title": "Dell Inspiron 14 Plus 7440 Laptop - Intel Core Ultra 7 155H | 16GB LPDDR5x RAM | 1TB SSD | Intel Arc Graphics | 14\" 2.2K IPS Display | Backlit Keyboard | Fingerprint Reader",
+              "source_specs": {
+                "evidence": "processor: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title",
+                "summary": "Key Specification Processor : Intel Core Ultra 7 155H (Series 1) CPU : 16 Cores / 22 Threads Maximum Turbo Frequency : Up to 4.8GHz Cache : 24MB Intel Smart Cache Graphics : Integrated Intel Arc Graphics AI Engine : Intel AI Boost NPU RAM :",
+                "processor": "CORE ULTRA 7 155H",
+                "ram_gb": 16,
+                "storage_gb": 1024,
+                "storage_type": "SSD",
+                "display_inches": 14.0
+              },
+              "configuration_match": "source_identity",
+              "source_note": null
+            }
+          ]
+        },
+        {
+          "title": "Asus TUF Gaming A15 (AMD Ryzen 7 7445HS Processor | 16GB RAM | 512GB SSD | NVIDIA Geforce RTX 3050 4GB Graphics | 1-Zone RGB Backlit Keyboard | 15.6\" FHD WV IPS  144Hz Display)",
+          "category": "laptop",
+          "ram_gb": 16,
+          "storage_gb": 512,
+          "offers": [
+            {
+              "id": "e24e28b5f20d4c028d642f7d717d444f",
+              "retailer": "InfoTechs Nepal",
+              "source_url": "https://infotechsnepal.com.np/product/asus-tuf-gaming-a15-amd-ryzen-7-7445hs-processor-16gb-ram-512gb-ssd-15-6-inch/",
+              "image_url": null,
+              "price": 155499.0,
+              "currency": "NPR",
+              "availability": "in_stock",
+              "warranty": null,
+              "quality": "incomplete",
+              "checked_at": "2026-12-01T15:03:34.742580Z",
+              "freshness": "recent",
+              "is_demo": false,
+              "product_id": "36afc27280074cdaac343c13e45d4f72",
+              "configuration_title": "Asus TUF Gaming A15 (AMD Ryzen 7 7445HS Processor | 16GB RAM | 512GB SSD | NVIDIA Geforce RTX 3050 4GB Graphics | 1-Zone RGB Backlit Keyboard | 15.6\" FHD WV IPS  144Hz Display)",
+              "source_specs": {
+                "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                "summary": "Explore ASUS TUF laptop prices in Nepal, including TUF A15, A17, and F15 series for powerful gaming performance. Shop the best deals at InfoTechs Nepal.",
+                "processor": "RYZEN 7 7445HS",
+                "gpu": "RTX 3050",
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 15.6,
+                "refresh_hz": 144
+              },
+              "configuration_match": "source_identity",
+              "source_note": null
+            }
+          ]
+        },
+        {
+          "title": "Asus TUF Gaming A15 (AMD Ryzen 7 7445HS Processor | 16GB RAM | 512GB SSD | NVIDIA Geforce RTX 3050 4GB Graphics | 1-Zone RGB Backlit Keyboard | 15.6\" FHD WV IPS  144Hz Display)",
+          "category": "laptop",
+          "ram_gb": 16,
+          "storage_gb": 512,
+          "offers": [
+            {
+              "id": "37c45af4642c483796d3963f0118a150",
+              "retailer": "InfoTechs Nepal",
+              "source_url": "https://infotechsnepal.com.np/product/asus-tuf-gaming-a15-amd-ryzen-7-7445hs-processor-16gb-ram-512gb-ssd-15-inch/",
+              "image_url": null,
+              "price": 155499.0,
+              "currency": "NPR",
+              "availability": "in_stock",
+              "warranty": null,
+              "quality": "incomplete",
+              "checked_at": "2026-12-01T15:03:30.898820Z",
+              "freshness": "recent",
+              "is_demo": false,
+              "product_id": "96a4cfa45b0b49b7ae42f20ec4ecf306",
+              "configuration_title": "Asus TUF Gaming A15 (AMD Ryzen 7 7445HS Processor | 16GB RAM | 512GB SSD | NVIDIA Geforce RTX 3050 4GB Graphics | 1-Zone RGB Backlit Keyboard | 15.6\" FHD WV IPS  144Hz Display)",
+              "source_specs": {
+                "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                "summary": "Shop ASUS TUF Gaming A15 Ryzen 7 7445HS with 16GB RAM, 512GB SSD and RTX 3050 4GB graphics at InfoTechs Nepal. Enjoy powerful gaming and productivity.",
+                "processor": "RYZEN 7 7445HS",
+                "gpu": "RTX 3050",
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 15.6,
+                "refresh_hz": 144
+              },
+              "configuration_match": "source_identity",
+              "source_note": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Infrastructure smoke test only; run app.verify_live for real product collection."
+}

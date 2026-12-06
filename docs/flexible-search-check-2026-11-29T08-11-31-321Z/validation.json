@@ -1,0 +1,281 @@
+{
+  "backend_tests_passed": 358,
+  "frontend_tests_passed": 24,
+  "exact_match_failures": [],
+  "alternative_constraint_failures": [],
+  "unexplained_model_differences": [
+    {
+      "query": "ASUS TUF A15 ryzen 7 rtx 5060",
+      "title": "Lenovo LOQ Gaming Laptop 2026 - \tAMD Ryzen 7 250 | RTX 5060 - 8GB | Win 11 | 16GB RAM | 512GB GEN4 SSD | 15.3\" WUXGA (1920x1200) 165Hz display | 2 Year warranty",
+      "changed": [
+        "brand",
+        "family"
+      ],
+      "differences": []
+    },
+    {
+      "query": "ASUS TUF A15 ryzen 7 rtx 5060",
+      "title": "Lenovo LOQ 15 2025 Gaming Laptop Intel Core i7 14700HX | 1 Years Warranty | RTX 5060 | 16GB RAM | 512GB SSD | 15.6\" FHD (1920x1080) 144Hz display",
+      "changed": [
+        "brand",
+        "family"
+      ],
+      "differences": [
+        "processor: I7-14700HX vs RYZEN 7; performance equivalence not verified"
+      ]
+    },
+    {
+      "query": "ASUS TUF A15 ryzen 7 rtx 5060",
+      "title": "Lenovo LOQ Gaming Laptop 2025 - Intel Core i7 14700HX | RTX 5060 - 8GB | Windows 11 | 16GB RAM | 1TB GEN4 SSD | 15.6\" FHD (1920x1080) 144Hz display | 2 Year warranty",
+      "changed": [
+        "brand",
+        "family"
+      ],
+      "differences": [
+        "processor: I7-14700HX vs RYZEN 7; performance equivalence not verified"
+      ]
+    },
+    {
+      "query": "ASUS TUF A15 ryzen 7 rtx 4060",
+      "title": "Lenovo LOQ 15ARP10E Gaming Laptop | AMD Ryzen 7 170 | 16GB DDR5 | 512GB SSD | RTX 3050 6GB GDDR6 | Windows 11 Home | 1 Year Warranty",
+      "changed": [
+        "brand",
+        "family"
+      ],
+      "differences": [
+        "gpu: RTX 3050 vs RTX 4060; performance equivalence not verified"
+      ]
+    },
+    {
+      "query": "asus tuf a15 ryzen 7 6800h 16gb 1tb",
+      "title": "Dell Inspiron 14 Plus 7440 Laptop - Intel Core Ultra 7 155H | 16GB LPDDR5x RAM | 1TB SSD | Intel Arc Graphics | 14\" 2.2K IPS Display | Backlit Keyboard | Fingerprint Reader",
+      "changed": [
+        "brand"
+      ],
+      "differences": [
+        "processor: CORE ULTRA 7 155H vs RYZEN 7 6800H; performance equivalence not verified"
+      ]
+    },
+    {
+      "query": "asus tuf a15 ryzen 7 6800h 16gb 1tb",
+      "title": "Lenovo LOQ 15 2025 Gaming Laptop Intel Core i7 14700HX | 1 Years Warranty | RTX 5050 | 16GB RAM | 1TB SSD | 15.6\" FHD (1920x1080) 144Hz display",
+      "changed": [
+        "brand",
+        "family"
+      ],
+      "differences": [
+        "processor: I7-14700HX vs RYZEN 7 6800H; performance equivalence not verified"
+      ]
+    },
+    {
+      "query": "asus tuf a15 ryzen 7 6800h 16gb 1tb",
+      "title": "Apple MacBook Air M5 13\" \u2014 Midnight/10-core CPU | 10-core GPU | 16GB | 1TB",
+      "changed": [
+        "brand"
+      ],
+      "differences": [
+        "processor: M5 vs RYZEN 7 6800H; performance equivalence not verified"
+      ]
+    },
+    {
+      "query": "asus tuf a15 ryzen 7 6800h 16gb 1tb",
+      "title": "Apple MacBook Air M5 13\" \u2014 Silver/10-core CPU | 10-core GPU | 16GB | 1TB",
+      "changed": [
+        "brand"
+      ],
+      "differences": [
+        "processor: M5 vs RYZEN 7 6800H; performance equivalence not verified"
+      ]
+    },
+    {
+      "query": "asus tuf a15 ryzen 7 6800h 16gb 1tb",
+      "title": "Apple MacBook Air M5 13\" \u2014 Starlight/10-core CPU | 10-core GPU | 16GB | 1TB",
+      "changed": [
+        "brand"
+      ],
+      "differences": [
+        "processor: M5 vs RYZEN 7 6800H; performance equivalence not verified"
+      ]
+    },
+    {
+      "query": "asus tuf a15 ryzen 7 6800h 16gb 1tb",
+      "title": "Apple MacBook Air M5 13\" \u2014 Sky Blue/10-core CPU | 10-core GPU | 16GB | 1TB",
+      "changed": [
+        "brand"
+      ],
+      "differences": [
+        "processor: M5 vs RYZEN 7 6800H; performance equivalence not verified"
+      ]
+    },
+    {
+      "query": "asus tufa15 ryzen7 rtx4060",
+      "title": "Lenovo LOQ 15ARP10E Gaming Laptop | AMD Ryzen 7 170 | 16GB DDR5 | 512GB SSD | RTX 3050 6GB GDDR6 | Windows 11 Home | 1 Year Warranty",
+      "changed": [
+        "brand",
+        "family"
+      ],
+      "differences": [
+        "gpu: RTX 3050 vs RTX 4060; performance equivalence not verified"
+      ]
+    },
+    {
+      "query": "asus tuf a 15 r7-6800h 16/1tb",
+      "title": "Dell Inspiron 14 Plus 7440 Laptop - Intel Core Ultra 7 155H | 16GB LPDDR5x RAM | 1TB SSD | Intel Arc Graphics | 14\" 2.2K IPS Display | Backlit Keyboard | Fingerprint Reader",
+      "changed": [
+        "brand"
+      ],
+      "differences": [
+        "processor: CORE ULTRA 7 155H vs RYZEN 7 6800H; performance equivalence not verified"
+      ]
+    },
+    {
+      "query": "asus tuf a 15 r7-6800h 16/1tb",
+      "title": "Lenovo LOQ 15 2025 Gaming Laptop Intel Core i7 14700HX | 1 Years Warranty | RTX 5050 | 16GB RAM | 1TB SSD | 15.6\" FHD (1920x1080) 144Hz display",
+      "changed": [
+        "brand",
+        "family"
+      ],
+      "differences": [
+        "processor: I7-14700HX vs RYZEN 7 6800H; performance equivalence not verified"
+      ]
+    },
+    {
+      "query": "asus tuf a 15 r7-6800h 16/1tb",
+      "title": "Apple MacBook Air M5 13\" \u2014 Midnight/10-core CPU | 10-core GPU | 16GB | 1TB",
+      "changed": [
+        "brand"
+      ],
+      "differences": [
+        "processor: M5 vs RYZEN 7 6800H; performance equivalence not verified"
+      ]
+    },
+    {
+      "query": "asus tuf a 15 r7-6800h 16/1tb",
+      "title": "Apple MacBook Air M5 13\" \u2014 Silver/10-core CPU | 10-core GPU | 16GB | 1TB",
+      "changed": [
+        "brand"
+      ],
+      "differences": [
+        "processor: M5 vs RYZEN 7 6800H; performance equivalence not verified"
+      ]
+    },
+    {
+      "query": "asus tuf a 15 r7-6800h 16/1tb",
+      "title": "Apple MacBook Air M5 13\" \u2014 Starlight/10-core CPU | 10-core GPU | 16GB | 1TB",
+      "changed": [
+        "brand"
+      ],
+      "differences": [
+        "processor: M5 vs RYZEN 7 6800H; performance equivalence not verified"
+      ]
+    },
+    {
+      "query": "asus tuf a 15 r7-6800h 16/1tb",
+      "title": "Apple MacBook Air M5 13\" \u2014 Sky Blue/10-core CPU | 10-core GPU | 16GB | 1TB",
+      "changed": [
+        "brand"
+      ],
+      "differences": [
+        "processor: M5 vs RYZEN 7 6800H; performance equivalence not verified"
+      ]
+    },
+    {
+      "query": "ASUS TUF A15 ryzen 7 rtx 9999",
+      "title": "Lenovo LOQ 15ARP10E Gaming Laptop | AMD Ryzen 7 170 | 16GB DDR5 | 512GB SSD | RTX 3050 6GB GDDR6 | Windows 11 Home | 1 Year Warranty",
+      "changed": [
+        "brand",
+        "family"
+      ],
+      "differences": [
+        "gpu: RTX 3050 vs RTX 9999; performance equivalence not verified"
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "query": "ASUS TUF A15 ryzen 7 rtx 5060",
+      "exact": 0,
+      "alternatives": 8,
+      "completed": true,
+      "seconds": 47.3,
+      "screenshot": "search-1.png"
+    },
+    {
+      "query": "ASUS TUF A15 ryzen 7 rtx 4060",
+      "exact": 0,
+      "alternatives": 8,
+      "completed": true,
+      "seconds": 44.4,
+      "screenshot": "search-2.png"
+    },
+    {
+      "query": "macbook air m5 16gb 512gb",
+      "exact": 9,
+      "alternatives": 8,
+      "completed": true,
+      "seconds": 46.5,
+      "screenshot": "search-3.png"
+    },
+    {
+      "query": "asus tuf a15 ryzen 7 6800h 16gb 1tb",
+      "exact": 0,
+      "alternatives": 8,
+      "completed": true,
+      "seconds": 46.3,
+      "screenshot": "search-4.png"
+    },
+    {
+      "query": "asus tufa15 ryzen7 rtx4060",
+      "exact": 0,
+      "alternatives": 8,
+      "completed": true,
+      "seconds": 44.4,
+      "screenshot": "search-5.png"
+    },
+    {
+      "query": "macbookair m5 16/512",
+      "exact": 9,
+      "alternatives": 8,
+      "completed": true,
+      "seconds": 45.2,
+      "screenshot": "search-6.png"
+    },
+    {
+      "query": "asus tuf a 15 r7-6800h 16/1tb",
+      "exact": 0,
+      "alternatives": 8,
+      "completed": true,
+      "seconds": 44.7,
+      "screenshot": "search-7.png"
+    },
+    {
+      "query": "ASUS TUF A15 ryzen 7 rtx 9999",
+      "exact": 0,
+      "alternatives": 8,
+      "completed": true,
+      "seconds": 45.2,
+      "screenshot": "search-8.png"
+    }
+  ],
+  "equivalence": [
+    {
+      "original": "ASUS TUF A15 ryzen 7 rtx 4060",
+      "shorthand": "asus tufa15 ryzen7 rtx4060",
+      "same_results": true,
+      "same_alternatives": true
+    },
+    {
+      "original": "macbook air m5 16gb 512gb",
+      "shorthand": "macbookair m5 16/512",
+      "same_results": true,
+      "same_alternatives": true
+    },
+    {
+      "original": "asus tuf a15 ryzen 7 6800h 16gb 1tb",
+      "shorthand": "asus tuf a 15 r7-6800h 16/1tb",
+      "same_results": true,
+      "same_alternatives": true
+    }
+  ],
+  "application_checks_passed": true
+}

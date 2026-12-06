@@ -1,0 +1,603 @@
+[
+  {
+    "source": "hukut",
+    "query": "ASUS TUF A15",
+    "checked_at": "2026-11-22T14:21:49.418480+00:00",
+    "duration_seconds": 2.383,
+    "pages": [
+      {
+        "url": "https://hukut.com/robots.txt",
+        "file": "page-0.html"
+      },
+      {
+        "url": "https://hukut.com/",
+        "file": "page-1.html"
+      }
+    ],
+    "diagnostics": [
+      {
+        "stage": "discovery",
+        "code": "no_supported_matches"
+      }
+    ],
+    "errors": [
+      "No supported product listings found within the seed discovery budget"
+    ],
+    "listings": []
+  },
+  {
+    "source": "maxell",
+    "query": "ASUS TUF A15",
+    "checked_at": "2026-11-22T14:22:05.278605+00:00",
+    "duration_seconds": 18.239,
+    "pages": [
+      {
+        "url": "https://www.maxell.com.np/robots.txt",
+        "file": "page-0.html"
+      },
+      {
+        "url": "https://www.maxell.com.np/",
+        "file": "page-1.html"
+      },
+      {
+        "url": "https://www.maxell.com.np/?q=ASUS+TUF+A15",
+        "file": "page-2.html"
+      },
+      {
+        "url": "https://www.maxell.com.np/product/asus-tuf-a15-fa506-amd-ryzen-7-7445hs-processor-rtx-3050-graphics-card-16gb-ram-512gb-ssd-156-fhd-1920-x-1080-144hz-ips-display-1-zone-rgb-keyboard-2-years-asus-international-1-year-asus-perfect-warranty",
+        "file": "page-3.html"
+      },
+      {
+        "url": "https://www.maxell.com.np/category/asus-tuf-gaming-series",
+        "file": "page-4.html"
+      },
+      {
+        "url": "https://www.maxell.com.np/product/asus-vivobook-15-x1504va-intel-core-7-150u-156-inch-full-hd-laptop",
+        "file": "page-5.html"
+      },
+      {
+        "url": "https://www.maxell.com.np/product/asus-vivo-14-flip-tp3407aa-sg065w-core-ultra-7-355-16gb-ram-512gb-ssd-oled-touchscreen-laptop",
+        "file": "page-6.html"
+      },
+      {
+        "url": "https://www.maxell.com.np/product/asus-vivobook-14-flip-tp3407sa-core-ultra-5-226v-16gb-ram-512gb-ssd-oled-touch-laptop",
+        "file": "page-7.html"
+      },
+      {
+        "url": "https://www.maxell.com.np/product/asus-zenbook-14-oled-um3406h-ai-integrated-amd-ryzen-7-8840hs-processor-amd-radeon-graphics-16gb-ram-512gb-ssd-14-inch-2880-x-1800-oled-display-2-years-asus-authorized-warranty",
+        "file": "page-8.html"
+      }
+    ],
+    "diagnostics": [],
+    "errors": [],
+    "listings": [
+      {
+        "source_variant": null,
+        "title": "ASUS TUF A15 FA506 (AMD Ryzen 7 7445HS Processor | RTX 3050 Graphics Card | 16GB RAM | 512GB SSD | 15.6\" FHD (1920 x 1080) 144Hz IPS Display | 1-zone RGB Keyboard | 2 Years ASUS International & 1 Year ASUS Perfect Warranty)",
+        "brand": "ASUS",
+        "family": "TUF A15",
+        "model_number": null,
+        "category": "laptop",
+        "condition": "new",
+        "specs": {
+          "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+          "summary": "Buy ASUS TUF A15 FA506 by ASUS Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Computer.",
+          "processor": "RYZEN 7 7445HS",
+          "gpu": "RTX 3050",
+          "ram_gb": 16,
+          "memory_layout": null,
+          "storage_gb": 512,
+          "storage_type": "SSD",
+          "display_inches": 15.6,
+          "resolution": null,
+          "refresh_hz": 144,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "source_url": "https://www.maxell.com.np/product/asus-tuf-a15-fa506-amd-ryzen-7-7445hs-processor-rtx-3050-graphics-card-16gb-ram-512gb-ssd-156-fhd-1920-x-1080-144hz-ips-display-1-zone-rgb-keyboard-2-years-asus-international-1-year-asus-perfect-warranty",
+        "image_url": null,
+        "price": 149000.0,
+        "currency": "NPR",
+        "availability": "in_stock",
+        "warranty": null,
+        "checked_at": "2026-11-22T14:21:55.001473Z",
+        "provenance": "retailer_fetch"
+      },
+      {
+        "source_variant": null,
+        "title": "ASUS Vivobook 15 X1504VA Intel Core 7 150U 15.6-inch Full HD Laptop",
+        "brand": "ASUS",
+        "family": null,
+        "model_number": null,
+        "category": "laptop",
+        "condition": "new",
+        "specs": {
+          "evidence": "processor: product title; display_inches: product title",
+          "summary": "Buy ASUS Vivobook 15 X1504VA Intel Core 7 150U 15.6-inch Full HD Laptop in ASUS VivoBook Series. ASUS Vivobook 15 X1504VA Price in Nepal, Specifications &..",
+          "processor": "CORE 7 150U",
+          "gpu": null,
+          "ram_gb": null,
+          "memory_layout": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": 15.6,
+          "resolution": null,
+          "refresh_hz": null,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "source_url": "https://www.maxell.com.np/product/asus-vivobook-15-x1504va-intel-core-7-150u-156-inch-full-hd-laptop",
+        "image_url": null,
+        "price": 123999.0,
+        "currency": "NPR",
+        "availability": "in_stock",
+        "warranty": null,
+        "checked_at": "2026-11-22T14:21:59.560653Z",
+        "provenance": "retailer_fetch"
+      },
+      {
+        "source_variant": null,
+        "title": "ASUS Vivo 14 Flip TP3407AA-SG065W Core Ultra 7 355 16GB RAM 512GB SSD OLED Touchscreen Laptop",
+        "brand": "ASUS",
+        "family": null,
+        "model_number": null,
+        "category": "laptop",
+        "condition": "new",
+        "specs": {
+          "evidence": "processor: product title; ram_gb: product title; storage_gb: product title; storage_type: product title",
+          "summary": "Buy ASUS Vivo 14 Flip TP3407AA-SG065W Core Ultra 7 355 16GB RAM 512GB SSD OLED Touchscreen Laptop in Laptops. ASUS Vivo 14 Flip TP3407AA-SG065W Price in Nepal,.",
+          "processor": "CORE ULTRA 7 355",
+          "gpu": null,
+          "ram_gb": 16,
+          "memory_layout": null,
+          "storage_gb": 512,
+          "storage_type": "SSD",
+          "display_inches": null,
+          "resolution": null,
+          "refresh_hz": null,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "source_url": "https://www.maxell.com.np/product/asus-vivo-14-flip-tp3407aa-sg065w-core-ultra-7-355-16gb-ram-512gb-ssd-oled-touchscreen-laptop",
+        "image_url": null,
+        "price": 265949.0,
+        "currency": "NPR",
+        "availability": "in_stock",
+        "warranty": null,
+        "checked_at": "2026-11-22T14:22:01.258470Z",
+        "provenance": "retailer_fetch"
+      },
+      {
+        "source_variant": null,
+        "title": "ASUS Vivobook 14 Flip TP3407SA Core Ultra 5 226V 16GB RAM 512GB SSD OLED Touch Laptop",
+        "brand": "ASUS",
+        "family": null,
+        "model_number": null,
+        "category": "laptop",
+        "condition": "new",
+        "specs": {
+          "evidence": "processor: product title; ram_gb: product title; storage_gb: product title; storage_type: product title",
+          "summary": "Buy ASUS Vivobook 14 Flip TP3407SA Core Ultra 5 226V 16GB RAM 512GB SSD OLED Touch Laptop in ASUS VivoBook Series. ASUS Vivobook 14 Flip Core Ultra 5 226V Price",
+          "processor": "CORE ULTRA 5 226V",
+          "gpu": null,
+          "ram_gb": 16,
+          "memory_layout": null,
+          "storage_gb": 512,
+          "storage_type": "SSD",
+          "display_inches": null,
+          "resolution": null,
+          "refresh_hz": null,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "source_url": "https://www.maxell.com.np/product/asus-vivobook-14-flip-tp3407sa-core-ultra-5-226v-16gb-ram-512gb-ssd-oled-touch-laptop",
+        "image_url": null,
+        "price": 193749.0,
+        "currency": "NPR",
+        "availability": "in_stock",
+        "warranty": null,
+        "checked_at": "2026-11-22T14:22:03.553371Z",
+        "provenance": "retailer_fetch"
+      },
+      {
+        "source_variant": null,
+        "title": "ASUS ZenBook 14 OLED UM3406H [AI-Integrated] (AMD Ryzen 7 8840HS Processor | AMD Radeon Graphics | 16GB RAM | 512GB SSD | 14-inch (2880 x 1800) OLED Display | 2 Years ASUS Authorized Warranty)",
+        "brand": "ASUS",
+        "family": null,
+        "model_number": null,
+        "category": "laptop",
+        "condition": "new",
+        "specs": {
+          "evidence": "processor: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title",
+          "summary": "Buy ASUS ZenBook 14 OLED UM3406H [AI-Integrated] by ASUS Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Compu",
+          "processor": "RYZEN 7 8840HS",
+          "gpu": null,
+          "ram_gb": 16,
+          "memory_layout": null,
+          "storage_gb": 512,
+          "storage_type": "SSD",
+          "display_inches": 14.0,
+          "resolution": null,
+          "refresh_hz": null,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "source_url": "https://www.maxell.com.np/product/asus-zenbook-14-oled-um3406h-ai-integrated-amd-ryzen-7-8840hs-processor-amd-radeon-graphics-16gb-ram-512gb-ssd-14-inch-2880-x-1800-oled-display-2-years-asus-authorized-warranty",
+        "image_url": null,
+        "price": 164000.0,
+        "currency": "NPR",
+        "availability": "in_stock",
+        "warranty": null,
+        "checked_at": "2026-11-22T14:22:05.254429Z",
+        "provenance": "retailer_fetch"
+      }
+    ]
+  },
+  {
+    "source": "itti",
+    "query": "ASUS TUF A15",
+    "checked_at": "2026-11-22T14:21:50.419969+00:00",
+    "duration_seconds": 3.38,
+    "pages": [
+      {
+        "url": "https://itti.com.np/robots.txt",
+        "file": "page-0.html"
+      },
+      {
+        "url": "https://itti.com.np/",
+        "file": "page-1.html"
+      }
+    ],
+    "diagnostics": [
+      {
+        "stage": "discovery",
+        "code": "no_supported_matches"
+      }
+    ],
+    "errors": [
+      "No supported product listings found within the seed discovery budget"
+    ],
+    "listings": []
+  },
+  {
+    "source": "oliz",
+    "query": "ASUS TUF A15",
+    "checked_at": "2026-11-22T14:21:49.882353+00:00",
+    "duration_seconds": 2.842,
+    "pages": [
+      {
+        "url": "https://www.olizstore.com/robots.txt",
+        "file": "page-0.html"
+      },
+      {
+        "url": "https://www.olizstore.com/",
+        "file": "page-1.html"
+      }
+    ],
+    "diagnostics": [
+      {
+        "stage": "discovery",
+        "code": "no_supported_matches"
+      }
+    ],
+    "errors": [
+      "No supported product listings found within the seed discovery budget"
+    ],
+    "listings": []
+  },
+  {
+    "source": "bigbyte",
+    "query": "ASUS TUF A15",
+    "checked_at": "2026-11-22T14:22:05.568903+00:00",
+    "duration_seconds": 18.527,
+    "pages": [
+      {
+        "url": "https://bigbyte.com.np/robots.txt",
+        "file": "page-0.html"
+      },
+      {
+        "url": "https://bigbyte.com.np/",
+        "file": "page-1.html"
+      },
+      {
+        "url": "https://bigbyte.com.np/?post_type=product&dgwt_wcas=1&s=ASUS+TUF+A15",
+        "file": "page-2.html"
+      },
+      {
+        "url": "https://bigbyte.com.np/?post_type=product&s=ASUS+TUF+A15",
+        "file": "page-3.html"
+      },
+      {
+        "url": "https://bigbyte.com.np/asus-tuf-a14-gaming-laptop-amd-ryzen-9-hx-rtx-4060/",
+        "file": "page-4.html"
+      },
+      {
+        "url": "https://bigbyte.com.np/amd-ryzen-7-3800x-32gb-ram-512gb-ssd-1tb-hdd-rtx-3060-12gb-oc/",
+        "file": "page-5.html"
+      },
+      {
+        "url": "https://bigbyte.com.np/?post_type=product&dgwt_wcas=1&s=ASUS+TUF+A15&s=ASUS+TUF+A15",
+        "file": "page-6.html"
+      },
+      {
+        "url": "https://bigbyte.com.np/?post_type=product&dgwt_wcas=1&paged=1&post_type=product&dgwt_wcas=1&s=ASUS+TUF+A15&s=ASUS+TUF+A15",
+        "file": "page-7.html"
+      },
+      {
+        "url": "https://bigbyte.com.np/asus-tuf-gaming-7th-ryzen-5-7535hs-8gb-512-gb-g4-nvme-ssd/",
+        "file": "page-8.html"
+      }
+    ],
+    "diagnostics": [
+      {
+        "stage": "parse",
+        "url": "https://bigbyte.com.np/asus-tuf-a14-gaming-laptop-amd-ryzen-9-hx-rtx-4060/",
+        "code": "unsupported_format"
+      }
+    ],
+    "errors": [
+      "Could not import page https://bigbyte.com.np/asus-tuf-a14-gaming-laptop-amd-ryzen-9-hx-rtx-4060/: ValueError"
+    ],
+    "listings": [
+      {
+        "source_variant": null,
+        "title": "ASUS TUF A15 | Powerful Ryzen 5, 8GB RAM, 512GB SSD",
+        "brand": "ASUS",
+        "family": "TUF A15",
+        "model_number": null,
+        "category": "laptop",
+        "condition": "new",
+        "specs": {
+          "evidence": "ram_gb: product title; storage_gb: product title; storage_type: product title",
+          "summary": "Get the ASUS TUF A15 with Ryzen 5, 8GB RAM, and 512GB SSD. A powerful gaming laptop with unbeatable speed and durability. Buy now!",
+          "processor": null,
+          "gpu": null,
+          "ram_gb": 8,
+          "memory_layout": null,
+          "storage_gb": 512,
+          "storage_type": "SSD",
+          "display_inches": null,
+          "resolution": null,
+          "refresh_hz": null,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "source_url": "https://bigbyte.com.np/asus-tuf-gaming-7th-ryzen-5-7535hs-8gb-512-gb-g4-nvme-ssd/",
+        "image_url": null,
+        "price": 108800.0,
+        "currency": "NPR",
+        "availability": "out_of_stock",
+        "warranty": null,
+        "checked_at": "2026-11-22T14:22:05.535992Z",
+        "provenance": "retailer_fetch"
+      }
+    ]
+  },
+  {
+    "source": "mudita",
+    "query": "ASUS TUF A15",
+    "checked_at": "2026-11-22T14:22:00.531982+00:00",
+    "duration_seconds": 13.49,
+    "pages": [
+      {
+        "url": "https://mudita.com.np/robots.txt",
+        "file": "page-0.html"
+      },
+      {
+        "url": "https://mudita.com.np/",
+        "file": "page-1.html"
+      }
+    ],
+    "diagnostics": [
+      {
+        "stage": "robots",
+        "code": "robots_denied",
+        "url": "https://mudita.com.np/catalogsearch/result/?q=ASUS+TUF+A15"
+      },
+      {
+        "stage": "budget",
+        "url": "https://mudita.com.np/laptops-nepal/by-brand/asus/tuf-series.html",
+        "code": "time_budget"
+      }
+    ],
+    "errors": [
+      "robots.txt disallows https://mudita.com.np/catalogsearch/result/?q=ASUS+TUF+A15",
+      "Collection time budget exhausted"
+    ],
+    "listings": []
+  },
+  {
+    "source": "nagmani",
+    "query": "ASUS TUF A15",
+    "checked_at": "2026-11-22T14:22:04.461322+00:00",
+    "duration_seconds": 17.419,
+    "pages": [
+      {
+        "url": "https://nagmani.com.np/robots.txt",
+        "file": "page-0.html"
+      },
+      {
+        "url": "https://nagmani.com.np/",
+        "file": "page-1.html"
+      },
+      {
+        "url": "https://nagmani.com.np/catalogsearch/result/?q=ASUS+TUF+A15",
+        "file": "page-2.html"
+      },
+      {
+        "url": "https://nagmani.com.np/laptops-pc/tuf-gaming-series",
+        "file": "page-3.html"
+      },
+      {
+        "url": "https://nagmani.com.np/asus-tuf-gaming-vg249q3a-gaming-monitor-24-inch-full-hd-1920x1080-180hz-fast-ips-elmb-1ms-gtg",
+        "file": "page-4.html"
+      },
+      {
+        "url": "https://nagmani.com.np/shop-by-brands/asus",
+        "file": "page-5.html"
+      },
+      {
+        "url": "https://nagmani.com.np/shop-by-brands/asus/laptop/zenbook-series",
+        "file": "page-6.html"
+      },
+      {
+        "url": "https://nagmani.com.np/asus-rog-zephyrus-duo-g16-gx651ax-ultra-9-386h-64gb-ram-1tb-nvme-ssd-18-0-wqxga-240hz-display-nvidia-rtx-5090-24gb-price-in-nepal",
+        "file": "page-7.html"
+      },
+      {
+        "url": "https://nagmani.com.np/asus-rog-strix-g18-g835lxg-intel-core-ultra-9-290hx-32gb-ram-1tb-nvme-ssd-18-0-wqxga-240hz-display-nvidia-rtx-5090-24gb-price-in-nepal",
+        "file": "page-8.html"
+      }
+    ],
+    "diagnostics": [
+      {
+        "stage": "discovery",
+        "code": "no_supported_matches"
+      }
+    ],
+    "errors": [
+      "No supported product listings found within the seed discovery budget"
+    ],
+    "listings": []
+  },
+  {
+    "source": "neostore",
+    "query": "ASUS TUF A15",
+    "checked_at": "2026-11-22T14:21:59.626564+00:00",
+    "duration_seconds": 12.584,
+    "pages": [
+      {
+        "url": "https://www.neostore.com.np/robots.txt",
+        "file": "page-0.html"
+      },
+      {
+        "url": "https://www.neostore.com.np/",
+        "file": "page-1.html"
+      }
+    ],
+    "diagnostics": [
+      {
+        "stage": "budget",
+        "url": "https://www.neostore.com.np/ajax/get_products?post_type=product&type_aws=true&s=ASUS+TUF+A15",
+        "code": "time_budget"
+      }
+    ],
+    "errors": [
+      "Collection time budget exhausted"
+    ],
+    "listings": []
+  },
+  {
+    "source": "megatech",
+    "query": "ASUS TUF A15",
+    "checked_at": "2026-11-22T14:21:50.735336+00:00",
+    "duration_seconds": 3.692,
+    "pages": [
+      {
+        "url": "https://www.megatech.com.np/robots.txt",
+        "file": "page-0.html"
+      },
+      {
+        "url": "https://www.megatech.com.np/",
+        "file": "page-1.html"
+      }
+    ],
+    "diagnostics": [
+      {
+        "stage": "discovery",
+        "code": "no_supported_matches"
+      }
+    ],
+    "errors": [
+      "No supported product listings found within the seed discovery budget"
+    ],
+    "listings": []
+  },
+  {
+    "source": "infotechs",
+    "query": "ASUS TUF A15",
+    "checked_at": "2026-11-22T14:21:58.141801+00:00",
+    "duration_seconds": 11.098,
+    "pages": [
+      {
+        "url": "https://infotechsnepal.com.np/robots.txt",
+        "file": "page-0.html"
+      },
+      {
+        "url": "https://infotechsnepal.com.np/",
+        "file": "page-1.html"
+      }
+    ],
+    "diagnostics": [
+      {
+        "stage": "budget",
+        "url": "https://infotechsnepal.com.np/?s=ASUS+TUF+A15",
+        "code": "time_budget"
+      }
+    ],
+    "errors": [
+      "Collection time budget exhausted"
+    ],
+    "listings": []
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-11-16T14:21:50.642121+00:00",
+  "snapshot_replay": false,
+  "searches": [],
+  "method": "Network HTTP against the running application; no writes or collector calls.",
+  "error": "ConnectError: All connection attempts failed",
+  "summary": {
+    "queries_completed": 0,
+    "queries_with_matches": 0,
+    "queries_without_matches": 0,
+    "queries_with_alternatives": 0,
+    "queries_with_issues": 0,
+    "offer_freshness_occurrences": {}
+  }
+}

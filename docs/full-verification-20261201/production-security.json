@@ -1,0 +1,68 @@
+{
+  "checked_at": "2026-12-01T15:04:29.272766+00:00",
+  "target": "http://127.0.0.1:8098",
+  "scope": "Owned application HTTP checks; no valid product lookup or retailer scanning",
+  "checks": [
+    {
+      "name": "frontend served",
+      "passed": true
+    },
+    {
+      "name": "MIME sniffing prevented",
+      "passed": true
+    },
+    {
+      "name": "framing denied",
+      "passed": true
+    },
+    {
+      "name": "restrictive CSP",
+      "passed": true
+    },
+    {
+      "name": "referrer policy",
+      "passed": true
+    },
+    {
+      "name": "no secret exposure at /.env",
+      "passed": true
+    },
+    {
+      "name": "no secret exposure at /.env.production",
+      "passed": true
+    },
+    {
+      "name": "no secret exposure at /.git/HEAD",
+      "passed": true
+    },
+    {
+      "name": "public admin route blocked",
+      "passed": true
+    },
+    {
+      "name": "empty lookup rejected",
+      "passed": true
+    },
+    {
+      "name": "arbitrary fetch URL rejected",
+      "passed": true
+    },
+    {
+      "name": "cross-origin crawl denied",
+      "passed": true
+    },
+    {
+      "name": "cross-origin response not readable",
+      "passed": true
+    },
+    {
+      "name": "SQL input handled as data",
+      "passed": true
+    },
+    {
+      "name": "database healthy after hostile input",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

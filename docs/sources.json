@@ -1,0 +1,126 @@
+[
+  {
+    "id": "hukut",
+    "name": "Hukut",
+    "domain": "hukut.com",
+    "adapter": "jsonld",
+    "urls": [],
+    "seed_urls": [
+      "https://hukut.com/"
+    ],
+    "permission": "User-requested, bounded public product lookup only after a shopper submits a query. robots.txt is mandatory; no access-control bypass, license or partnership is claimed. Operator must comply with retailer access terms.",
+    "enabled": true,
+    "query_budget_seconds": 10
+  },
+  {
+    "id": "maxell",
+    "name": "Maxell Computer",
+    "domain": "www.maxell.com.np",
+    "adapter": "jsonld",
+    "urls": [],
+    "seed_urls": [
+      "https://www.maxell.com.np/"
+    ],
+    "permission": "User-requested, bounded public product lookup only after a shopper submits a query. robots.txt is mandatory; no access-control bypass, license or partnership is claimed. Operator must comply with retailer access terms.",
+    "enabled": true
+  },
+  {
+    "id": "itti",
+    "name": "ITTI",
+    "domain": "itti.com.np",
+    "adapter": "itti",
+    "urls": [],
+    "seed_urls": [
+      "https://itti.com.np/"
+    ],
+    "permission": "User-requested, bounded public product lookup only after a shopper submits a query. robots.txt is mandatory; no access-control bypass, license or partnership is claimed. Operator must comply with retailer access terms.",
+    "enabled": true
+  },
+  {
+    "id": "oliz",
+    "name": "Oliz Store",
+    "domain": "www.olizstore.com",
+    "adapter": "oliz",
+    "urls": [],
+    "seed_urls": [
+      "https://www.olizstore.com/"
+    ],
+    "permission": "User-requested, bounded public product lookup only after a shopper submits a query. robots.txt is mandatory; no access-control bypass, license or partnership is claimed. Operator must comply with retailer access terms.",
+    "enabled": true
+  },
+  {
+    "id": "bigbyte",
+    "name": "Bigbyte IT World",
+    "domain": "bigbyte.com.np",
+    "adapter": "jsonld",
+    "urls": [],
+    "seed_urls": [
+      "https://bigbyte.com.np/"
+    ],
+    "permission": "User-requested, bounded public product lookup only after a shopper submits a query. robots.txt is mandatory; no access-control bypass, license or partnership is claimed. Operator must comply with retailer access terms.",
+    "enabled": true
+  },
+  {
+    "id": "mudita",
+    "name": "Mudita Store",
+    "domain": "mudita.com.np",
+    "adapter": "jsonld",
+    "urls": [],
+    "seed_urls": [
+      "https://mudita.com.np/"
+    ],
+    "permission": "User-requested, bounded public product lookup only after a shopper submits a query. robots.txt is mandatory; no access-control bypass, license or partnership is claimed. Operator must comply with retailer access terms.",
+    "enabled": true,
+    "query_budget_seconds": 20
+  },
+  {
+    "id": "nagmani",
+    "name": "Nagmani",
+    "domain": "nagmani.com.np",
+    "adapter": "jsonld",
+    "urls": [],
+    "seed_urls": [
+      "https://nagmani.com.np/"
+    ],
+    "permission": "User-requested, bounded public product lookup only after a shopper submits a query. robots.txt is mandatory; no access-control bypass, license or partnership is claimed. Operator must comply with retailer access terms.",
+    "enabled": true
+  },
+  {
+    "id": "neostore",
+    "name": "NeoStore",
+    "domain": "www.neostore.com.np",
+    "adapter": "jsonld",
+    "urls": [],
+    "seed_urls": [
+      "https://www.neostore.com.np/"
+    ],
+    "permission": "User-requested, bounded public product lookup only after a shopper submits a query. robots.txt is mandatory; no access-control bypass, license or partnership is claimed. Operator must comply with retailer access terms.",
+    "enabled": true,
+    "query_budget_seconds": 10
+  },
+  {
+    "id": "megatech",
+    "name": "Megatech",
+    "domain": "www.megatech.com.np",
+    "adapter": "jsonld",
+    "urls": [],
+    "seed_urls": [
+      "https://www.megatech.com.np/"
+    ],
+    "permission": "User-requested, bounded public product lookup only after a shopper submits a query. robots.txt is mandatory; no access-control bypass, license or partnership is claimed. Operator must comply with retailer access terms.",
+    "enabled": true
+  },
+  {
+    "id": "infotechs",
+    "name": "InfoTechs Nepal",
+    "domain": "infotechsnepal.com.np",
+    "adapter": "jsonld",
+    "urls": [],
+    "seed_urls": [
+      "https://infotechsnepal.com.np/"
+    ],
+    "permission": "User-requested, bounded public product lookup only after a shopper submits a query. robots.txt is mandatory; no access-control bypass, license or partnership is claimed. Operator must comply with retailer access terms.",
+    "enabled": true,
+    "query_budget_seconds": 20
+  }
+]

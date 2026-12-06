@@ -1,0 +1,186 @@
+{
+  "method": "Ten real browser submissions after the CPU fix; LOQ replaced with the fresh final size-evidence recheck. Zero means unverified within bounded collection, not absent from market.",
+  "backend_tests_passed": 310,
+  "frontend_tests_passed": 18,
+  "browser_errors": [],
+  "results": [
+    {
+      "query": "ASUS ROG Strix G16 \u2013 Core i7, 16GB RAM, 1TB SSD, RTX 4060",
+      "total": 0,
+      "cache_hit": false,
+      "fresh_price_sources": [],
+      "offers": []
+    },
+    {
+      "query": "Acer Predator Helios Neo 16 \u2013 Core i7, 16GB RAM, 1TB SSD, RTX 4060",
+      "total": 0,
+      "cache_hit": false,
+      "fresh_price_sources": [],
+      "offers": []
+    },
+    {
+      "query": "Lenovo LOQ 15 \u2013 Core i5, 16GB RAM, 512GB SSD, RTX 4050",
+      "total": 1,
+      "cache_hit": false,
+      "fresh_price_sources": [
+        "nagmani"
+      ],
+      "offers": [
+        {
+          "title": "Lenovo LOQ  Gaming Laptop 2026 - (Intel Core i5 12450HX | RTX 4050 - 6GB | Windows 11 | 16GB RAM | 512 SSD | 15.6\" FHD (1920x1080)144Hz display | 2 Year warranty)",
+          "specs": {
+            "evidence": "main product title",
+            "summary": null,
+            "processor": "I5-12450HX",
+            "gpu": "RTX 4050",
+            "ram_gb": 16,
+            "memory_layout": null,
+            "storage_gb": 512,
+            "storage_type": "SSD",
+            "display_inches": 15.6,
+            "resolution": null,
+            "refresh_hz": 144,
+            "battery_mah": null,
+            "camera_mp": null,
+            "connection": null,
+            "anc": null,
+            "battery_hours": null,
+            "capacity_mah": null,
+            "output_watts": null,
+            "ports": null,
+            "accessory_type": null,
+            "compatible_with": null,
+            "color": null,
+            "region": null
+          },
+          "retailer": "Nagmani",
+          "price": 245900,
+          "currency": "NPR",
+          "availability": "unknown",
+          "source_url": "https://nagmani.com.np/lenovo-loq-gaming-laptop-2026-intel-core-i5-12450hx-rtx-4050-6gb-price-in-nepal",
+          "checked_at": "2026-11-23T01:01:05.618039Z"
+        }
+      ]
+    },
+    {
+      "query": "HP Victus 16 \u2013 Ryzen 7, 16GB RAM, 512GB SSD, RTX 4060",
+      "total": 0,
+      "cache_hit": false,
+      "fresh_price_sources": [],
+      "offers": []
+    },
+    {
+      "query": "Dell Alienware m16 \u2013 Core i9, 32GB RAM, 1TB SSD, RTX 4070",
+      "total": 0,
+      "cache_hit": false,
+      "fresh_price_sources": [],
+      "offers": []
+    },
+    {
+      "query": "MSI Katana 15 \u2013 Core i7, 16GB RAM, 1TB SSD, RTX 4060",
+      "total": 0,
+      "cache_hit": false,
+      "fresh_price_sources": [],
+      "offers": []
+    },
+    {
+      "query": "ASUS TUF Gaming A15 \u2013 Ryzen 7, 16GB RAM, 512GB SSD, RTX 4050",
+      "total": 2,
+      "cache_hit": false,
+      "fresh_price_sources": [
+        "maxell"
+      ],
+      "offers": [
+        {
+          "title": "ASUS TUF Gaming A15 FA507 (Ryzen 7 7435HS, 16GB RAM, 512GB SSD, RTX 4050, 15.6\u2033 FHD 144Hz, 2-Year Warranty )",
+          "specs": {
+            "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+            "summary": "Buy ASUS TUF Gaming A15 FA507 by ASUS Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Computer.",
+            "processor": "RYZEN 7 7435HS",
+            "gpu": "RTX 4050",
+            "ram_gb": 16,
+            "memory_layout": null,
+            "storage_gb": 512,
+            "storage_type": "SSD",
+            "display_inches": 15.6,
+            "resolution": null,
+            "refresh_hz": 144,
+            "battery_mah": null,
+            "camera_mp": null,
+            "connection": null,
+            "anc": null,
+            "battery_hours": null,
+            "capacity_mah": null,
+            "output_watts": null,
+            "ports": null,
+            "accessory_type": null,
+            "compatible_with": null,
+            "color": null,
+            "region": null
+          },
+          "retailer": "Maxell Computer",
+          "price": 140000,
+          "currency": "NPR",
+          "availability": "out_of_stock",
+          "source_url": "https://www.maxell.com.np/product/asus-tuf-gaming-a15-fa507-ryzen-7-7435hs-16gb-ram-512gb-ssd-rtx-4050-156-fhd-144hz-2-year-warranty",
+          "checked_at": "2026-11-23T00:55:32.614805Z"
+        },
+        {
+          "title": "ASUS TUF Gaming A15 (2023) FA507 (AMD Ryzen 7 - 7735HS Processor | 16GB RAM | 512GB SSD | NVIDIA RTX 4050 Graphics | 15.6\" FHD 144Hz Display)",
+          "specs": {
+            "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+            "summary": "Buy ASUS TUF Gaming A15 by ASUS Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Computer.",
+            "processor": "RYZEN 7",
+            "gpu": "RTX 4050",
+            "ram_gb": 16,
+            "memory_layout": null,
+            "storage_gb": 512,
+            "storage_type": "SSD",
+            "display_inches": 15.6,
+            "resolution": null,
+            "refresh_hz": 144,
+            "battery_mah": null,
+            "camera_mp": null,
+            "connection": null,
+            "anc": null,
+            "battery_hours": null,
+            "capacity_mah": null,
+            "output_watts": null,
+            "ports": null,
+            "accessory_type": null,
+            "compatible_with": null,
+            "color": null,
+            "region": null
+          },
+          "retailer": "Maxell Computer",
+          "price": 143000,
+          "currency": "NPR",
+          "availability": "out_of_stock",
+          "source_url": "https://www.maxell.com.np/product/asus-tuf-gaming-a15-2023-fa507-amd-ryzen-7-7735hs-processor-16gb-ram-512gb-ssd-nvidia-rtx-4050-graphics-156-fhd-144hz-display",
+          "checked_at": "2026-11-23T00:55:34.647911Z"
+        }
+      ]
+    },
+    {
+      "query": "Acer Nitro V 15 \u2013 Core i5, 16GB RAM, 512GB SSD, RTX 4050",
+      "total": 0,
+      "cache_hit": false,
+      "fresh_price_sources": [],
+      "offers": []
+    },
+    {
+      "query": "Lenovo Legion 5 \u2013 Ryzen 7, 16GB RAM, 1TB SSD, RTX 4060",
+      "total": 0,
+      "cache_hit": false,
+      "fresh_price_sources": [],
+      "offers": []
+    },
+    {
+      "query": "MSI Cyborg 15 \u2013 Core i7, 16GB RAM, 512GB SSD, RTX 4050",
+      "total": 0,
+      "cache_hit": false,
+      "fresh_price_sources": [],
+      "offers": []
+    }
+  ]
+}

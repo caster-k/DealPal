@@ -1,0 +1,38 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "path": "/compare",
+      "status": 200
+    },
+    {
+      "path": "/methodology",
+      "status": 200
+    },
+    {
+      "path": "/assets/index-C0KhHTgO.js",
+      "status": 200
+    },
+    {
+      "path": "/assets/index-2tJUmzTh.css",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/health",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/sources",
+      "status": 200
+    }
+  ],
+  "failure": ""
+}

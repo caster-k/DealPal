@@ -1,0 +1,674 @@
+{
+  "checked_at": "2026-11-16T16:59:38.626Z",
+  "target": "http://127.0.0.1:8088",
+  "method": "Real Chromium shopper form submission through Nginx/API/PostgreSQL; no mocked responses",
+  "queries": [
+    {
+      "query": "HP Victus",
+      "lookup": {
+        "status": "completed",
+        "cache_hit": false,
+        "sources": [
+          {
+            "id": "hukut",
+            "name": "Hukut",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No accessible matching product data. The site may block crawling or require an unsupported page format."
+          },
+          {
+            "id": "maxell",
+            "name": "Maxell Computer",
+            "status": "partial",
+            "imported": 2,
+            "message": "Some pages could not be checked."
+          },
+          {
+            "id": "itti",
+            "name": "ITTI",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No accessible matching product data. The site may block crawling or require an unsupported page format."
+          },
+          {
+            "id": "oliz",
+            "name": "Oliz Store",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No accessible matching product data. The site may block crawling or require an unsupported page format."
+          }
+        ],
+        "message": "Retailer checks finished. Availability and coverage vary by source."
+      },
+      "http_status": 200,
+      "total": 2,
+      "visible_cards": 4,
+      "has_recent_price": true,
+      "screenshot": "search-1.png",
+      "results": [
+        {
+          "id": "11befea265ac4a3d9f3f6411c3c2c2a4",
+          "title": "HP Victus 15 2025 AMD Ryzen 5 8645HS Gaming Laptop, 16GB RAM, 512GB SSD, RTX 4050 6GB",
+          "brand": "HP",
+          "family": "VICTUS 15",
+          "model_number": null,
+          "category": "laptop",
+          "condition": "new",
+          "is_demo": false,
+          "specs": {
+            "summary": "Buy HP Victus 15 2025 AMD Ryzen 5 8645HS Gaming Laptop, 16GB RAM, 512GB SSD, RTX 4050 6GB in HP Victus Series. HP Victus 15 2025 Price in Nepal, Specifications.",
+            "processor": "RYZEN 5 8645HS",
+            "gpu": "RTX 4050",
+            "ram_gb": 16,
+            "memory_layout": null,
+            "storage_gb": 512,
+            "storage_type": "SSD",
+            "display_inches": null,
+            "resolution": null,
+            "refresh_hz": null,
+            "battery_mah": null,
+            "camera_mp": null,
+            "connection": null,
+            "anc": null,
+            "battery_hours": null,
+            "capacity_mah": null,
+            "output_watts": null,
+            "ports": null,
+            "accessory_type": null,
+            "compatible_with": null,
+            "color": null,
+            "region": null
+          },
+          "offers": [
+            {
+              "id": "40580ee0878340d3b31ad11f3331d28a",
+              "retailer": "Maxell Computer",
+              "source_url": "https://www.maxell.com.np/product/hp-victus-15-2025-amd-ryzen-5-8645hs-gaming-laptop-16gb-ram-512gb-ssd-rtx-4050-6gb?q=HP+Victus",
+              "image_url": null,
+              "price": 155000,
+              "currency": "NPR",
+              "availability": "out_of_stock",
+              "warranty": null,
+              "quality": "incomplete",
+              "checked_at": "2026-11-16T16:59:50.302383Z",
+              "freshness": "recent",
+              "is_demo": false,
+              "product_id": "11befea265ac4a3d9f3f6411c3c2c2a4",
+              "configuration_title": "HP Victus 15 2025 AMD Ryzen 5 8645HS Gaming Laptop, 16GB RAM, 512GB SSD, RTX 4050 6GB",
+              "source_specs": {
+                "summary": "Buy HP Victus 15 2025 AMD Ryzen 5 8645HS Gaming Laptop, 16GB RAM, 512GB SSD, RTX 4050 6GB in HP Victus Series. HP Victus 15 2025 Price in Nepal, Specifications.",
+                "processor": "RYZEN 5 8645HS",
+                "gpu": "RTX 4050",
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "storage_type": "SSD"
+              },
+              "configuration_match": "source_identity",
+              "source_note": null
+            }
+          ],
+          "lowest_price": null,
+          "lowest_listed_price": null,
+          "source_product_ids": [
+            "11befea265ac4a3d9f3f6411c3c2c2a4"
+          ],
+          "comparison_basis": "source_identity",
+          "comparison_notes": [],
+          "match": "possible",
+          "match_notes": [
+            "Incomplete configuration; confirm specifications with the source."
+          ]
+        },
+        {
+          "id": "225ff5be0eda42aa930a2a2bc58a5de3",
+          "title": "HP Victus 15 2025 AMD Ryzen 5 8645HS Gaming Laptop, 16GB RAM, 512GB SSD, RTX 4050 6GB",
+          "brand": "HP",
+          "family": "VICTUS 15",
+          "model_number": null,
+          "category": "laptop",
+          "condition": "new",
+          "is_demo": false,
+          "specs": {
+            "summary": "Buy HP Victus 15 2025 AMD Ryzen 5 8645HS Gaming Laptop, 16GB RAM, 512GB SSD, RTX 4050 6GB in HP Victus Series. HP Victus 15 2025 Price in Nepal, Specifications.",
+            "processor": "RYZEN 5 8645HS",
+            "gpu": "RTX 4050",
+            "ram_gb": 16,
+            "memory_layout": null,
+            "storage_gb": 512,
+            "storage_type": "SSD",
+            "display_inches": null,
+            "resolution": null,
+            "refresh_hz": null,
+            "battery_mah": null,
+            "camera_mp": null,
+            "connection": null,
+            "anc": null,
+            "battery_hours": null,
+            "capacity_mah": null,
+            "output_watts": null,
+            "ports": null,
+            "accessory_type": null,
+            "compatible_with": null,
+            "color": null,
+            "region": null
+          },
+          "offers": [
+            {
+              "id": "8bf55bc04d4048b79390759230324977",
+              "retailer": "Maxell Computer",
+              "source_url": "https://www.maxell.com.np/product/hp-victus-15-2025-amd-ryzen-5-8645hs-gaming-laptop-16gb-ram-512gb-ssd-rtx-4050-6gb",
+              "image_url": null,
+              "price": 155000,
+              "currency": "NPR",
+              "availability": "out_of_stock",
+              "warranty": null,
+              "quality": "incomplete",
+              "checked_at": "2026-11-16T16:59:46.404058Z",
+              "freshness": "recent",
+              "is_demo": false,
+              "product_id": "225ff5be0eda42aa930a2a2bc58a5de3",
+              "configuration_title": "HP Victus 15 2025 AMD Ryzen 5 8645HS Gaming Laptop, 16GB RAM, 512GB SSD, RTX 4050 6GB",
+              "source_specs": {
+                "summary": "Buy HP Victus 15 2025 AMD Ryzen 5 8645HS Gaming Laptop, 16GB RAM, 512GB SSD, RTX 4050 6GB in HP Victus Series. HP Victus 15 2025 Price in Nepal, Specifications.",
+                "processor": "RYZEN 5 8645HS",
+                "gpu": "RTX 4050",
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "storage_type": "SSD"
+              },
+              "configuration_match": "source_identity",
+              "source_note": null
+            }
+          ],
+          "lowest_price": null,
+          "lowest_listed_price": null,
+          "source_product_ids": [
+            "225ff5be0eda42aa930a2a2bc58a5de3"
+          ],
+          "comparison_basis": "source_identity",
+          "comparison_notes": [],
+          "match": "possible",
+          "match_notes": [
+            "Incomplete configuration; confirm specifications with the source."
+          ]
+        }
+      ]
+    },
+    {
+      "query": "Lenovo LOQ",
+      "lookup": {
+        "status": "completed",
+        "cache_hit": false,
+        "sources": [
+          {
+            "id": "hukut",
+            "name": "Hukut",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No accessible matching product data. The site may block crawling or require an unsupported page format."
+          },
+          {
+            "id": "maxell",
+            "name": "Maxell Computer",
+            "status": "partial",
+            "imported": 3,
+            "message": "Some pages could not be checked."
+          },
+          {
+            "id": "itti",
+            "name": "ITTI",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No accessible matching product data. The site may block crawling or require an unsupported page format."
+          },
+          {
+            "id": "oliz",
+            "name": "Oliz Store",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No accessible matching product data. The site may block crawling or require an unsupported page format."
+          }
+        ],
+        "message": "Retailer checks finished. Availability and coverage vary by source."
+      },
+      "http_status": 200,
+      "total": 3,
+      "visible_cards": 5,
+      "has_recent_price": true,
+      "screenshot": "search-2.png",
+      "results": [
+        {
+          "id": "a93572e7467e457bb31478963802675e",
+          "title": "Lenovo LOQ 15ARP9 ( Ryzen 5 (7235HS) | 16GB RAM | 512GB SSD | 6GB RTX 4050 Graphics | 15.6\" FHD Display | Luna Grey | Gaming Laptop | 1 Year Warranty )",
+          "brand": "Lenovo",
+          "family": "LOQ 15",
+          "model_number": null,
+          "category": "laptop",
+          "condition": "new",
+          "is_demo": false,
+          "specs": {
+            "summary": "Buy Lenovo LOQ 15ARP9 by Lenovo Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Computer.",
+            "processor": null,
+            "gpu": "RTX 4050",
+            "ram_gb": 16,
+            "memory_layout": null,
+            "storage_gb": 512,
+            "storage_type": "SSD",
+            "display_inches": 15.6,
+            "resolution": null,
+            "refresh_hz": null,
+            "battery_mah": null,
+            "camera_mp": null,
+            "connection": null,
+            "anc": null,
+            "battery_hours": null,
+            "capacity_mah": null,
+            "output_watts": null,
+            "ports": null,
+            "accessory_type": null,
+            "compatible_with": null,
+            "color": null,
+            "region": null
+          },
+          "offers": [
+            {
+              "id": "734174bc4c5e4d859fa26f46d20d476b",
+              "retailer": "Maxell Computer",
+              "source_url": "https://www.maxell.com.np/product/lenovo-loq-15arp9-ryzen-5-7235hs-16gb-ram-512gb-ssd-6gb-rtx-4050-graphics-156-fhd-display-luna-grey-gaming-laptop-1-year-warranty",
+              "image_url": null,
+              "price": 165000,
+              "currency": "NPR",
+              "availability": "in_stock",
+              "warranty": null,
+              "quality": "incomplete",
+              "checked_at": "2026-11-16T17:00:18.535552Z",
+              "freshness": "recent",
+              "is_demo": false,
+              "product_id": "a93572e7467e457bb31478963802675e",
+              "configuration_title": "Lenovo LOQ 15ARP9 ( Ryzen 5 (7235HS) | 16GB RAM | 512GB SSD | 6GB RTX 4050 Graphics | 15.6\" FHD Display | Luna Grey | Gaming Laptop | 1 Year Warranty )",
+              "source_specs": {
+                "summary": "Buy Lenovo LOQ 15ARP9 by Lenovo Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Computer.",
+                "gpu": "RTX 4050",
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 15.6
+              },
+              "configuration_match": "source_identity",
+              "source_note": null
+            }
+          ],
+          "lowest_price": 165000,
+          "lowest_listed_price": 165000,
+          "source_product_ids": [
+            "a93572e7467e457bb31478963802675e"
+          ],
+          "comparison_basis": "source_identity",
+          "comparison_notes": [],
+          "match": "possible",
+          "match_notes": [
+            "Incomplete configuration; confirm specifications with the source."
+          ]
+        },
+        {
+          "id": "7c1c40d1bff045b4a23c63d7d94de422",
+          "title": "Lenovo LOQ 15IRX9 (13th Generation Intel Core i7 13650HX Processor | 16GB RAM | 512GB SSD | NVIDIA GeForce RTX 4050 6GB Graphics | 15.6\" FHD (1920 x 1080) 144Hz 100% sRGB IPS Display | 1 Year Warranty)",
+          "brand": "Lenovo",
+          "family": "LOQ 15",
+          "model_number": null,
+          "category": "laptop",
+          "condition": "new",
+          "is_demo": false,
+          "specs": {
+            "summary": "Buy Lenovo LOQ 15IRX9 by Lenovo Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Computer.",
+            "processor": null,
+            "gpu": "RTX 4050",
+            "ram_gb": 16,
+            "memory_layout": null,
+            "storage_gb": 512,
+            "storage_type": "SSD",
+            "display_inches": 15.6,
+            "resolution": null,
+            "refresh_hz": 144,
+            "battery_mah": null,
+            "camera_mp": null,
+            "connection": null,
+            "anc": null,
+            "battery_hours": null,
+            "capacity_mah": null,
+            "output_watts": null,
+            "ports": null,
+            "accessory_type": null,
+            "compatible_with": null,
+            "color": null,
+            "region": null
+          },
+          "offers": [
+            {
+              "id": "320284f84c6a44d39cc1e91312f7bcbf",
+              "retailer": "Maxell Computer",
+              "source_url": "https://www.maxell.com.np/product/lenovo-loq-15irx9-13th-generation-intel-core-i7-13650hx-processor-16gb-ram-512gb-ssd-nvidia-geforce-rtx-4050-6gb-graphics-156-fhd-1920-x-1080-144hz-100-srgb-ips-display-1-year-warranty",
+              "image_url": null,
+              "price": 198000,
+              "currency": "NPR",
+              "availability": "in_stock",
+              "warranty": null,
+              "quality": "incomplete",
+              "checked_at": "2026-11-16T17:00:20.478195Z",
+              "freshness": "recent",
+              "is_demo": false,
+              "product_id": "7c1c40d1bff045b4a23c63d7d94de422",
+              "configuration_title": "Lenovo LOQ 15IRX9 (13th Generation Intel Core i7 13650HX Processor | 16GB RAM | 512GB SSD | NVIDIA GeForce RTX 4050 6GB Graphics | 15.6\" FHD (1920 x 1080) 144Hz 100% sRGB IPS Display | 1 Year Warranty)",
+              "source_specs": {
+                "summary": "Buy Lenovo LOQ 15IRX9 by Lenovo Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Computer.",
+                "gpu": "RTX 4050",
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 15.6,
+                "refresh_hz": 144
+              },
+              "configuration_match": "source_identity",
+              "source_note": null
+            }
+          ],
+          "lowest_price": 198000,
+          "lowest_listed_price": 198000,
+          "source_product_ids": [
+            "7c1c40d1bff045b4a23c63d7d94de422"
+          ],
+          "comparison_basis": "source_identity",
+          "comparison_notes": [],
+          "match": "possible",
+          "match_notes": [
+            "Incomplete configuration; confirm specifications with the source."
+          ]
+        },
+        {
+          "id": "60fc49ce282c4b9dba978246ae91ab8a",
+          "title": "Lenovo LOQ Gaming Laptop 2025 – Intel Core i7-13650HX, 16GB RAM, 512GB SSD, RTX 5050 8GB",
+          "brand": "Lenovo",
+          "family": "LOQ",
+          "model_number": null,
+          "category": "laptop",
+          "condition": "new",
+          "is_demo": false,
+          "specs": {
+            "summary": "Buy Lenovo LOQ Gaming Laptop 2025 – Intel Core i7-13650HX, 16GB RAM, 512GB SSD, RTX 5050 8GB in Lenovo LOQ. Lenovo LOQ Gaming Laptop 2025 Specifications &..",
+            "processor": "I7-13650HX",
+            "gpu": "RTX 5050",
+            "ram_gb": 16,
+            "memory_layout": null,
+            "storage_gb": 512,
+            "storage_type": "SSD",
+            "display_inches": null,
+            "resolution": null,
+            "refresh_hz": null,
+            "battery_mah": null,
+            "camera_mp": null,
+            "connection": null,
+            "anc": null,
+            "battery_hours": null,
+            "capacity_mah": null,
+            "output_watts": null,
+            "ports": null,
+            "accessory_type": null,
+            "compatible_with": null,
+            "color": null,
+            "region": null
+          },
+          "offers": [
+            {
+              "id": "90fd1371ff15489a9f74e7d8f0a4b386",
+              "retailer": "Maxell Computer",
+              "source_url": "https://www.maxell.com.np/product/lenovo-loq-gaming-laptop-2025-intel-core-i7-13650hx-16gb-ram-512gb-ssd-rtx-5050-8gb",
+              "image_url": null,
+              "price": 218000,
+              "currency": "NPR",
+              "availability": "in_stock",
+              "warranty": null,
+              "quality": "incomplete",
+              "checked_at": "2026-11-16T17:00:16.478329Z",
+              "freshness": "recent",
+              "is_demo": false,
+              "product_id": "60fc49ce282c4b9dba978246ae91ab8a",
+              "configuration_title": "Lenovo LOQ Gaming Laptop 2025 – Intel Core i7-13650HX, 16GB RAM, 512GB SSD, RTX 5050 8GB",
+              "source_specs": {
+                "summary": "Buy Lenovo LOQ Gaming Laptop 2025 – Intel Core i7-13650HX, 16GB RAM, 512GB SSD, RTX 5050 8GB in Lenovo LOQ. Lenovo LOQ Gaming Laptop 2025 Specifications &..",
+                "processor": "I7-13650HX",
+                "gpu": "RTX 5050",
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "storage_type": "SSD"
+              },
+              "configuration_match": "source_identity",
+              "source_note": null
+            }
+          ],
+          "lowest_price": 218000,
+          "lowest_listed_price": 218000,
+          "source_product_ids": [
+            "60fc49ce282c4b9dba978246ae91ab8a"
+          ],
+          "comparison_basis": "source_identity",
+          "comparison_notes": [],
+          "match": "possible",
+          "match_notes": [
+            "Incomplete configuration; confirm specifications with the source."
+          ]
+        }
+      ]
+    },
+    {
+      "query": "MSI Modern 14",
+      "lookup": {
+        "status": "completed",
+        "cache_hit": false,
+        "sources": [
+          {
+            "id": "hukut",
+            "name": "Hukut",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No accessible matching product data. The site may block crawling or require an unsupported page format."
+          },
+          {
+            "id": "maxell",
+            "name": "Maxell Computer",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No accessible matching product data. The site may block crawling or require an unsupported page format."
+          },
+          {
+            "id": "itti",
+            "name": "ITTI",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No accessible matching product data. The site may block crawling or require an unsupported page format."
+          },
+          {
+            "id": "oliz",
+            "name": "Oliz Store",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No accessible matching product data. The site may block crawling or require an unsupported page format."
+          }
+        ],
+        "message": "Retailer checks finished. Availability and coverage vary by source."
+      },
+      "http_status": 200,
+      "total": 0,
+      "visible_cards": 0,
+      "has_recent_price": false,
+      "screenshot": "search-3.png",
+      "results": []
+    },
+    {
+      "query": "Apple MacBook Pro",
+      "lookup": {
+        "status": "completed",
+        "cache_hit": false,
+        "sources": [
+          {
+            "id": "hukut",
+            "name": "Hukut",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No accessible matching product data. The site may block crawling or require an unsupported page format."
+          },
+          {
+            "id": "maxell",
+            "name": "Maxell Computer",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No accessible matching product data. The site may block crawling or require an unsupported page format."
+          },
+          {
+            "id": "itti",
+            "name": "ITTI",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No accessible matching product data. The site may block crawling or require an unsupported page format."
+          },
+          {
+            "id": "oliz",
+            "name": "Oliz Store",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No accessible matching product data. The site may block crawling or require an unsupported page format."
+          }
+        ],
+        "message": "Retailer checks finished. Availability and coverage vary by source."
+      },
+      "http_status": 200,
+      "total": 0,
+      "visible_cards": 0,
+      "has_recent_price": false,
+      "screenshot": "search-4.png",
+      "results": []
+    },
+    {
+      "query": "Acer Nitro V 15",
+      "lookup": {
+        "status": "completed",
+        "cache_hit": false,
+        "sources": [
+          {
+            "id": "hukut",
+            "name": "Hukut",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No accessible matching product data. The site may block crawling or require an unsupported page format."
+          },
+          {
+            "id": "maxell",
+            "name": "Maxell Computer",
+            "status": "partial",
+            "imported": 1,
+            "message": "Some pages could not be checked."
+          },
+          {
+            "id": "itti",
+            "name": "ITTI",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No accessible matching product data. The site may block crawling or require an unsupported page format."
+          },
+          {
+            "id": "oliz",
+            "name": "Oliz Store",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No accessible matching product data. The site may block crawling or require an unsupported page format."
+          }
+        ],
+        "message": "Retailer checks finished. Availability and coverage vary by source."
+      },
+      "http_status": 200,
+      "total": 1,
+      "visible_cards": 5,
+      "has_recent_price": true,
+      "screenshot": "search-5.png",
+      "results": [
+        {
+          "id": "dc2d8c8405744686a60b2cfec191cac6",
+          "title": "Acer Nitro V 15 ANV15-41 (AMD Ryzen 7 7735HS Processor | 16GB RAM | 512GB SSD | NVIDIA GeForce RTX 3050 6GB Graphics Card | 15.6\" FHD (1920 x 1080) IPS 144Hz Display | Obsidian Black)",
+          "brand": "Acer",
+          "family": null,
+          "model_number": null,
+          "category": "laptop",
+          "condition": "new",
+          "is_demo": false,
+          "specs": {
+            "summary": "Buy Acer Nitro V 15 ANV15-41 by Acer Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Computer.",
+            "processor": "RYZEN 7 7735HS",
+            "gpu": "RTX 3050",
+            "ram_gb": 16,
+            "memory_layout": null,
+            "storage_gb": 512,
+            "storage_type": "SSD",
+            "display_inches": 15.6,
+            "resolution": null,
+            "refresh_hz": 144,
+            "battery_mah": null,
+            "camera_mp": null,
+            "connection": null,
+            "anc": null,
+            "battery_hours": null,
+            "capacity_mah": null,
+            "output_watts": null,
+            "ports": null,
+            "accessory_type": null,
+            "compatible_with": null,
+            "color": null,
+            "region": null
+          },
+          "offers": [
+            {
+              "id": "c5bec8082fac4eddb55e8efb5347eda3",
+              "retailer": "Maxell Computer",
+              "source_url": "https://www.maxell.com.np/product/acer-nitro-v-15-anv15-41-amd-ryzen-7-7735hs-processor-16gb-ram-512gb-ssd-nvidia-geforce-rtx-3050-6gb-graphics-card-156-fhd-1920-x-1080-ips-144hz-display-obsidian-black",
+              "image_url": null,
+              "price": 145000,
+              "currency": "NPR",
+              "availability": "out_of_stock",
+              "warranty": null,
+              "quality": "incomplete",
+              "checked_at": "2026-11-16T17:01:50.430160Z",
+              "freshness": "recent",
+              "is_demo": false,
+              "product_id": "dc2d8c8405744686a60b2cfec191cac6",
+              "configuration_title": "Acer Nitro V 15 ANV15-41 (AMD Ryzen 7 7735HS Processor | 16GB RAM | 512GB SSD | NVIDIA GeForce RTX 3050 6GB Graphics Card | 15.6\" FHD (1920 x 1080) IPS 144Hz Display | Obsidian Black)",
+              "source_specs": {
+                "summary": "Buy Acer Nitro V 15 ANV15-41 by Acer Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Computer.",
+                "processor": "RYZEN 7 7735HS",
+                "gpu": "RTX 3050",
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 15.6,
+                "refresh_hz": 144
+              },
+              "configuration_match": "source_identity",
+              "source_note": null
+            }
+          ],
+          "lowest_price": null,
+          "lowest_listed_price": null,
+          "source_product_ids": [
+            "dc2d8c8405744686a60b2cfec191cac6"
+          ],
+          "comparison_basis": "source_identity",
+          "comparison_notes": [],
+          "match": "possible",
+          "match_notes": [
+            "Incomplete configuration; confirm specifications with the source."
+          ]
+        }
+      ]
+    }
+  ],
+  "browser_errors": [],
+  "homepage_api_requests": [],
+  "passed": false
+}

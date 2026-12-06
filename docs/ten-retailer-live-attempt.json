@@ -1,0 +1,188 @@
+{
+  "checked_at": "2026-11-20T01:38:26.089939+00:00",
+  "query": "Lenovo LOQ",
+  "method": "Direct calls to production retailer adapters; real transport, no mocks, no database writes. This is not an end-to-end app test.",
+  "app_preflight": "localhost:8088 unreachable; Docker socket access denied",
+  "sources": [
+    {
+      "id": "hukut",
+      "name": "Hukut",
+      "seed_urls": [
+        "https://hukut.com/"
+      ],
+      "status": "failed_before_completion",
+      "listing_count": 0,
+      "error_type": "gaierror",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "diagnostics": [
+        {
+          "stage": "robots",
+          "url": "https://hukut.com/robots.txt",
+          "code": "gaierror"
+        }
+      ]
+    },
+    {
+      "id": "maxell",
+      "name": "Maxell Computer",
+      "seed_urls": [
+        "https://www.maxell.com.np/"
+      ],
+      "status": "failed_before_completion",
+      "listing_count": 0,
+      "error_type": "gaierror",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "diagnostics": [
+        {
+          "stage": "robots",
+          "url": "https://www.maxell.com.np/robots.txt",
+          "code": "gaierror"
+        }
+      ]
+    },
+    {
+      "id": "itti",
+      "name": "ITTI",
+      "seed_urls": [
+        "https://itti.com.np/"
+      ],
+      "status": "failed_before_completion",
+      "listing_count": 0,
+      "error_type": "gaierror",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "diagnostics": [
+        {
+          "stage": "robots",
+          "url": "https://itti.com.np/robots.txt",
+          "code": "gaierror"
+        }
+      ]
+    },
+    {
+      "id": "oliz",
+      "name": "Oliz Store",
+      "seed_urls": [
+        "https://www.olizstore.com/"
+      ],
+      "status": "failed_before_completion",
+      "listing_count": 0,
+      "error_type": "gaierror",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "diagnostics": [
+        {
+          "stage": "robots",
+          "url": "https://www.olizstore.com/robots.txt",
+          "code": "gaierror"
+        }
+      ]
+    },
+    {
+      "id": "bigbyte",
+      "name": "Bigbyte IT World",
+      "seed_urls": [
+        "https://bigbyte.com.np/"
+      ],
+      "status": "failed_before_completion",
+      "listing_count": 0,
+      "error_type": "gaierror",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "diagnostics": [
+        {
+          "stage": "robots",
+          "url": "https://bigbyte.com.np/robots.txt",
+          "code": "gaierror"
+        }
+      ]
+    },
+    {
+      "id": "mudita",
+      "name": "Mudita Store",
+      "seed_urls": [
+        "https://mudita.com.np/"
+      ],
+      "status": "failed_before_completion",
+      "listing_count": 0,
+      "error_type": "gaierror",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "diagnostics": [
+        {
+          "stage": "robots",
+          "url": "https://mudita.com.np/robots.txt",
+          "code": "gaierror"
+        }
+      ]
+    },
+    {
+      "id": "nagmani",
+      "name": "Nagmani",
+      "seed_urls": [
+        "https://nagmani.com.np/"
+      ],
+      "status": "failed_before_completion",
+      "listing_count": 0,
+      "error_type": "gaierror",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "diagnostics": [
+        {
+          "stage": "robots",
+          "url": "https://nagmani.com.np/robots.txt",
+          "code": "gaierror"
+        }
+      ]
+    },
+    {
+      "id": "neostore",
+      "name": "NeoStore",
+      "seed_urls": [
+        "https://www.neostore.com.np/"
+      ],
+      "status": "failed_before_completion",
+      "listing_count": 0,
+      "error_type": "gaierror",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "diagnostics": [
+        {
+          "stage": "robots",
+          "url": "https://www.neostore.com.np/robots.txt",
+          "code": "gaierror"
+        }
+      ]
+    },
+    {
+      "id": "megatech",
+      "name": "Megatech",
+      "seed_urls": [
+        "https://www.megatech.com.np/"
+      ],
+      "status": "failed_before_completion",
+      "listing_count": 0,
+      "error_type": "gaierror",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "diagnostics": [
+        {
+          "stage": "robots",
+          "url": "https://www.megatech.com.np/robots.txt",
+          "code": "gaierror"
+        }
+      ]
+    },
+    {
+      "id": "infotechs",
+      "name": "InfoTechs Nepal",
+      "seed_urls": [
+        "https://infotechsnepal.com.np/"
+      ],
+      "status": "failed_before_completion",
+      "listing_count": 0,
+      "error_type": "gaierror",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "diagnostics": [
+        {
+          "stage": "robots",
+          "url": "https://infotechsnepal.com.np/robots.txt",
+          "code": "gaierror"
+        }
+      ]
+    }
+  ]
+}

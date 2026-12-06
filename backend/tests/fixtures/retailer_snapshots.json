@@ -1,0 +1,439 @@
+{
+  "schema_version": 1,
+  "method": "Manual factual transcription from retailer pages opened through the web tool; cached content possible. Not raw HTML and not direct scraper transport evidence.",
+  "observed_date": "2026-10-29",
+  "records": [
+    {
+      "id": "galaxy-a56-yeti",
+      "retailer": {
+        "id": "yetideal",
+        "name": "YetiDeal",
+        "domain": "yetideal.com"
+      },
+      "evidence": "Opened retailer page: price 71999 NPR and explicit In Stock. Generic description also lists other capacities; title identifies this 8/256 offer. Web cache age about two weeks; not a direct live fetch.",
+      "listing": {
+        "title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+        "brand": "Samsung",
+        "family": "GALAXY A56",
+        "model_number": null,
+        "category": "smartphone",
+        "condition": "unknown",
+        "specs": {
+          "processor": "Exynos 1580",
+          "ram_gb": 8,
+          "storage_gb": 256,
+          "display_inches": 6.7,
+          "refresh_hz": 120,
+          "battery_mah": 5000,
+          "camera_mp": 50
+        },
+        "source_url": "https://yetideal.com/products/samsung-galaxy-a56-5g-8gb-ram-256gb-storage-120hz-super-amoled-50mp-camera",
+        "price": 71999,
+        "currency": "NPR",
+        "availability": "in_stock",
+        "checked_at": "2026-10-29T15:21:19.292170+00:00",
+        "provenance": "web_snapshot"
+      }
+    },
+    {
+      "id": "galaxy-a56-infotech",
+      "retailer": {
+        "id": "infotechs-nepal",
+        "name": "InfoTechs Nepal",
+        "domain": "infotechsnepal.com.np"
+      },
+      "evidence": "Opened page shows 71999 NPR and Buy Now; stock is not explicitly confirmed. Storage/RAM from title, not Max Memory. No manufacturer model number or selected color confirmed. Web cache age three days.",
+      "listing": {
+        "title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+        "brand": "Samsung",
+        "family": "GALAXY A56",
+        "model_number": null,
+        "category": "smartphone",
+        "condition": "unknown",
+        "specs": {
+          "processor": "Exynos 1580",
+          "ram_gb": 8,
+          "storage_gb": 256,
+          "display_inches": 6.7,
+          "resolution": "2340x1080",
+          "refresh_hz": 120,
+          "battery_mah": 5000,
+          "camera_mp": 50
+        },
+        "source_url": "https://infotechsnepal.com.np/product/samsung-galaxy-a56-5g-256gb-octa-core-high-performance-8gb-ram-256gb-storage-6-7-inch/",
+        "price": 71999,
+        "currency": "NPR",
+        "availability": "unknown",
+        "checked_at": "2026-10-29T15:21:19.292170+00:00",
+        "provenance": "web_snapshot"
+      }
+    },
+    {
+      "id": "a56-glass-daraz",
+      "retailer": {
+        "id": "daraz",
+        "name": "Daraz",
+        "domain": "www.daraz.com.np"
+      },
+      "evidence": "Retailer page lists 671 NPR, selected option For Galaxy A56 and seller Buy More Save More Store. Title includes many compatible phones. Stock/condition unverified. Cached page, not live collection.",
+      "listing": {
+        "title": "3Pcs protective film for Samsung Galaxy A34 A54 A16 A15 A36 A55 A56 A25 A35 screen protector tempered glass",
+        "brand": "No Brand",
+        "family": null,
+        "model_number": null,
+        "category": "accessory",
+        "condition": "unknown",
+        "specs": {
+          "accessory_type": "screen_protector",
+          "compatible_with": "Samsung Galaxy A56 (selected option)"
+        },
+        "source_url": "https://www.daraz.com.np/products/3pcs-protective-film-for-a34-a54-a16-a15-a36-a55-a56-a25-a35-screen-protector-tempered-glass-i512933797.html",
+        "price": 671,
+        "currency": "NPR",
+        "availability": "unknown",
+        "checked_at": "2026-10-29T15:21:19.292170+00:00",
+        "provenance": "web_snapshot"
+      }
+    },
+    {
+      "id": "ipad-a16-oliz",
+      "retailer": {
+        "id": "oliz-store",
+        "name": "Oliz Store",
+        "domain": "www.olizstore.com"
+      },
+      "evidence": "Product page has 128/256/512 GB choices and a zero/unresolved price. Collection page shows a range, not an exact variant price. Price and capacity intentionally unknown.",
+      "listing": {
+        "title": "Apple iPad A16 11-inch",
+        "brand": "Apple",
+        "family": null,
+        "model_number": null,
+        "category": "tablet",
+        "condition": "unknown",
+        "specs": {
+          "processor": "Apple A16",
+          "ram_gb": 6,
+          "display_inches": 11,
+          "resolution": "2360x1640"
+        },
+        "source_url": "https://www.olizstore.com/product/apple-ipad-a16-11%22",
+        "price": null,
+        "currency": "NPR",
+        "availability": "unknown",
+        "checked_at": "2026-10-29T15:21:19.292170+00:00",
+        "provenance": "web_snapshot"
+      }
+    },
+    {
+      "id": "ipad-case-daraz",
+      "retailer": {
+        "id": "daraz",
+        "name": "Daraz",
+        "domain": "www.daraz.com.np"
+      },
+      "evidence": "Current listed amount 4499 NPR; 4454 is a future promotion and 5499 is crossed out. Selected compatibility says iPad 10.2 despite A16 title. Not recommended as compatible with A16 without confirmation. Cached page about one month old.",
+      "listing": {
+        "title": "ESR iPad A16 Case iPad 11th/10th Generation Cover with Pencil Holder",
+        "brand": "ESR",
+        "family": null,
+        "model_number": null,
+        "category": "accessory",
+        "condition": "unknown",
+        "specs": {
+          "accessory_type": "case",
+          "compatible_with": "iPad 10.2 (selected option; conflicts with title)"
+        },
+        "source_url": "https://www.daraz.com.np/products/esr-ipad-a16-case-ipad-11th10th-generation-case-20252022-vertical-stand-cover-multi-stand-angles-ultra-stable-cover-with-pencil-holder-i389150118.html",
+        "price": 4499,
+        "currency": "NPR",
+        "availability": "unknown",
+        "checked_at": "2026-10-29T15:21:19.292170+00:00",
+        "provenance": "web_snapshot"
+      }
+    },
+    {
+      "id": "loq-infotech",
+      "retailer": {
+        "id": "infotechs-nepal",
+        "name": "InfoTechs Nepal",
+        "domain": "infotechsnepal.com.np"
+      },
+      "evidence": "Opened page shows sale price 187999 NPR and original 220000. Earlier search snippet had 184999 and out of stock; that older snippet was not used. Two memory slots do not establish installed memory layout. Stock left unknown.",
+      "listing": {
+        "title": "Lenovo LOQ 15IRX9 i5-13450HX 16GB RAM 512GB SSD RTX 4050",
+        "brand": "Lenovo",
+        "family": "LOQ 15",
+        "model_number": "15IRX9",
+        "category": "laptop",
+        "condition": "unknown",
+        "specs": {
+          "processor": "I5-13450HX",
+          "gpu": "RTX 4050",
+          "ram_gb": 16,
+          "storage_gb": 512,
+          "storage_type": "SSD",
+          "display_inches": 15.6,
+          "resolution": "1920x1080",
+          "refresh_hz": 144
+        },
+        "source_url": "https://infotechsnepal.com.np/product/lenovo-loq-15-i5-13450hx-16gb-ram-512gb-ssd-rtx-4050-15-6-inch/",
+        "price": 187999,
+        "currency": "NPR",
+        "availability": "unknown",
+        "checked_at": "2026-10-29T15:21:19.292170+00:00",
+        "provenance": "web_snapshot"
+      }
+    },
+    {
+      "id": "ipad-keyboard-oliz",
+      "retailer": {
+        "id": "oliz-store",
+        "name": "Oliz Store",
+        "domain": "www.olizstore.com"
+      },
+      "evidence": "Keyboard case identity confirmed on product page. 34000 NPR appears on retailer iPad Accessories collection: https://www.olizstore.com/collections/ipad-accessories-price-in-nepal . Availability unknown; not a tablet.",
+      "listing": {
+        "title": "Logitech Combo Touch for iPad 11 A16 and iPad 10.9 10th Gen",
+        "brand": "Logitech",
+        "family": null,
+        "model_number": null,
+        "category": "accessory",
+        "condition": "unknown",
+        "specs": {
+          "accessory_type": "keyboard_case",
+          "compatible_with": "iPad 11 A16; iPad 10.9 10th Gen"
+        },
+        "source_url": "https://www.olizstore.com/product/logitech-combo-touch-for-ipad-11-%28a16%29-and-ipad-10.9-%2810th-gen%29",
+        "price": 34000,
+        "currency": "NPR",
+        "availability": "unknown",
+        "checked_at": "2026-10-29T15:21:19.292170+00:00",
+        "provenance": "web_snapshot"
+      }
+    },
+    {
+      "id": "galaxy-s25-ultra-infotech",
+      "retailer": {
+        "id": "infotechs-nepal",
+        "name": "InfoTechs Nepal",
+        "domain": "infotechsnepal.com.np"
+      },
+      "evidence": "Product page opened on 2026-10-29 through web browsing; source reported cached yesterday. Title and specification table explicitly identify 12GB RAM / 256GB. Current price 184999 NPR; old price 200000 excluded. Buy Now is not explicit stock. Regional model identifier, selected color and condition not verified. Cached observation, not a direct live collector result.",
+      "listing": {
+        "title": "Samsung Galaxy S25 Ultra 12GB RAM 256GB Storage",
+        "brand": "Samsung",
+        "family": "GALAXY S25 ULTRA",
+        "model_number": null,
+        "category": "smartphone",
+        "condition": "unknown",
+        "specs": {
+          "ram_gb": 12,
+          "storage_gb": 256,
+          "processor": "Qualcomm Snapdragon 8 Elite for Galaxy",
+          "gpu": "Adreno 830",
+          "display_inches": 6.9,
+          "resolution": "3120x1440",
+          "refresh_hz": 120,
+          "battery_mah": 5000,
+          "camera_mp": 200
+        },
+        "source_url": "https://infotechsnepal.com.np/product/samsung-galaxy-s25-ultra-12gb-ram-256gb-storage-octa-core-processor-adreno-830-6-9-dynamic-ltpo-amoled-2x-display/",
+        "price": 184999,
+        "currency": "NPR",
+        "availability": "unknown",
+        "warranty": "1 year; manufacturing defects only, per retailer",
+        "checked_at": "2026-10-29T15:53:10.044965+00:00",
+        "provenance": "web_snapshot"
+      }
+    },
+    {
+      "id": "galaxy-s25-ultra-mission",
+      "retailer": {
+        "id": "mission-technologies",
+        "name": "Mission Technologies",
+        "domain": "missiontechnologies.com.np"
+      },
+      "evidence": "Cached page opened 2026-10-29: title specifies 12/256; price NPR 182800; page says 10 in stock. WARNING: description lists conflicting processors (Snapdragon 8 Gen 4 / Exynos 2400). Processor details are excluded and must be confirmed with the retailer. Region, color and condition unverified; not a live stock check.",
+      "listing": {
+        "title": "Samsung Galaxy S25 Ultra 12GB RAM 256GB Storage",
+        "brand": "Samsung",
+        "family": "GALAXY S25 ULTRA",
+        "model_number": null,
+        "category": "smartphone",
+        "condition": "unknown",
+        "specs": {
+          "ram_gb": 12,
+          "storage_gb": 256
+        },
+        "source_url": "https://missiontechnologies.com.np/products/samsung-galaxy-s25-ultra-12gb-ram-256gb-storage",
+        "price": 182800,
+        "currency": "NPR",
+        "availability": "in_stock",
+        "warranty": null,
+        "checked_at": "2026-10-29T16:18:38.057205+00:00",
+        "provenance": "web_snapshot"
+      }
+    },
+    {
+      "id": "galaxy-s25-ultra-absolute",
+      "retailer": {
+        "id": "absolute-computer",
+        "name": "Absolute Computer & Mobile",
+        "domain": "absolutecomputer.com.np"
+      },
+      "evidence": "Cached page opened 2026-10-29: 12+256 title, NPR 184999 including tax, 4 in stock. Regional model and selected color unverified. Processor branding differs from the InfoTechs listing; confirm the exact model before purchase. Not a live stock check.",
+      "listing": {
+        "title": "Samsung Galaxy S25 Ultra 12GB RAM 256GB Storage",
+        "brand": "Samsung",
+        "family": "GALAXY S25 ULTRA",
+        "model_number": null,
+        "category": "smartphone",
+        "condition": "unknown",
+        "specs": {
+          "ram_gb": 12,
+          "storage_gb": 256,
+          "processor": "Qualcomm Snapdragon 8 Elite (3nm)",
+          "gpu": "Adreno 830",
+          "display_inches": 6.9,
+          "resolution": "3120x1440",
+          "battery_mah": 5000,
+          "camera_mp": 200
+        },
+        "source_url": "https://absolutecomputer.com.np/catalogue/samsung-galaxy-s25-ultra_722/",
+        "price": 184999,
+        "currency": "NPR",
+        "availability": "in_stock",
+        "warranty": "1 year, per retailer",
+        "checked_at": "2026-10-29T16:18:38.057205+00:00",
+        "provenance": "web_snapshot"
+      }
+    },
+    {
+      "id": "galaxy-s25-ultra-dealayo",
+      "retailer": {
+        "id": "dealayo",
+        "name": "DealAyo",
+        "domain": "dealayo.com"
+      },
+      "evidence": "Observed on cached retailer collection https://dealayo.com/featured/s25-series.html on 2026-10-29. Collection explicitly lists 12/256 and NPR 184999. Product URL comes from its link; product detail could not be fetched. Add to Cart is not explicit stock confirmation. Regional model and color unverified.",
+      "listing": {
+        "title": "Samsung Galaxy S25 Ultra 12GB RAM 256GB Storage",
+        "brand": "Samsung",
+        "family": "GALAXY S25 ULTRA",
+        "model_number": null,
+        "category": "smartphone",
+        "condition": "unknown",
+        "specs": {
+          "ram_gb": 12,
+          "storage_gb": 256
+        },
+        "source_url": "https://dealayo.com/samsung-galaxy-s25-ultra-12gb-ram-256gb-storage-smartphone.html",
+        "price": 184999,
+        "currency": "NPR",
+        "availability": "unknown",
+        "warranty": null,
+        "checked_at": "2026-10-29T16:18:38.057205+00:00",
+        "provenance": "web_snapshot"
+      }
+    },
+    {
+      "id": "galaxy-s25-dealayo",
+      "retailer": {
+        "id": "dealayo",
+        "name": "DealAyo",
+        "domain": "dealayo.com"
+      },
+      "evidence": "Observed on cached retailer collection https://dealayo.com/featured/s25-series.html on 2026-10-29: exact 12/256 title, NPR 114999, explicitly out of stock. Product URL comes from its link; product detail could not be fetched. Regional model and color unverified.",
+      "listing": {
+        "title": "Samsung Galaxy S25 12GB RAM 256GB Storage",
+        "brand": "Samsung",
+        "family": "GALAXY S25",
+        "model_number": null,
+        "category": "smartphone",
+        "condition": "unknown",
+        "specs": {
+          "ram_gb": 12,
+          "storage_gb": 256
+        },
+        "source_url": "https://dealayo.com/samsung-galaxy-s25-12gb-ram-256gb-storage-smartphone.html",
+        "price": 114999,
+        "currency": "NPR",
+        "availability": "out_of_stock",
+        "warranty": null,
+        "checked_at": "2026-10-29T16:18:38.057205+00:00",
+        "provenance": "web_snapshot"
+      }
+    },
+    {
+      "id": "galaxy-s25-fatafat",
+      "retailer": {
+        "id": "fatafat-sewa",
+        "name": "Fatafat Sewa",
+        "domain": "fatafatsewa.com"
+      },
+      "evidence": "Cached page opened 2026-10-29: exact 12+256 title and highlights; full price NPR 114999, not NPR 50000 booking amount. Explicitly out of stock. Selected color is written as Corel Red by the retailer; confirm color and regional model. Earlier search snippets had conflicting chip details; only the opened page highlights were used.",
+      "listing": {
+        "title": "Samsung Galaxy S25 12GB RAM 256GB Storage",
+        "brand": "Samsung",
+        "family": "GALAXY S25",
+        "model_number": null,
+        "category": "smartphone",
+        "condition": "unknown",
+        "specs": {
+          "ram_gb": 12,
+          "storage_gb": 256,
+          "processor": "Snapdragon 8 Elite for Galaxy",
+          "display_inches": 6.2,
+          "refresh_hz": 120,
+          "battery_mah": 4000,
+          "camera_mp": 50,
+          "color": "Corel Red"
+        },
+        "source_url": "https://fatafatsewa.com/product-detail/samsung-galaxy-s25-5g-price-in-nepal",
+        "price": 114999,
+        "currency": "NPR",
+        "availability": "out_of_stock",
+        "warranty": null,
+        "checked_at": "2026-10-29T16:18:38.057205+00:00",
+        "provenance": "web_snapshot"
+      }
+    },
+    {
+      "id": "oneplus-13-absolute",
+      "retailer": {
+        "id": "absolute-computer",
+        "name": "Absolute Computer & Mobile",
+        "domain": "absolutecomputer.com.np"
+      },
+      "evidence": "Cached page opened 2026-10-29: title and specification table identify 16GB/512GB, NPR 141999 including tax, 5 in stock. Region, selected color and condition unverified. Not a live stock check.",
+      "listing": {
+        "title": "OnePlus 13 16GB RAM 512GB Storage",
+        "brand": "OnePlus",
+        "family": "ONEPLUS 13",
+        "model_number": null,
+        "category": "smartphone",
+        "condition": "unknown",
+        "specs": {
+          "ram_gb": 16,
+          "storage_gb": 512,
+          "processor": "Qualcomm Snapdragon 8 Elite (3nm)",
+          "gpu": "Adreno 830",
+          "display_inches": 6.82,
+          "resolution": "3168x1440",
+          "refresh_hz": 120,
+          "battery_mah": 6000,
+          "camera_mp": 50
+        },
+        "source_url": "https://absolutecomputer.com.np/catalogue/oneplus-13-price-in-nepal_726/",
+        "price": 141999,
+        "currency": "NPR",
+        "availability": "in_stock",
+        "warranty": "1 year, per retailer",
+        "checked_at": "2026-10-29T16:18:38.057205+00:00",
+        "provenance": "web_snapshot"
+      }
+    }
+  ],
+  "recorded_at": "2026-10-29T15:21:19.292170+00:00",
+  "timestamp_note": "checked_at is the snapshot record creation time, not a direct retailer refresh time. Source cache ages are stated in record evidence."
+}

@@ -1,0 +1,1335 @@
+[
+  {
+    "source": "hukut",
+    "query": "ASUS TUF A15",
+    "checked_at": "2026-11-22T14:42:48.986303+00:00",
+    "duration_seconds": 2.105,
+    "pages": [
+      {
+        "url": "https://hukut.com/robots.txt",
+        "file": "page-0.html"
+      },
+      {
+        "url": "https://hukut.com/",
+        "file": "page-1.html"
+      }
+    ],
+    "diagnostics": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates"
+      }
+    ],
+    "metrics": {
+      "fetched_pages": 2,
+      "candidates": 0,
+      "product_pages": 0,
+      "parser_attempts": 0,
+      "validated_offers": 0,
+      "matching_rejections": 0,
+      "duplicates": 0,
+      "http_attempts": 2,
+      "http_seconds": 0.05491716699907556,
+      "wait_seconds": 1.963209330000609
+    },
+    "errors": [
+      "No supported product listings found within the seed discovery budget"
+    ],
+    "listings": []
+  },
+  {
+    "source": "maxell",
+    "query": "ASUS TUF A15",
+    "checked_at": "2026-11-22T14:43:04.671522+00:00",
+    "duration_seconds": 17.785,
+    "pages": [
+      {
+        "url": "https://www.maxell.com.np/robots.txt",
+        "file": "page-0.html"
+      },
+      {
+        "url": "https://www.maxell.com.np/",
+        "file": "page-1.html"
+      },
+      {
+        "url": "https://www.maxell.com.np/product/asus-tuf-a15-fa506-amd-ryzen-7-7445hs-processor-rtx-3050-graphics-card-16gb-ram-512gb-ssd-156-fhd-1920-x-1080-144hz-ips-display-1-zone-rgb-keyboard-2-years-asus-international-1-year-asus-perfect-warranty",
+        "file": "page-2.html"
+      },
+      {
+        "url": "https://www.maxell.com.np/product/asus-tuf-gaming-a15-fa507-ryzen-7-7435hs-16gb-ram-512gb-ssd-rtx-4050-156-fhd-144hz-2-year-warranty",
+        "file": "page-3.html"
+      },
+      {
+        "url": "https://www.maxell.com.np/product/asus-tuf-gaming-a15-2023-fa507-amd-ryzen-7-7735hs-processor-16gb-ram-512gb-ssd-nvidia-rtx-4050-graphics-156-fhd-144hz-display",
+        "file": "page-4.html"
+      },
+      {
+        "url": "https://www.maxell.com.np/?q=ASUS+TUF+A15",
+        "file": "page-5.html"
+      },
+      {
+        "url": "https://www.maxell.com.np/category/asus-tuf-gaming-series",
+        "file": "page-6.html"
+      },
+      {
+        "url": "https://www.maxell.com.np/product/asus-tuf-gaming-a15-fa506nf-hn042-amd-ryzen-5-7535hs-processor-8-gb-ram-512-gb-ssd-storage-156-inch-fhd-144hz-display-nvidia-rtx-2050-4gb-graphics-rgb-backlit-keyboard-windows-11",
+        "file": "page-7.html"
+      },
+      {
+        "url": "https://www.maxell.com.np/product/asus-tuf-a15-fa507rm-ryzen-7-6800h-rtx-3060-16gb-ram-512gb-ssd-156-fhd-144hz-display",
+        "file": "page-8.html"
+      }
+    ],
+    "diagnostics": [
+      {
+        "stage": "detection",
+        "code": "discovery_page",
+        "url": "https://www.maxell.com.np/?q=ASUS+TUF+A15"
+      },
+      {
+        "stage": "detection",
+        "code": "discovery_page",
+        "url": "https://www.maxell.com.np/category/asus-tuf-gaming-series"
+      }
+    ],
+    "metrics": {
+      "fetched_pages": 9,
+      "candidates": 42,
+      "product_pages": 5,
+      "parser_attempts": 5,
+      "validated_offers": 5,
+      "matching_rejections": 0,
+      "duplicates": 0,
+      "http_attempts": 9,
+      "http_seconds": 7.707123242002126,
+      "wait_seconds": 7.21955214099944
+    },
+    "errors": [],
+    "listings": [
+      {
+        "source_variant": null,
+        "title": "ASUS TUF A15 FA506 (AMD Ryzen 7 7445HS Processor | RTX 3050 Graphics Card | 16GB RAM | 512GB SSD | 15.6\" FHD (1920 x 1080) 144Hz IPS Display | 1-zone RGB Keyboard | 2 Years ASUS International & 1 Year ASUS Perfect Warranty)",
+        "brand": "ASUS",
+        "family": "TUF A15",
+        "model_number": null,
+        "category": "laptop",
+        "condition": "new",
+        "specs": {
+          "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+          "summary": "Buy ASUS TUF A15 FA506 by ASUS Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Computer.",
+          "processor": "RYZEN 7 7445HS",
+          "gpu": "RTX 3050",
+          "ram_gb": 16,
+          "memory_layout": null,
+          "storage_gb": 512,
+          "storage_type": "SSD",
+          "display_inches": 15.6,
+          "resolution": null,
+          "refresh_hz": 144,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "source_url": "https://www.maxell.com.np/product/asus-tuf-a15-fa506-amd-ryzen-7-7445hs-processor-rtx-3050-graphics-card-16gb-ram-512gb-ssd-156-fhd-1920-x-1080-144hz-ips-display-1-zone-rgb-keyboard-2-years-asus-international-1-year-asus-perfect-warranty",
+        "image_url": null,
+        "price": 149000.0,
+        "currency": "NPR",
+        "availability": "in_stock",
+        "warranty": null,
+        "checked_at": "2026-11-22T14:42:52.422665Z",
+        "provenance": "retailer_fetch"
+      },
+      {
+        "source_variant": null,
+        "title": "ASUS TUF Gaming A15 FA507 (Ryzen 7 7435HS, 16GB RAM, 512GB SSD, RTX 4050, 15.6\u2033 FHD 144Hz, 2-Year Warranty )",
+        "brand": "ASUS",
+        "family": "TUF A15",
+        "model_number": null,
+        "category": "laptop",
+        "condition": "new",
+        "specs": {
+          "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+          "summary": "Buy ASUS TUF Gaming A15 FA507 by ASUS Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Computer.",
+          "processor": "RYZEN 7 7435HS",
+          "gpu": "RTX 4050",
+          "ram_gb": 16,
+          "memory_layout": null,
+          "storage_gb": 512,
+          "storage_type": "SSD",
+          "display_inches": 15.6,
+          "resolution": null,
+          "refresh_hz": 144,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "source_url": "https://www.maxell.com.np/product/asus-tuf-gaming-a15-fa507-ryzen-7-7435hs-16gb-ram-512gb-ssd-rtx-4050-156-fhd-144hz-2-year-warranty",
+        "image_url": null,
+        "price": 140000.0,
+        "currency": "NPR",
+        "availability": "out_of_stock",
+        "warranty": null,
+        "checked_at": "2026-11-22T14:42:54.631258Z",
+        "provenance": "retailer_fetch"
+      },
+      {
+        "source_variant": null,
+        "title": "ASUS TUF Gaming A15 (2023) FA507 (AMD Ryzen 7 - 7735HS Processor | 16GB RAM | 512GB SSD | NVIDIA RTX 4050 Graphics | 15.6\" FHD 144Hz Display)",
+        "brand": "ASUS",
+        "family": "TUF A15",
+        "model_number": null,
+        "category": "laptop",
+        "condition": "new",
+        "specs": {
+          "evidence": "gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+          "summary": "Buy ASUS TUF Gaming A15 by ASUS Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Computer.",
+          "processor": null,
+          "gpu": "RTX 4050",
+          "ram_gb": 16,
+          "memory_layout": null,
+          "storage_gb": 512,
+          "storage_type": "SSD",
+          "display_inches": 15.6,
+          "resolution": null,
+          "refresh_hz": 144,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "source_url": "https://www.maxell.com.np/product/asus-tuf-gaming-a15-2023-fa507-amd-ryzen-7-7735hs-processor-16gb-ram-512gb-ssd-nvidia-rtx-4050-graphics-156-fhd-144hz-display",
+        "image_url": null,
+        "price": 143000.0,
+        "currency": "NPR",
+        "availability": "out_of_stock",
+        "warranty": null,
+        "checked_at": "2026-11-22T14:42:56.894545Z",
+        "provenance": "retailer_fetch"
+      },
+      {
+        "source_variant": null,
+        "title": "ASUS TUF GAMING A15 FA506NF-HN042 AMD RYZEN 5 7535HS PROCESSOR | 8 GB RAM 512 GB SSD STORAGE | 15.6\" INCH FHD 144HZ DISPLAY | NVIDIA RTX 2050 4GB GRAPHICS | RGB BACKLIT KEYBOARD | WINDOWS 11",
+        "brand": "ASUS",
+        "family": "TUF A15",
+        "model_number": null,
+        "category": "laptop",
+        "condition": "new",
+        "specs": {
+          "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+          "summary": "Buy ASUS TUF GAMING A15 FA506NF-HN042 AMD RYZEN 5 7535HS PROCESSOR by ASUS Laptops in Nepal. Check current price, specifications, availability and warranty",
+          "processor": "RYZEN 5 7535HS",
+          "gpu": "RTX 2050",
+          "ram_gb": 8,
+          "memory_layout": null,
+          "storage_gb": 512,
+          "storage_type": "SSD",
+          "display_inches": 15.6,
+          "resolution": null,
+          "refresh_hz": 144,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "source_url": "https://www.maxell.com.np/product/asus-tuf-gaming-a15-fa506nf-hn042-amd-ryzen-5-7535hs-processor-8-gb-ram-512-gb-ssd-storage-156-inch-fhd-144hz-display-nvidia-rtx-2050-4gb-graphics-rgb-backlit-keyboard-windows-11",
+        "image_url": null,
+        "price": 92000.0,
+        "currency": "NPR",
+        "availability": "out_of_stock",
+        "warranty": null,
+        "checked_at": "2026-11-22T14:43:02.818782Z",
+        "provenance": "retailer_fetch"
+      },
+      {
+        "source_variant": null,
+        "title": "Asus TUF A15 FA507RM Ryzen 7 6800H / RTX 3060 / 16GB RAM / 512GB SSD / 15.6\" FHD 144Hz display",
+        "brand": "ASUS",
+        "family": "TUF A15",
+        "model_number": null,
+        "category": "laptop",
+        "condition": "new",
+        "specs": {
+          "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+          "summary": "Buy Asus TUF A15 FA507RM Ryzen 7 6800H / RTX 3060 / 16GB RAM / 512GB SSD / 15.6\" FHD by ASUS Laptops in Nepal. Check current price, specifications, availab",
+          "processor": "RYZEN 7 6800H",
+          "gpu": "RTX 3060",
+          "ram_gb": 16,
+          "memory_layout": null,
+          "storage_gb": 512,
+          "storage_type": "SSD",
+          "display_inches": 15.6,
+          "resolution": null,
+          "refresh_hz": 144,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "source_url": "https://www.maxell.com.np/product/asus-tuf-a15-fa507rm-ryzen-7-6800h-rtx-3060-16gb-ram-512gb-ssd-156-fhd-144hz-display",
+        "image_url": null,
+        "price": 164000.0,
+        "currency": "NPR",
+        "availability": "out_of_stock",
+        "warranty": null,
+        "checked_at": "2026-11-22T14:43:04.623602Z",
+        "provenance": "retailer_fetch"
+      }
+    ]
+  },
+  {
+    "source": "itti",
+    "query": "ASUS TUF A15",
+    "checked_at": "2026-11-22T14:42:51.365775+00:00",
+    "duration_seconds": 4.48,
+    "pages": [
+      {
+        "url": "https://itti.com.np/robots.txt",
+        "file": "page-0.html"
+      },
+      {
+        "url": "https://itti.com.np/",
+        "file": "page-1.html"
+      },
+      {
+        "url": "https://itti.com.np/laptops-by-brands/asus-laptop-nepal",
+        "file": "page-2.html"
+      }
+    ],
+    "diagnostics": [
+      {
+        "stage": "detection",
+        "code": "discovery_page",
+        "url": "https://itti.com.np/laptops-by-brands/asus-laptop-nepal"
+      },
+      {
+        "stage": "discovery",
+        "code": "unsupported_page_type"
+      }
+    ],
+    "metrics": {
+      "fetched_pages": 3,
+      "candidates": 1,
+      "product_pages": 0,
+      "parser_attempts": 0,
+      "validated_offers": 0,
+      "matching_rejections": 0,
+      "duplicates": 0,
+      "http_attempts": 3,
+      "http_seconds": 1.0589029050006502,
+      "wait_seconds": 3.193481738999253
+    },
+    "errors": [
+      "No supported product listings found within the seed discovery budget"
+    ],
+    "listings": []
+  },
+  {
+    "source": "oliz",
+    "query": "ASUS TUF A15",
+    "checked_at": "2026-11-22T14:42:49.519065+00:00",
+    "duration_seconds": 2.632,
+    "pages": [
+      {
+        "url": "https://www.olizstore.com/robots.txt",
+        "file": "page-0.html"
+      },
+      {
+        "url": "https://www.olizstore.com/",
+        "file": "page-1.html"
+      }
+    ],
+    "diagnostics": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates"
+      }
+    ],
+    "metrics": {
+      "fetched_pages": 2,
+      "candidates": 0,
+      "product_pages": 0,
+      "parser_attempts": 0,
+      "validated_offers": 0,
+      "matching_rejections": 0,
+      "duplicates": 0,
+      "http_attempts": 2,
+      "http_seconds": 0.30012314600026,
+      "wait_seconds": 1.8558768930015503
+    },
+    "errors": [
+      "No supported product listings found within the seed discovery budget"
+    ],
+    "listings": []
+  },
+  {
+    "source": "bigbyte",
+    "query": "ASUS TUF A15",
+    "checked_at": "2026-11-22T14:43:03.619991+00:00",
+    "duration_seconds": 16.732,
+    "pages": [
+      {
+        "url": "https://bigbyte.com.np/robots.txt",
+        "file": "page-0.html"
+      },
+      {
+        "url": "https://bigbyte.com.np/",
+        "file": "page-1.html"
+      },
+      {
+        "url": "https://bigbyte.com.np/?dgwt_wcas=1&post_type=product&s=ASUS+TUF+A15",
+        "file": "page-2.html"
+      },
+      {
+        "url": "https://bigbyte.com.np/asus-tuf-gaming-7th-ryzen-5-7535hs-8gb-512-gb-g4-nvme-ssd/",
+        "file": "page-3.html"
+      },
+      {
+        "url": "https://bigbyte.com.np/asus-tuf-gaming-a15-7th-amd-ryzen-7-7735hs-15-6-inch-fhd-144-hz-display/",
+        "file": "page-4.html"
+      },
+      {
+        "url": "https://bigbyte.com.np/asus-tuf-gaming-a15-ryzen-7-6800h-8gb-512gb-3050ti/",
+        "file": "page-5.html"
+      },
+      {
+        "url": "https://bigbyte.com.np/asus-tuf-gaming-a15-rryzen-5-rtx-4060/",
+        "file": "page-6.html"
+      },
+      {
+        "url": "https://bigbyte.com.np/asus-tuf-gaming-a15-2022-ryzen-7-6800h/",
+        "file": "page-7.html"
+      },
+      {
+        "url": "https://bigbyte.com.np/amd-ryzen-7-4800h-laptop-in-nepal/",
+        "file": "page-8.html"
+      }
+    ],
+    "diagnostics": [
+      {
+        "stage": "detection",
+        "code": "discovery_page",
+        "url": "https://bigbyte.com.np/?dgwt_wcas=1&post_type=product&s=ASUS+TUF+A15"
+      }
+    ],
+    "metrics": {
+      "fetched_pages": 9,
+      "candidates": 12,
+      "product_pages": 6,
+      "parser_attempts": 6,
+      "validated_offers": 6,
+      "matching_rejections": 0,
+      "duplicates": 0,
+      "http_attempts": 9,
+      "http_seconds": 2.777641506998407,
+      "wait_seconds": 12.48556305600323
+    },
+    "errors": [],
+    "listings": [
+      {
+        "source_variant": null,
+        "title": "ASUS TUF A15 | Powerful Ryzen 5, 8GB RAM, 512GB SSD",
+        "brand": "ASUS",
+        "family": "TUF A15",
+        "model_number": null,
+        "category": "laptop",
+        "condition": "new",
+        "specs": {
+          "evidence": "ram_gb: product title; storage_gb: product title; storage_type: product title",
+          "summary": "Get the ASUS TUF A15 with Ryzen 5, 8GB RAM, and 512GB SSD. A powerful gaming laptop with unbeatable speed and durability. Buy now!",
+          "processor": null,
+          "gpu": null,
+          "ram_gb": 8,
+          "memory_layout": null,
+          "storage_gb": 512,
+          "storage_type": "SSD",
+          "display_inches": null,
+          "resolution": null,
+          "refresh_hz": null,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "source_url": "https://bigbyte.com.np/asus-tuf-gaming-7th-ryzen-5-7535hs-8gb-512-gb-g4-nvme-ssd/",
+        "image_url": null,
+        "price": 108800.0,
+        "currency": "NPR",
+        "availability": "out_of_stock",
+        "warranty": null,
+        "checked_at": "2026-11-22T14:42:53.573918Z",
+        "provenance": "retailer_fetch"
+      },
+      {
+        "source_variant": null,
+        "title": "ASUS TUF Gaming A15 | Ryzen 7, RTX 4050, 1TB SSD, 8GB RAM",
+        "brand": "ASUS",
+        "family": "TUF A15",
+        "model_number": null,
+        "category": "laptop",
+        "condition": "new",
+        "specs": {
+          "evidence": "gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title",
+          "summary": "Game like a pro with ASUS TUF Gaming A15, equipped with Ryzen 7 7735HS, RTX 4050, 1TB SSD, and 144Hz FHD Display. The ultimate gaming laptop.",
+          "processor": null,
+          "gpu": "RTX 4050",
+          "ram_gb": 8,
+          "memory_layout": null,
+          "storage_gb": 1024,
+          "storage_type": "SSD",
+          "display_inches": null,
+          "resolution": null,
+          "refresh_hz": null,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "source_url": "https://bigbyte.com.np/asus-tuf-gaming-a15-7th-amd-ryzen-7-7735hs-15-6-inch-fhd-144-hz-display/",
+        "image_url": null,
+        "price": 142800.0,
+        "currency": "NPR",
+        "availability": "out_of_stock",
+        "warranty": null,
+        "checked_at": "2026-11-22T14:42:55.517928Z",
+        "provenance": "retailer_fetch"
+      },
+      {
+        "source_variant": null,
+        "title": "ASUS TUF Gaming A15 Ryzen 7 6800H 8GB 512GB 3050Ti",
+        "brand": "ASUS",
+        "family": "TUF A15",
+        "model_number": null,
+        "category": "laptop",
+        "condition": "new",
+        "specs": {
+          "evidence": "processor: product title",
+          "summary": "Buy ASUS TUF Gaming A15 Ryzen 7 6800H 8GB 512 3050Ti 15.6 144hz  Display in Nepal with best price at bigbyte.com.np",
+          "processor": "RYZEN 7 6800H",
+          "gpu": null,
+          "ram_gb": null,
+          "memory_layout": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "resolution": null,
+          "refresh_hz": null,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "source_url": "https://bigbyte.com.np/asus-tuf-gaming-a15-ryzen-7-6800h-8gb-512gb-3050ti/",
+        "image_url": null,
+        "price": 132800.0,
+        "currency": "NPR",
+        "availability": "out_of_stock",
+        "warranty": null,
+        "checked_at": "2026-11-22T14:42:57.516632Z",
+        "provenance": "retailer_fetch"
+      },
+      {
+        "source_variant": null,
+        "title": "Asus TUF Gaming A15 Rryzen 5 RTX 4060 | Available at Bigbyte IT World Nepal | Buy in Nepal \u2013 Bigbyte IT World Nepal | Buy Asus TUF Gaming Laptop Nepal at Bigbyte.com.np",
+        "brand": "ASUS",
+        "family": "TUF A15",
+        "model_number": null,
+        "category": "laptop",
+        "condition": "new",
+        "specs": {
+          "evidence": "gpu: product title",
+          "summary": "Buy Asus TUF Gaming A15 Rryzen 5 RTX 4060, 16GB RAM, 512GB SSD, 144Hz) at Bigbyte IT World Nepal. Tough, powerful, and built for gamers in Nepal.",
+          "processor": null,
+          "gpu": "RTX 4060",
+          "ram_gb": null,
+          "memory_layout": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "resolution": null,
+          "refresh_hz": null,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "source_url": "https://bigbyte.com.np/asus-tuf-gaming-a15-rryzen-5-rtx-4060/",
+        "image_url": null,
+        "price": 140800.0,
+        "currency": "NPR",
+        "availability": "out_of_stock",
+        "warranty": null,
+        "checked_at": "2026-11-22T14:42:59.521425Z",
+        "provenance": "retailer_fetch"
+      },
+      {
+        "source_variant": null,
+        "title": "ASUS-TUF-Gaming-A15-2022 Amd Ryzen 7 6800H 16GB 512",
+        "brand": "ASUS",
+        "family": "TUF A15",
+        "model_number": null,
+        "category": "laptop",
+        "condition": "new",
+        "specs": {
+          "evidence": "processor: product title",
+          "summary": "Buy ASUS TUF Gaming A15 AMD  Ryzen-6800H / 16GB / 512GB / RTX3050Ti  15.6 144hz  Display in Nepal with best price at bigbyte.com.np",
+          "processor": "RYZEN 7 6800H",
+          "gpu": null,
+          "ram_gb": null,
+          "memory_layout": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "resolution": null,
+          "refresh_hz": null,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "source_url": "https://bigbyte.com.np/asus-tuf-gaming-a15-2022-ryzen-7-6800h/",
+        "image_url": null,
+        "price": 148800.0,
+        "currency": "NPR",
+        "availability": "out_of_stock",
+        "warranty": null,
+        "checked_at": "2026-11-22T14:43:01.520464Z",
+        "provenance": "retailer_fetch"
+      },
+      {
+        "source_variant": null,
+        "title": "ASUS TUF Gaming A15, Ryzen 7 4800H, 16GB DDR4, 512GB SSD + 1TB HDD , 15.6\u201d 144Hz Full HD, GTX 1660 Ti 6GB | Bigbyte IT World",
+        "brand": "ASUS",
+        "family": "TUF A15",
+        "model_number": null,
+        "category": "laptop",
+        "condition": "new",
+        "specs": {
+          "evidence": "processor: product title; gpu: product title; ram_gb: product title; refresh_hz: product title",
+          "summary": "Buy ASUS TUF Gaming A15 Ryzen 7 4800H online from the best laptop store in Nepal. Find Asus gaming Laptop Price in Nepal & Order Asus Laptop.",
+          "processor": "RYZEN 7 4800H",
+          "gpu": "GTX 1660 TI",
+          "ram_gb": 16,
+          "memory_layout": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "resolution": null,
+          "refresh_hz": 144,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "source_url": "https://bigbyte.com.np/amd-ryzen-7-4800h-laptop-in-nepal/",
+        "image_url": null,
+        "price": 164800.0,
+        "currency": "NPR",
+        "availability": "out_of_stock",
+        "warranty": null,
+        "checked_at": "2026-11-22T14:43:03.550539Z",
+        "provenance": "retailer_fetch"
+      }
+    ]
+  },
+  {
+    "source": "mudita",
+    "query": "ASUS TUF A15",
+    "checked_at": "2026-11-22T14:43:29.602004+00:00",
+    "duration_seconds": 42.714,
+    "pages": [
+      {
+        "url": "https://mudita.com.np/robots.txt",
+        "file": "page-0.html"
+      },
+      {
+        "url": "https://mudita.com.np/",
+        "file": "page-1.html"
+      },
+      {
+        "url": "https://mudita.com.np/asus-tuf-a15-ryzen-7-7435hs-rtx-3050-price-nepal.html",
+        "file": "page-2.html"
+      },
+      {
+        "url": "https://mudita.com.np/asus-tuf-a15-fa506ncg-r7-8845hs-rtx-3050.html",
+        "file": "page-3.html"
+      },
+      {
+        "url": "https://mudita.com.np/asus-tuf-a15-fa506ncq-r7-170-rtx-3050.html",
+        "file": "page-4.html"
+      }
+    ],
+    "diagnostics": [
+      {
+        "stage": "robots",
+        "code": "robots_denied",
+        "url": "https://mudita.com.np/catalogsearch/result/?q=ASUS+TUF+A15"
+      },
+      {
+        "stage": "budget",
+        "url": "https://mudita.com.np/laptops-nepal/by-brand/asus/tuf-series.html",
+        "code": "time_budget"
+      }
+    ],
+    "metrics": {
+      "fetched_pages": 5,
+      "candidates": 40,
+      "product_pages": 3,
+      "parser_attempts": 3,
+      "validated_offers": 3,
+      "matching_rejections": 0,
+      "duplicates": 0,
+      "http_attempts": 5,
+      "http_seconds": 8.820828031999554,
+      "wait_seconds": 30.616658229999302
+    },
+    "errors": [
+      "robots.txt disallows https://mudita.com.np/catalogsearch/result/?q=ASUS+TUF+A15",
+      "Collection time budget exhausted"
+    ],
+    "listings": [
+      {
+        "source_variant": null,
+        "title": "ASUS TUF A15 FA506 (AMD Ryzen 7 7445HS Processor | 16GB RAM | 512GB SSD | 15.6&quot; FHD (1920 x 1080) 144Hz IPS Display | RTX 3050 4GB Graphics Card | 1-Zone RGB Keyboard | Windows 11 | 1 Year Warranty)",
+        "brand": "ASUS",
+        "family": "TUF A15",
+        "model_number": null,
+        "category": "laptop",
+        "condition": "unknown",
+        "specs": {
+          "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; refresh_hz: product title",
+          "summary": "Buy ASUS TUF A15 FA506 (Ryzen 7 7445HS, 16/512GB, RTX 3050) in Nepal for NPR 1,59,999 at Mudita Store. 1 Year Warranty & Free Delivery Nationwide.",
+          "processor": "RYZEN 7 7445HS",
+          "gpu": "RTX 3050",
+          "ram_gb": 16,
+          "memory_layout": null,
+          "storage_gb": 512,
+          "storage_type": "SSD",
+          "display_inches": null,
+          "resolution": null,
+          "refresh_hz": 144,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "source_url": "https://mudita.com.np/asus-tuf-a15-ryzen-7-7435hs-rtx-3050-price-nepal.html",
+        "image_url": null,
+        "price": 155999.0,
+        "currency": "NPR",
+        "availability": "in_stock",
+        "warranty": null,
+        "checked_at": "2026-11-22T14:43:09.286802Z",
+        "provenance": "retailer_fetch"
+      },
+      {
+        "source_variant": null,
+        "title": "[ON EMI] ASUS TUF A15 FA506NCG (AMD Ryzen 7 8845HS Processor | 8GB DDR5 RAM | 512GB SSD | 15.6&quot; FHD (1920 x 1080) 144Hz IPS Display | RTX 3050 4GB Graphics Card | 1-Zone RGB Keyboard | 2 Years ASUS Global &amp; 1 Year Perfect Warranty)",
+        "brand": "ASUS",
+        "family": "TUF A15",
+        "model_number": null,
+        "category": "laptop",
+        "condition": "unknown",
+        "specs": {
+          "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; refresh_hz: product title",
+          "summary": "For NPR 2,01,999, buy ASUS TUF A15 FA506NCG featuring AMD Ryzen 7 8845HS Processor and RTX 3050 Graphics with 2 years warranty at Mudita Store.",
+          "processor": "RYZEN 7 8845HS",
+          "gpu": "RTX 3050",
+          "ram_gb": 8,
+          "memory_layout": null,
+          "storage_gb": 512,
+          "storage_type": "SSD",
+          "display_inches": null,
+          "resolution": null,
+          "refresh_hz": 144,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "source_url": "https://mudita.com.np/asus-tuf-a15-fa506ncg-r7-8845hs-rtx-3050.html",
+        "image_url": null,
+        "price": 194999.0,
+        "currency": "NPR",
+        "availability": "in_stock",
+        "warranty": null,
+        "checked_at": "2026-11-22T14:43:20.862859Z",
+        "provenance": "retailer_fetch"
+      },
+      {
+        "source_variant": null,
+        "title": "ASUS TUF A15 FA506NCQ (AMD Ryzen 7 170 Processor | 16GB RAM | 512GB SSD Storage | 15.6&quot; (FHD, 1920 x 1080) 144Hz IPS Display | RTX 3050 4GB Graphics Card | Wi-Fi 6 &amp; BT 5.3 | 2 Years International &amp; 1 Year ASUS Perfect Warranty)",
+        "brand": "ASUS",
+        "family": "TUF A15",
+        "model_number": null,
+        "category": "laptop",
+        "condition": "unknown",
+        "specs": {
+          "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; refresh_hz: product title",
+          "summary": "For NPR 1,74,999, buy ASUS TUF A15 FA506NCQ featuring AMD Ryzen 7 170 Processor & RTX 3050 with 15.6\" FHD 144Hz IPS Display at Mudita Store.",
+          "processor": "RYZEN 7 170",
+          "gpu": "RTX 3050",
+          "ram_gb": 16,
+          "memory_layout": null,
+          "storage_gb": 512,
+          "storage_type": "SSD",
+          "display_inches": null,
+          "resolution": null,
+          "refresh_hz": 144,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "source_url": "https://mudita.com.np/asus-tuf-a15-fa506ncq-r7-170-rtx-3050.html",
+        "image_url": null,
+        "price": 171999.0,
+        "currency": "NPR",
+        "availability": "in_stock",
+        "warranty": null,
+        "checked_at": "2026-11-22T14:43:29.215195Z",
+        "provenance": "retailer_fetch"
+      }
+    ]
+  },
+  {
+    "source": "nagmani",
+    "query": "ASUS TUF A15",
+    "checked_at": "2026-11-22T14:43:03.353503+00:00",
+    "duration_seconds": 16.465,
+    "pages": [
+      {
+        "url": "https://nagmani.com.np/robots.txt",
+        "file": "page-0.html"
+      },
+      {
+        "url": "https://nagmani.com.np/",
+        "file": "page-1.html"
+      },
+      {
+        "url": "https://nagmani.com.np/catalogsearch/result/?q=ASUS+TUF+A15",
+        "file": "page-2.html"
+      },
+      {
+        "url": "https://nagmani.com.np/asus-tuf-gaming-a15-fa506ncr-amd-r7-7435hs-price-in-nepal",
+        "file": "page-3.html"
+      },
+      {
+        "url": "https://nagmani.com.np/asus-tuf-gaming-a15-fa506nc-price-in-nepal",
+        "file": "page-4.html"
+      },
+      {
+        "url": "https://nagmani.com.np/asus-tuf-gaming-a15-fa506nfr-15-6-fhd-amd-r7-7435hs-price-in-nepal",
+        "file": "page-5.html"
+      },
+      {
+        "url": "https://nagmani.com.np/asus-tuf-gaming-a15-fa506nf-price-in-nepal",
+        "file": "page-6.html"
+      },
+      {
+        "url": "https://nagmani.com.np/asus-tuf-gaming-a15-fa507nu-2024-price-in-nepal",
+        "file": "page-7.html"
+      },
+      {
+        "url": "https://nagmani.com.np/asus-tuf-gaming-a15-2023-fa507xu-7th-amd-ryzen9-7940hs-16-gb-ram-1-tb-g4-ssd-price-in-nepal",
+        "file": "page-8.html"
+      }
+    ],
+    "diagnostics": [
+      {
+        "stage": "detection",
+        "code": "discovery_page",
+        "url": "https://nagmani.com.np/catalogsearch/result/?q=ASUS+TUF+A15"
+      },
+      {
+        "stage": "matching",
+        "code": "specification_mismatch",
+        "url": "https://nagmani.com.np/asus-tuf-gaming-a15-2023-fa507xu-7th-amd-ryzen9-7940hs-16-gb-ram-1-tb-g4-ssd-price-in-nepal"
+      }
+    ],
+    "metrics": {
+      "fetched_pages": 9,
+      "candidates": 31,
+      "product_pages": 6,
+      "parser_attempts": 6,
+      "validated_offers": 6,
+      "matching_rejections": 1,
+      "duplicates": 0,
+      "http_attempts": 9,
+      "http_seconds": 2.8354203210001288,
+      "wait_seconds": 12.416452281997408
+    },
+    "errors": [],
+    "listings": [
+      {
+        "source_variant": null,
+        "title": "ASUS TUF GAMING  A15 FA506NCR - AMD R7-7435HS | 8GB DDR5 | 512G PCIE G4 SSD | RTX 3050 - 4GB | 15.6 FHD | Windows 11 | Graphite Black | RGB  Backlit  | 2 Year Int'l Warranty | 1 Year Perfect Warranty",
+        "brand": "ASUS",
+        "family": "TUF A15",
+        "model_number": null,
+        "category": "laptop",
+        "condition": "unknown",
+        "specs": {
+          "evidence": "main product title",
+          "summary": null,
+          "processor": null,
+          "gpu": "RTX 3050",
+          "ram_gb": 8,
+          "memory_layout": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "resolution": null,
+          "refresh_hz": null,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "source_url": "https://nagmani.com.np/asus-tuf-gaming-a15-fa506ncr-amd-r7-7435hs-price-in-nepal",
+        "image_url": null,
+        "price": 155900.0,
+        "currency": "NPR",
+        "availability": "unknown",
+        "warranty": null,
+        "checked_at": "2026-11-22T14:42:53.208488Z",
+        "provenance": "retailer_fetch"
+      },
+      {
+        "source_variant": null,
+        "title": "ASUS TUF Gaming A15 FA506NC - 7TH | RYZEN 5 7535HS | 8GB | 512 GB G4 NVMe SSD | 15.6 FHD IPS 144 Hz | RTX 3050 4G | BACKLIT KB | Genuine Windows 11 |  2 Year Int'l Warranty | 1 Year Perfect Warranty",
+        "brand": "ASUS",
+        "family": "TUF A15",
+        "model_number": null,
+        "category": "laptop",
+        "condition": "unknown",
+        "specs": {
+          "evidence": "main product title",
+          "summary": null,
+          "processor": "RYZEN 5 7535HS",
+          "gpu": "RTX 3050",
+          "ram_gb": null,
+          "memory_layout": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "resolution": null,
+          "refresh_hz": 144,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "source_url": "https://nagmani.com.np/asus-tuf-gaming-a15-fa506nc-price-in-nepal",
+        "image_url": null,
+        "price": 159900.0,
+        "currency": "NPR",
+        "availability": "unknown",
+        "warranty": null,
+        "checked_at": "2026-11-22T14:42:55.204750Z",
+        "provenance": "retailer_fetch"
+      },
+      {
+        "source_variant": null,
+        "title": "ASUS TUF GAMING A15 FA506NFR  - 15.6 FHD - AMD R7-7435HS  | 8GB DDR5 | 512GB  PCIE G4 SSD | RTX 2050 - 4GB | Windows 11 | RGB Backlit | Graphite Black | 2 Year Int'l Warranty | 1 Year Perfect warranty",
+        "brand": "ASUS",
+        "family": "TUF A15",
+        "model_number": null,
+        "category": "laptop",
+        "condition": "unknown",
+        "specs": {
+          "evidence": "main product title",
+          "summary": null,
+          "processor": null,
+          "gpu": "RTX 2050",
+          "ram_gb": 8,
+          "memory_layout": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "resolution": null,
+          "refresh_hz": null,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "source_url": "https://nagmani.com.np/asus-tuf-gaming-a15-fa506nfr-15-6-fhd-amd-r7-7435hs-price-in-nepal",
+        "image_url": null,
+        "price": 149900.0,
+        "currency": "NPR",
+        "availability": "unknown",
+        "warranty": null,
+        "checked_at": "2026-11-22T14:42:57.207925Z",
+        "provenance": "retailer_fetch"
+      },
+      {
+        "source_variant": null,
+        "title": "ASUS TUF Gaming A15 FA506NF - 7TH | RYZEN 5 7535HS | 8GB RAM | 512 GB G4 NVMe SSD |15.6 FHD IPS 144 Hz RTX 2050 4G | BACKLIT KB | Win 11 |2 Year Int'l Warranty | 1 Year Perfect Warranty",
+        "brand": "ASUS",
+        "family": "TUF A15",
+        "model_number": null,
+        "category": "laptop",
+        "condition": "unknown",
+        "specs": {
+          "evidence": "main product title",
+          "summary": null,
+          "processor": "RYZEN 5 7535HS",
+          "gpu": "RTX 2050",
+          "ram_gb": 8,
+          "memory_layout": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "resolution": null,
+          "refresh_hz": 144,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "source_url": "https://nagmani.com.np/asus-tuf-gaming-a15-fa506nf-price-in-nepal",
+        "image_url": null,
+        "price": 108888.0,
+        "currency": "NPR",
+        "availability": "unknown",
+        "warranty": null,
+        "checked_at": "2026-11-22T14:42:59.223484Z",
+        "provenance": "retailer_fetch"
+      },
+      {
+        "source_variant": null,
+        "title": "ASUS TUF Gaming A15 FA507NU (2024) | 7TH, AMD Ryzen\u2122 7 7735HS |  8 GB RAM | 1TB SSD | RTX\u2122 4050 | 15.6-inch FHD 144 Hz Display | Win 11 | Mecha Grey | 2 Year Int'l Warranty | 1 Year Perfect  Warranty",
+        "brand": "ASUS",
+        "family": "TUF A15",
+        "model_number": null,
+        "category": "laptop",
+        "condition": "unknown",
+        "specs": {
+          "evidence": "main product title",
+          "summary": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": 8,
+          "memory_layout": null,
+          "storage_gb": 1024,
+          "storage_type": "SSD",
+          "display_inches": 15.6,
+          "resolution": null,
+          "refresh_hz": 144,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "source_url": "https://nagmani.com.np/asus-tuf-gaming-a15-fa507nu-2024-price-in-nepal",
+        "image_url": null,
+        "price": 166900.0,
+        "currency": "NPR",
+        "availability": "unknown",
+        "warranty": null,
+        "checked_at": "2026-11-22T14:43:01.295085Z",
+        "provenance": "retailer_fetch"
+      }
+    ]
+  },
+  {
+    "source": "neostore",
+    "query": "ASUS TUF A15",
+    "checked_at": "2026-11-22T14:43:28.051966+00:00",
+    "duration_seconds": 41.163,
+    "pages": [
+      {
+        "url": "https://www.neostore.com.np/robots.txt",
+        "file": "page-0.html"
+      },
+      {
+        "url": "https://www.neostore.com.np/",
+        "file": "page-1.html"
+      },
+      {
+        "url": "https://www.neostore.com.np/ajax/get_products?post_type=product&s=ASUS+TUF+A15&type_aws=true",
+        "file": "page-2.html"
+      },
+      {
+        "url": "https://www.neostore.com.np/product/asus-tuf-gaming-t500---intel-5-210h-16-gb-512-ssd-rtx-3050-6gb-t500mv-05210h246w",
+        "file": "page-3.html"
+      },
+      {
+        "url": "https://www.neostore.com.np/product/asus-vivo-14-flip-wuxga-oled-touch-intel-core-ultra-5-226v-16gb-ram-512gb-ssd-intel-arc-graphics-tp3407sa-sg157w",
+        "file": "page-4.html"
+      }
+    ],
+    "diagnostics": [
+      {
+        "stage": "detection",
+        "code": "discovery_page",
+        "url": "https://www.neostore.com.np/ajax/get_products?post_type=product&s=ASUS+TUF+A15&type_aws=true"
+      },
+      {
+        "stage": "parse",
+        "url": "https://www.neostore.com.np/product/asus-tuf-gaming-t500---intel-5-210h-16-gb-512-ssd-rtx-3050-6gb-t500mv-05210h246w",
+        "code": "currency_unverified"
+      },
+      {
+        "stage": "parse",
+        "url": "https://www.neostore.com.np/product/asus-vivo-14-flip-wuxga-oled-touch-intel-core-ultra-5-226v-16gb-ram-512gb-ssd-intel-arc-graphics-tp3407sa-sg157w",
+        "code": "currency_unverified"
+      },
+      {
+        "stage": "budget",
+        "url": "https://www.neostore.com.np/product/asus-rog-strix-scar-15-g533zw-hf144w---i9-12900h-16gb-1tb-ssd-rtx-3070ti-8gb-gddr6-fhd",
+        "code": "time_budget"
+      }
+    ],
+    "metrics": {
+      "fetched_pages": 5,
+      "candidates": 6,
+      "product_pages": 2,
+      "parser_attempts": 2,
+      "validated_offers": 0,
+      "matching_rejections": 0,
+      "duplicates": 0,
+      "http_attempts": 5,
+      "http_seconds": 4.785395761000473,
+      "wait_seconds": 34.98359276999872
+    },
+    "errors": [
+      "Could not import page https://www.neostore.com.np/product/asus-tuf-gaming-t500---intel-5-210h-16-gb-512-ssd-rtx-3050-6gb-t500mv-05210h246w: ValueError",
+      "Could not import page https://www.neostore.com.np/product/asus-vivo-14-flip-wuxga-oled-touch-intel-core-ultra-5-226v-16gb-ram-512gb-ssd-intel-arc-graphics-tp3407sa-sg157w: ValueError",
+      "Collection time budget exhausted"
+    ],
+    "listings": []
+  },
+  {
+    "source": "megatech",
+    "query": "ASUS TUF A15",
+    "checked_at": "2026-11-22T14:42:49.214994+00:00",
+    "duration_seconds": 2.326,
+    "pages": [
+      {
+        "url": "https://www.megatech.com.np/robots.txt",
+        "file": "page-0.html"
+      },
+      {
+        "url": "https://www.megatech.com.np/",
+        "file": "page-1.html"
+      }
+    ],
+    "diagnostics": [
+      {
+        "stage": "discovery",
+        "code": "no_candidates"
+      }
+    ],
+    "metrics": {
+      "fetched_pages": 2,
+      "candidates": 0,
+      "product_pages": 0,
+      "parser_attempts": 0,
+      "validated_offers": 0,
+      "matching_rejections": 0,
+      "duplicates": 0,
+      "http_attempts": 2,
+      "http_seconds": 0.5171122810006636,
+      "wait_seconds": 1.7067837429985957
+    },
+    "errors": [
+      "No supported product listings found within the seed discovery budget"
+    ],
+    "listings": []
+  },
+  {
+    "source": "infotechs",
+    "query": "ASUS TUF A15",
+    "checked_at": "2026-11-22T14:43:27.103285+00:00",
+    "duration_seconds": 40.214,
+    "pages": [
+      {
+        "url": "https://infotechsnepal.com.np/robots.txt",
+        "file": "page-0.html"
+      },
+      {
+        "url": "https://infotechsnepal.com.np/",
+        "file": "page-1.html"
+      }
+    ],
+    "diagnostics": [
+      {
+        "stage": "fetch",
+        "url": "https://infotechsnepal.com.np/?s=ASUS+TUF+A15",
+        "code": "HTTPStatusError",
+        "http_status": 503
+      }
+    ],
+    "metrics": {
+      "fetched_pages": 2,
+      "candidates": 6,
+      "product_pages": 0,
+      "parser_attempts": 0,
+      "validated_offers": 0,
+      "matching_rejections": 0,
+      "duplicates": 0,
+      "http_attempts": 5,
+      "http_seconds": 0.8195752480005467,
+      "wait_seconds": 39.12857253999937
+    },
+    "errors": [
+      "Source page returned HTTP 503: https://infotechsnepal.com.np/?s=ASUS+TUF+A15"
+    ],
+    "listings": []
+  }
+]

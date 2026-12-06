@@ -1,0 +1,181 @@
+{
+  "checked_at": "2026-11-20T01:45:55.819Z",
+  "target": "http://127.0.0.1:8088",
+  "method": "Real Chromium shopper form submission through Nginx/API/PostgreSQL; no mocked responses",
+  "queries": [
+    {
+      "query": "asus tuf a15",
+      "started_at": "2026-11-20T01:45:56.467Z",
+      "lookup_http": 200,
+      "lookup": {
+        "status": "completed",
+        "cache_hit": false,
+        "sources": [
+          {
+            "id": "hukut",
+            "name": "Hukut",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No matching listing found in the accessible pages checked. Coverage is limited."
+          },
+          {
+            "id": "maxell",
+            "name": "Maxell Computer",
+            "status": "completed",
+            "imported": 5,
+            "message": "Prices checked for this search."
+          },
+          {
+            "id": "itti",
+            "name": "ITTI",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No matching listing found in the accessible pages checked. Coverage is limited."
+          },
+          {
+            "id": "oliz",
+            "name": "Oliz Store",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No matching listing found in the accessible pages checked. Coverage is limited."
+          },
+          {
+            "id": "bigbyte",
+            "name": "Bigbyte IT World",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "Retailer access or response time prevented a complete check. Try again later."
+          },
+          {
+            "id": "mudita",
+            "name": "Mudita Store",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "This retailer could not be checked under its robots rules."
+          },
+          {
+            "id": "nagmani",
+            "name": "Nagmani",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No matching listing found in the accessible pages checked. Coverage is limited."
+          },
+          {
+            "id": "neostore",
+            "name": "NeoStore",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "Retailer access or response time prevented a complete check. Try again later."
+          },
+          {
+            "id": "megatech",
+            "name": "Megatech",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "No matching listing found in the accessible pages checked. Coverage is limited."
+          },
+          {
+            "id": "infotechs",
+            "name": "InfoTechs Nepal",
+            "status": "unavailable",
+            "imported": 0,
+            "message": "Retailer access or response time prevented a complete check. Try again later."
+          }
+        ],
+        "message": "Retailer checks finished. Availability and coverage vary by source."
+      },
+      "http_status": 200,
+      "first_catalog_response_ms": 180,
+      "final_catalog_response_ms": 33115,
+      "lookup_response_ms": 32990,
+      "ui_settled_ms": 33617,
+      "catalog_requests": 2,
+      "total": 1,
+      "visible_cards": 9,
+      "screenshot": "search-1.png",
+      "has_recent_price": true,
+      "results": [
+        {
+          "id": "8c6e33c2e1214badb6a2551c08baa7d1",
+          "title": "ASUS TUF A15 FA506 (AMD Ryzen 7 7445HS Processor | RTX 3050 Graphics Card | 16GB RAM | 512GB SSD | 15.6\" FHD (1920 x 1080) 144Hz IPS Display | 1-zone RGB Keyboard | 2 Years ASUS International & 1 Year ASUS Perfect Warranty)",
+          "brand": "ASUS",
+          "family": "TUF A15",
+          "model_number": null,
+          "category": "laptop",
+          "condition": "new",
+          "is_demo": false,
+          "specs": {
+            "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+            "summary": "Buy ASUS TUF A15 FA506 by ASUS Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Computer.",
+            "processor": "RYZEN 7 7445HS",
+            "gpu": "RTX 3050",
+            "ram_gb": 16,
+            "memory_layout": null,
+            "storage_gb": 512,
+            "storage_type": "SSD",
+            "display_inches": 15.6,
+            "resolution": null,
+            "refresh_hz": 144,
+            "battery_mah": null,
+            "camera_mp": null,
+            "connection": null,
+            "anc": null,
+            "battery_hours": null,
+            "capacity_mah": null,
+            "output_watts": null,
+            "ports": null,
+            "accessory_type": null,
+            "compatible_with": null,
+            "color": null,
+            "region": null
+          },
+          "offers": [
+            {
+              "id": "0eccebc01192468e9775922d0f8830cb",
+              "retailer": "Maxell Computer",
+              "source_url": "https://www.maxell.com.np/product/asus-tuf-a15-fa506-amd-ryzen-7-7445hs-processor-rtx-3050-graphics-card-16gb-ram-512gb-ssd-156-fhd-1920-x-1080-144hz-ips-display-1-zone-rgb-keyboard-2-years-asus-international-1-year-asus-perfect-warranty",
+              "image_url": null,
+              "price": 149000,
+              "currency": "NPR",
+              "availability": "in_stock",
+              "warranty": null,
+              "quality": "incomplete",
+              "checked_at": "2026-11-20T01:46:04.207342Z",
+              "freshness": "recent",
+              "is_demo": false,
+              "product_id": "8c6e33c2e1214badb6a2551c08baa7d1",
+              "configuration_title": "ASUS TUF A15 FA506 (AMD Ryzen 7 7445HS Processor | RTX 3050 Graphics Card | 16GB RAM | 512GB SSD | 15.6\" FHD (1920 x 1080) 144Hz IPS Display | 1-zone RGB Keyboard | 2 Years ASUS International & 1 Year ASUS Perfect Warranty)",
+              "source_specs": {
+                "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                "summary": "Buy ASUS TUF A15 FA506 by ASUS Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Computer.",
+                "processor": "RYZEN 7 7445HS",
+                "gpu": "RTX 3050",
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 15.6,
+                "refresh_hz": 144
+              },
+              "configuration_match": "source_identity",
+              "source_note": null
+            }
+          ],
+          "lowest_price": 149000,
+          "lowest_listed_price": 149000,
+          "source_product_ids": [
+            "8c6e33c2e1214badb6a2551c08baa7d1"
+          ],
+          "comparison_basis": "source_identity",
+          "comparison_notes": [],
+          "match": "possible",
+          "match_notes": [
+            "Incomplete configuration; confirm specifications with the source."
+          ]
+        }
+      ]
+    }
+  ],
+  "browser_errors": [],
+  "homepage_api_requests": [],
+  "passed": true
+}

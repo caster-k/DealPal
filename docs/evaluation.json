@@ -1,0 +1,80 @@
+{
+  "dataset": "Synthetic, authored regression fixtures; not an independent market benchmark",
+  "cases": 10,
+  "correct": 10,
+  "exact_precision": 1.0,
+  "outcomes": [
+    {
+      "case": "same configuration",
+      "expected": "verified_exact",
+      "actual": "verified_exact"
+    },
+    {
+      "case": "conflicting gpu",
+      "expected": "incompatible",
+      "actual": "incompatible"
+    },
+    {
+      "case": "conflicting processor",
+      "expected": "incompatible",
+      "actual": "incompatible"
+    },
+    {
+      "case": "conflicting ram_gb",
+      "expected": "incompatible",
+      "actual": "incompatible"
+    },
+    {
+      "case": "conflicting storage_gb",
+      "expected": "incompatible",
+      "actual": "incompatible"
+    },
+    {
+      "case": "conflicting memory_layout",
+      "expected": "incompatible",
+      "actual": "incompatible"
+    },
+    {
+      "case": "conflicting refresh_hz",
+      "expected": "incompatible",
+      "actual": "incompatible"
+    },
+    {
+      "case": "conflicting resolution",
+      "expected": "incompatible",
+      "actual": "incompatible"
+    },
+    {
+      "case": "conflicting display_inches",
+      "expected": "incompatible",
+      "actual": "incompatible"
+    },
+    {
+      "case": "missing GPU",
+      "expected": "possible",
+      "actual": "possible"
+    }
+  ],
+  "alternative_ranking": [
+    {
+      "model": "ANV15-51",
+      "score": 60,
+      "differences": [
+        "processor: I5-13420H vs RYZEN 7 6800H; performance equivalence not verified",
+        "gpu: RTX 4050 vs RTX 3060; performance equivalence not verified",
+        "NPR 4,000 less than reference offer"
+      ]
+    },
+    {
+      "model": "15IRX9",
+      "score": 60,
+      "differences": [
+        "processor: I7-13650HX vs RYZEN 7 6800H; performance equivalence not verified",
+        "gpu: RTX 4060 vs RTX 3060; performance equivalence not verified",
+        "refresh hz: 165 vs requested 144",
+        "NPR 16,000 more than reference offer"
+      ]
+    }
+  ],
+  "limitation": "One positive identity case; no human-rated relevance dataset, learned model or measured GPU performance."
+}

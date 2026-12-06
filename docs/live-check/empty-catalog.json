@@ -1,0 +1,67 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "path": "/compare",
+      "status": 200
+    },
+    {
+      "path": "/methodology",
+      "status": 200
+    },
+    {
+      "path": "/assets/index-c_9jhWcO.js",
+      "status": 200
+    },
+    {
+      "path": "/assets/index-CbNZ8zuD.css",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/health",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/sources",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/products/search?q=",
+      "status": 200,
+      "query": "",
+      "count": 0,
+      "interpreted": {
+        "category": null,
+        "brand": null,
+        "family": null,
+        "model_number": null,
+        "processor": null,
+        "gpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "display_inches": null,
+        "refresh_hz": null,
+        "min_price": null,
+        "max_price": null,
+        "condition": null,
+        "gpu_or_better": false,
+        "warnings": [],
+        "accessory_type": null,
+        "capacity_mah": null,
+        "output_watts": null,
+        "title_terms": []
+      },
+      "products": []
+    }
+  ],
+  "note": "Infrastructure smoke test only; run app.verify_live for real product collection."
+}

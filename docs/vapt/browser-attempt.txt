@@ -1,0 +1,35 @@
+npm notice run sastodeals-frontend@0.0.0 test:e2e
+npm notice run playwright test --project=desktop --max-failures=1 --timeout=5000
+
+Running 4 tests using 1 worker
+
+  ✘  1 [desktop] › e2e/shopping.spec.ts:22:1 › homepage has only seeds and never triggers a product lookup (2ms)
+Testing stopped early after 1 maximum allowed failures.
+
+
+  1) [desktop] › e2e/shopping.spec.ts:22:1 › homepage has only seeds and never triggers a product lookup 
+
+    Error: browserType.launch: Executable doesn't exist at /home/zoroo/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results/shopping-homepage-has-only-ab079-r-triggers-a-product-lookup-desktop/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/shopping-homepage-has-only-ab079-r-triggers-a-product-lookup-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/shopping-homepage-has-only-ab079-r-triggers-a-product-lookup-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [desktop] › e2e/shopping.spec.ts:22:1 › homepage has only seeds and never triggers a product lookup 
+  3 did not run
+  1 error was not a part of any test, see above for details

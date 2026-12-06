@@ -1,0 +1,54 @@
+{
+  "captured_at": "2026-11-22T14:29:03.793830+00:00",
+  "source_url": "https://nagmani.com.np/lenovo-loq-gaming-laptop-intel-core-i5-12450hx-rtx-4050-price-in-nepal",
+  "listing": {
+    "source_variant": null,
+    "title": "Lenovo LOQ - AX9E Gaming Laptop - (Intel Core i5 12450HX | RTX 4050 | Windows 11 | 16GB RAM | 512 SSD | 15.6\" FHD (1920x1080)144Hz display | 2 Year warranty)",
+    "brand": "Lenovo",
+    "family": "LOQ",
+    "model_number": null,
+    "category": "laptop",
+    "condition": "unknown",
+    "specs": {
+      "evidence": "main product title",
+      "summary": null,
+      "processor": "I5-12450HX",
+      "gpu": "RTX 4050",
+      "ram_gb": 16,
+      "memory_layout": null,
+      "storage_gb": 512,
+      "storage_type": "SSD",
+      "display_inches": 15.6,
+      "resolution": null,
+      "refresh_hz": 144,
+      "battery_mah": null,
+      "camera_mp": null,
+      "connection": null,
+      "anc": null,
+      "battery_hours": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "ports": null,
+      "accessory_type": null,
+      "compatible_with": null,
+      "color": null,
+      "region": null
+    },
+    "source_url": "https://nagmani.com.np/lenovo-loq-gaming-laptop-intel-core-i5-12450hx-rtx-4050-price-in-nepal",
+    "image_url": null,
+    "price": 235900.0,
+    "currency": "NPR",
+    "availability": "unknown",
+    "warranty": null,
+    "checked_at": "2026-11-22T14:29:03.793830+00:00",
+    "provenance": "retailer_fetch"
+  },
+  "query": "Lenovo LOQ 15 \u2013 Core i5, 16GB RAM, 512GB SSD, RTX 4050",
+  "classification_after": [
+    "possible",
+    [
+      "Incomplete configuration; confirm specifications with the source."
+    ]
+  ],
+  "note": "Previously captured public main product data; current availability requires fresh lookup."
+}

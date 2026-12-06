@@ -1,0 +1,4540 @@
+{
+  "checked_at": "2026-11-16T14:32:19.709806+00:00",
+  "snapshot_replay": true,
+  "searches": [
+    {
+      "query": "s25",
+      "result_count": 1,
+      "alternative_count": 0,
+      "issues": [
+        "All saved offers are marked out of stock: Samsung Galaxy S25 12GB RAM 256GB Storage"
+      ],
+      "response": {
+        "query": "s25",
+        "interpreted": {
+          "category": "smartphone",
+          "brand": "Samsung",
+          "family": "GALAXY S25",
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [],
+          "accessory_type": null,
+          "title_terms": []
+        },
+        "results": [
+          {
+            "id": "d031764c640840ba8b0aab1d4f3252e1",
+            "title": "Samsung Galaxy S25 12GB RAM 256GB Storage",
+            "brand": "Samsung",
+            "family": "GALAXY S25",
+            "model_number": null,
+            "category": "smartphone",
+            "condition": "unknown",
+            "is_demo": false,
+            "specs": {
+              "processor": "Snapdragon 8 Elite for Galaxy",
+              "gpu": null,
+              "ram_gb": 12,
+              "memory_layout": null,
+              "storage_gb": 256,
+              "storage_type": null,
+              "display_inches": 6.2,
+              "resolution": null,
+              "refresh_hz": 120,
+              "battery_mah": 4000,
+              "camera_mp": 50.0,
+              "connection": null,
+              "anc": null,
+              "battery_hours": null,
+              "capacity_mah": null,
+              "output_watts": null,
+              "ports": null,
+              "accessory_type": null,
+              "compatible_with": null,
+              "color": "Corel Red",
+              "region": null
+            },
+            "offers": [
+              {
+                "id": "ba291a98624449b0bb2507a4b64af37b",
+                "retailer": "DealAyo",
+                "source_url": "https://dealayo.com/samsung-galaxy-s25-12gb-ram-256gb-storage-smartphone.html",
+                "image_url": null,
+                "price": 114999.0,
+                "currency": "NPR",
+                "availability": "out_of_stock",
+                "warranty": null,
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T16:18:38.057205Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "7433fe3ae16b47998a3cdc7fc0b910c5",
+                "configuration_title": "Samsung Galaxy S25 12GB RAM 256GB Storage",
+                "source_specs": {
+                  "ram_gb": 12,
+                  "storage_gb": 256
+                },
+                "configuration_match": "named_configuration",
+                "source_note": "Observed on cached retailer collection https://dealayo.com/featured/s25-series.html on 2026-10-29: exact 12/256 title, NPR 114999, explicitly out of stock. Product URL comes from its link; product detail could not be fetched. Regional model and color unverified."
+              },
+              {
+                "id": "14aefaa99b3e413f864ef0d38284b786",
+                "retailer": "Fatafat Sewa",
+                "source_url": "https://fatafatsewa.com/product-detail/samsung-galaxy-s25-5g-price-in-nepal",
+                "image_url": null,
+                "price": 114999.0,
+                "currency": "NPR",
+                "availability": "out_of_stock",
+                "warranty": null,
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T16:18:38.057205Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "d031764c640840ba8b0aab1d4f3252e1",
+                "configuration_title": "Samsung Galaxy S25 12GB RAM 256GB Storage",
+                "source_specs": {
+                  "processor": "Snapdragon 8 Elite for Galaxy",
+                  "ram_gb": 12,
+                  "storage_gb": 256,
+                  "display_inches": 6.2,
+                  "refresh_hz": 120,
+                  "battery_mah": 4000,
+                  "camera_mp": 50.0,
+                  "color": "Corel Red"
+                },
+                "configuration_match": "named_configuration",
+                "source_note": "Cached page opened 2026-10-29: exact 12+256 title and highlights; full price NPR 114999, not NPR 50000 booking amount. Explicitly out of stock. Selected color is written as Corel Red by the retailer; confirm color and regional model. Earlier search snippets had conflicting chip details; only the opened page highlights were used."
+              }
+            ],
+            "lowest_price": null,
+            "lowest_listed_price": null,
+            "source_product_ids": [
+              "7433fe3ae16b47998a3cdc7fc0b910c5",
+              "d031764c640840ba8b0aab1d4f3252e1"
+            ],
+            "comparison_basis": "named_configuration",
+            "comparison_notes": [
+              "Retailers list the same model, RAM and storage. Regional model, color, condition and warranty may be unverified; confirm each listing before buying."
+            ],
+            "match": "possible",
+            "match_notes": [
+              "Incomplete configuration; confirm specifications with the source."
+            ]
+          }
+        ],
+        "alternatives": [],
+        "total": 1,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [],
+        "recommendation_reference": {
+          "id": "d031764c640840ba8b0aab1d4f3252e1",
+          "title": "Samsung Galaxy S25 12GB RAM 256GB Storage"
+        }
+      }
+    },
+    {
+      "query": "s25 ultra",
+      "result_count": 1,
+      "alternative_count": 1,
+      "issues": [],
+      "response": {
+        "query": "s25 ultra",
+        "interpreted": {
+          "category": "smartphone",
+          "brand": "Samsung",
+          "family": "GALAXY S25 ULTRA",
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [],
+          "accessory_type": null,
+          "title_terms": []
+        },
+        "results": [
+          {
+            "id": "a9be1b92d41d46a09540d62d9b0a2226",
+            "title": "Samsung Galaxy S25 Ultra 12GB RAM 256GB Storage",
+            "brand": "Samsung",
+            "family": "GALAXY S25 ULTRA",
+            "model_number": null,
+            "category": "smartphone",
+            "condition": "unknown",
+            "is_demo": false,
+            "specs": {
+              "processor": "Qualcomm Snapdragon 8 Elite for Galaxy",
+              "gpu": "Adreno 830",
+              "ram_gb": 12,
+              "memory_layout": null,
+              "storage_gb": 256,
+              "storage_type": null,
+              "display_inches": 6.9,
+              "resolution": "3120x1440",
+              "refresh_hz": 120,
+              "battery_mah": 5000,
+              "camera_mp": 200.0,
+              "connection": null,
+              "anc": null,
+              "battery_hours": null,
+              "capacity_mah": null,
+              "output_watts": null,
+              "ports": null,
+              "accessory_type": null,
+              "compatible_with": null,
+              "color": null,
+              "region": null
+            },
+            "offers": [
+              {
+                "id": "e266211f5c7e455ab31015ffcf481b76",
+                "retailer": "Mission Technologies",
+                "source_url": "https://missiontechnologies.com.np/products/samsung-galaxy-s25-ultra-12gb-ram-256gb-storage",
+                "image_url": null,
+                "price": 182800.0,
+                "currency": "NPR",
+                "availability": "in_stock",
+                "warranty": null,
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T16:18:38.057205Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "d5631218d9a94540b873aa7be1595a63",
+                "configuration_title": "Samsung Galaxy S25 Ultra 12GB RAM 256GB Storage",
+                "source_specs": {
+                  "ram_gb": 12,
+                  "storage_gb": 256
+                },
+                "configuration_match": "named_configuration",
+                "source_note": "Cached page opened 2026-10-29: title specifies 12/256; price NPR 182800; page says 10 in stock. WARNING: description lists conflicting processors (Snapdragon 8 Gen 4 / Exynos 2400). Processor details are excluded and must be confirmed with the retailer. Region, color and condition unverified; not a live stock check."
+              },
+              {
+                "id": "86d3b8f3a1184b47b0d01a87b4ddc735",
+                "retailer": "Absolute Computer & Mobile",
+                "source_url": "https://absolutecomputer.com.np/catalogue/samsung-galaxy-s25-ultra_722/",
+                "image_url": null,
+                "price": 184999.0,
+                "currency": "NPR",
+                "availability": "in_stock",
+                "warranty": "1 year, per retailer",
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T16:18:38.057205Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "6a65b73adbf44d25a6af9e1582242537",
+                "configuration_title": "Samsung Galaxy S25 Ultra 12GB RAM 256GB Storage",
+                "source_specs": {
+                  "processor": "Qualcomm Snapdragon 8 Elite (3nm)",
+                  "gpu": "Adreno 830",
+                  "ram_gb": 12,
+                  "storage_gb": 256,
+                  "display_inches": 6.9,
+                  "resolution": "3120x1440",
+                  "battery_mah": 5000,
+                  "camera_mp": 200.0
+                },
+                "configuration_match": "named_configuration",
+                "source_note": "Cached page opened 2026-10-29: 12+256 title, NPR 184999 including tax, 4 in stock. Regional model and selected color unverified. Processor branding differs from the InfoTechs listing; confirm the exact model before purchase. Not a live stock check."
+              },
+              {
+                "id": "bc0c92ad7ffe43b2a2c73cfb6773661c",
+                "retailer": "DealAyo",
+                "source_url": "https://dealayo.com/samsung-galaxy-s25-ultra-12gb-ram-256gb-storage-smartphone.html",
+                "image_url": null,
+                "price": 184999.0,
+                "currency": "NPR",
+                "availability": "unknown",
+                "warranty": null,
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T16:18:38.057205Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "ab15d3373b074e7b97d0d3b86a294d35",
+                "configuration_title": "Samsung Galaxy S25 Ultra 12GB RAM 256GB Storage",
+                "source_specs": {
+                  "ram_gb": 12,
+                  "storage_gb": 256
+                },
+                "configuration_match": "named_configuration",
+                "source_note": "Observed on cached retailer collection https://dealayo.com/featured/s25-series.html on 2026-10-29. Collection explicitly lists 12/256 and NPR 184999. Product URL comes from its link; product detail could not be fetched. Add to Cart is not explicit stock confirmation. Regional model and color unverified."
+              },
+              {
+                "id": "0119b75aafe043e19ccedbbfc3618f5c",
+                "retailer": "InfoTechs Nepal",
+                "source_url": "https://infotechsnepal.com.np/product/samsung-galaxy-s25-ultra-12gb-ram-256gb-storage-octa-core-processor-adreno-830-6-9-dynamic-ltpo-amoled-2x-display/",
+                "image_url": null,
+                "price": 184999.0,
+                "currency": "NPR",
+                "availability": "unknown",
+                "warranty": "1 year; manufacturing defects only, per retailer",
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T15:53:10.044965Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "a9be1b92d41d46a09540d62d9b0a2226",
+                "configuration_title": "Samsung Galaxy S25 Ultra 12GB RAM 256GB Storage",
+                "source_specs": {
+                  "processor": "Qualcomm Snapdragon 8 Elite for Galaxy",
+                  "gpu": "Adreno 830",
+                  "ram_gb": 12,
+                  "storage_gb": 256,
+                  "display_inches": 6.9,
+                  "resolution": "3120x1440",
+                  "refresh_hz": 120,
+                  "battery_mah": 5000,
+                  "camera_mp": 200.0
+                },
+                "configuration_match": "named_configuration",
+                "source_note": "Product page opened on 2026-10-29 through web browsing; source reported cached yesterday. Title and specification table explicitly identify 12GB RAM / 256GB. Current price 184999 NPR; old price 200000 excluded. Buy Now is not explicit stock. Regional model identifier, selected color and condition not verified. Cached observation, not a direct live collector result."
+              }
+            ],
+            "lowest_price": 182800.0,
+            "lowest_listed_price": 182800.0,
+            "source_product_ids": [
+              "6a65b73adbf44d25a6af9e1582242537",
+              "a9be1b92d41d46a09540d62d9b0a2226",
+              "ab15d3373b074e7b97d0d3b86a294d35",
+              "d5631218d9a94540b873aa7be1595a63"
+            ],
+            "comparison_basis": "named_configuration",
+            "comparison_notes": [
+              "Retailers list the same model, RAM and storage. Regional model, color, condition and warranty may be unverified; confirm each listing before buying."
+            ],
+            "match": "possible",
+            "match_notes": [
+              "Incomplete configuration; confirm specifications with the source."
+            ]
+          }
+        ],
+        "alternatives": [
+          {
+            "product": {
+              "id": "1c88e199ae52495d8732d4081c33dea8",
+              "title": "OnePlus 13 16GB RAM 512GB Storage",
+              "brand": "OnePlus",
+              "family": "ONEPLUS 13",
+              "model_number": null,
+              "category": "smartphone",
+              "condition": "unknown",
+              "is_demo": false,
+              "specs": {
+                "processor": "Qualcomm Snapdragon 8 Elite (3nm)",
+                "gpu": "Adreno 830",
+                "ram_gb": 16,
+                "memory_layout": null,
+                "storage_gb": 512,
+                "storage_type": null,
+                "display_inches": 6.82,
+                "resolution": "3168x1440",
+                "refresh_hz": 120,
+                "battery_mah": 6000,
+                "camera_mp": 50.0,
+                "connection": null,
+                "anc": null,
+                "battery_hours": null,
+                "capacity_mah": null,
+                "output_watts": null,
+                "ports": null,
+                "accessory_type": null,
+                "compatible_with": null,
+                "color": null,
+                "region": null
+              },
+              "offers": [
+                {
+                  "id": "d66994c3b34549eba5c28cab6d875fd8",
+                  "retailer": "Absolute Computer & Mobile",
+                  "source_url": "https://absolutecomputer.com.np/catalogue/oneplus-13-price-in-nepal_726/",
+                  "image_url": null,
+                  "price": 141999.0,
+                  "currency": "NPR",
+                  "availability": "in_stock",
+                  "warranty": "1 year, per retailer",
+                  "quality": "web_snapshot",
+                  "checked_at": "2026-10-29T16:18:38.057205Z",
+                  "freshness": "unverified_snapshot",
+                  "is_demo": false,
+                  "product_id": "1c88e199ae52495d8732d4081c33dea8",
+                  "configuration_title": "OnePlus 13 16GB RAM 512GB Storage",
+                  "source_specs": {
+                    "processor": "Qualcomm Snapdragon 8 Elite (3nm)",
+                    "gpu": "Adreno 830",
+                    "ram_gb": 16,
+                    "storage_gb": 512,
+                    "display_inches": 6.82,
+                    "resolution": "3168x1440",
+                    "refresh_hz": 120,
+                    "battery_mah": 6000,
+                    "camera_mp": 50.0
+                  },
+                  "configuration_match": "source_identity",
+                  "source_note": "Cached page opened 2026-10-29: title and specification table identify 16GB/512GB, NPR 141999 including tax, 5 in stock. Region, selected color and condition unverified. Not a live stock check."
+                }
+              ],
+              "lowest_price": 141999.0,
+              "lowest_listed_price": 141999.0,
+              "source_product_ids": [
+                "1c88e199ae52495d8732d4081c33dea8"
+              ],
+              "comparison_basis": "source_identity",
+              "comparison_notes": [],
+              "match": null,
+              "match_notes": []
+            },
+            "score": 80,
+            "reasons": [
+              "Passes processor-family, memory, screen-size and price-range checks.",
+              "Same processor family; vendor tuning and clock speeds may differ."
+            ],
+            "differences": [
+              "Processor version: Qualcomm Snapdragon 8 Elite (3nm) vs Qualcomm Snapdragon 8 Elite for Galaxy; equal performance is not claimed.",
+              "ram gb: 16 vs requested 12",
+              "storage gb: 512 vs requested 256",
+              "display inches: 6.82 vs requested 6.9",
+              "resolution: 3168x1440 vs 3120x1440",
+              "battery mah: 6000 vs requested 5000",
+              "camera mp: 50.0 vs requested 200.0",
+              "NPR 40,801 less than reference offer"
+            ]
+          }
+        ],
+        "total": 1,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [],
+        "recommendation_reference": {
+          "id": "a9be1b92d41d46a09540d62d9b0a2226",
+          "title": "Samsung Galaxy S25 Ultra 12GB RAM 256GB Storage"
+        }
+      }
+    },
+    {
+      "query": "samsung s25 ultra 12gb ram 256gb",
+      "result_count": 1,
+      "alternative_count": 1,
+      "issues": [],
+      "response": {
+        "query": "samsung s25 ultra 12gb ram 256gb",
+        "interpreted": {
+          "category": "smartphone",
+          "brand": "Samsung",
+          "family": "GALAXY S25 ULTRA",
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": 12,
+          "storage_gb": 256,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [],
+          "accessory_type": null,
+          "title_terms": []
+        },
+        "results": [
+          {
+            "id": "a9be1b92d41d46a09540d62d9b0a2226",
+            "title": "Samsung Galaxy S25 Ultra 12GB RAM 256GB Storage",
+            "brand": "Samsung",
+            "family": "GALAXY S25 ULTRA",
+            "model_number": null,
+            "category": "smartphone",
+            "condition": "unknown",
+            "is_demo": false,
+            "specs": {
+              "processor": "Qualcomm Snapdragon 8 Elite for Galaxy",
+              "gpu": "Adreno 830",
+              "ram_gb": 12,
+              "memory_layout": null,
+              "storage_gb": 256,
+              "storage_type": null,
+              "display_inches": 6.9,
+              "resolution": "3120x1440",
+              "refresh_hz": 120,
+              "battery_mah": 5000,
+              "camera_mp": 200.0,
+              "connection": null,
+              "anc": null,
+              "battery_hours": null,
+              "capacity_mah": null,
+              "output_watts": null,
+              "ports": null,
+              "accessory_type": null,
+              "compatible_with": null,
+              "color": null,
+              "region": null
+            },
+            "offers": [
+              {
+                "id": "e266211f5c7e455ab31015ffcf481b76",
+                "retailer": "Mission Technologies",
+                "source_url": "https://missiontechnologies.com.np/products/samsung-galaxy-s25-ultra-12gb-ram-256gb-storage",
+                "image_url": null,
+                "price": 182800.0,
+                "currency": "NPR",
+                "availability": "in_stock",
+                "warranty": null,
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T16:18:38.057205Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "d5631218d9a94540b873aa7be1595a63",
+                "configuration_title": "Samsung Galaxy S25 Ultra 12GB RAM 256GB Storage",
+                "source_specs": {
+                  "ram_gb": 12,
+                  "storage_gb": 256
+                },
+                "configuration_match": "named_configuration",
+                "source_note": "Cached page opened 2026-10-29: title specifies 12/256; price NPR 182800; page says 10 in stock. WARNING: description lists conflicting processors (Snapdragon 8 Gen 4 / Exynos 2400). Processor details are excluded and must be confirmed with the retailer. Region, color and condition unverified; not a live stock check."
+              },
+              {
+                "id": "86d3b8f3a1184b47b0d01a87b4ddc735",
+                "retailer": "Absolute Computer & Mobile",
+                "source_url": "https://absolutecomputer.com.np/catalogue/samsung-galaxy-s25-ultra_722/",
+                "image_url": null,
+                "price": 184999.0,
+                "currency": "NPR",
+                "availability": "in_stock",
+                "warranty": "1 year, per retailer",
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T16:18:38.057205Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "6a65b73adbf44d25a6af9e1582242537",
+                "configuration_title": "Samsung Galaxy S25 Ultra 12GB RAM 256GB Storage",
+                "source_specs": {
+                  "processor": "Qualcomm Snapdragon 8 Elite (3nm)",
+                  "gpu": "Adreno 830",
+                  "ram_gb": 12,
+                  "storage_gb": 256,
+                  "display_inches": 6.9,
+                  "resolution": "3120x1440",
+                  "battery_mah": 5000,
+                  "camera_mp": 200.0
+                },
+                "configuration_match": "named_configuration",
+                "source_note": "Cached page opened 2026-10-29: 12+256 title, NPR 184999 including tax, 4 in stock. Regional model and selected color unverified. Processor branding differs from the InfoTechs listing; confirm the exact model before purchase. Not a live stock check."
+              },
+              {
+                "id": "bc0c92ad7ffe43b2a2c73cfb6773661c",
+                "retailer": "DealAyo",
+                "source_url": "https://dealayo.com/samsung-galaxy-s25-ultra-12gb-ram-256gb-storage-smartphone.html",
+                "image_url": null,
+                "price": 184999.0,
+                "currency": "NPR",
+                "availability": "unknown",
+                "warranty": null,
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T16:18:38.057205Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "ab15d3373b074e7b97d0d3b86a294d35",
+                "configuration_title": "Samsung Galaxy S25 Ultra 12GB RAM 256GB Storage",
+                "source_specs": {
+                  "ram_gb": 12,
+                  "storage_gb": 256
+                },
+                "configuration_match": "named_configuration",
+                "source_note": "Observed on cached retailer collection https://dealayo.com/featured/s25-series.html on 2026-10-29. Collection explicitly lists 12/256 and NPR 184999. Product URL comes from its link; product detail could not be fetched. Add to Cart is not explicit stock confirmation. Regional model and color unverified."
+              },
+              {
+                "id": "0119b75aafe043e19ccedbbfc3618f5c",
+                "retailer": "InfoTechs Nepal",
+                "source_url": "https://infotechsnepal.com.np/product/samsung-galaxy-s25-ultra-12gb-ram-256gb-storage-octa-core-processor-adreno-830-6-9-dynamic-ltpo-amoled-2x-display/",
+                "image_url": null,
+                "price": 184999.0,
+                "currency": "NPR",
+                "availability": "unknown",
+                "warranty": "1 year; manufacturing defects only, per retailer",
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T15:53:10.044965Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "a9be1b92d41d46a09540d62d9b0a2226",
+                "configuration_title": "Samsung Galaxy S25 Ultra 12GB RAM 256GB Storage",
+                "source_specs": {
+                  "processor": "Qualcomm Snapdragon 8 Elite for Galaxy",
+                  "gpu": "Adreno 830",
+                  "ram_gb": 12,
+                  "storage_gb": 256,
+                  "display_inches": 6.9,
+                  "resolution": "3120x1440",
+                  "refresh_hz": 120,
+                  "battery_mah": 5000,
+                  "camera_mp": 200.0
+                },
+                "configuration_match": "named_configuration",
+                "source_note": "Product page opened on 2026-10-29 through web browsing; source reported cached yesterday. Title and specification table explicitly identify 12GB RAM / 256GB. Current price 184999 NPR; old price 200000 excluded. Buy Now is not explicit stock. Regional model identifier, selected color and condition not verified. Cached observation, not a direct live collector result."
+              }
+            ],
+            "lowest_price": 182800.0,
+            "lowest_listed_price": 182800.0,
+            "source_product_ids": [
+              "6a65b73adbf44d25a6af9e1582242537",
+              "a9be1b92d41d46a09540d62d9b0a2226",
+              "ab15d3373b074e7b97d0d3b86a294d35",
+              "d5631218d9a94540b873aa7be1595a63"
+            ],
+            "comparison_basis": "named_configuration",
+            "comparison_notes": [
+              "Retailers list the same model, RAM and storage. Regional model, color, condition and warranty may be unverified; confirm each listing before buying."
+            ],
+            "match": "possible",
+            "match_notes": [
+              "Incomplete configuration; confirm specifications with the source."
+            ]
+          }
+        ],
+        "alternatives": [
+          {
+            "product": {
+              "id": "1c88e199ae52495d8732d4081c33dea8",
+              "title": "OnePlus 13 16GB RAM 512GB Storage",
+              "brand": "OnePlus",
+              "family": "ONEPLUS 13",
+              "model_number": null,
+              "category": "smartphone",
+              "condition": "unknown",
+              "is_demo": false,
+              "specs": {
+                "processor": "Qualcomm Snapdragon 8 Elite (3nm)",
+                "gpu": "Adreno 830",
+                "ram_gb": 16,
+                "memory_layout": null,
+                "storage_gb": 512,
+                "storage_type": null,
+                "display_inches": 6.82,
+                "resolution": "3168x1440",
+                "refresh_hz": 120,
+                "battery_mah": 6000,
+                "camera_mp": 50.0,
+                "connection": null,
+                "anc": null,
+                "battery_hours": null,
+                "capacity_mah": null,
+                "output_watts": null,
+                "ports": null,
+                "accessory_type": null,
+                "compatible_with": null,
+                "color": null,
+                "region": null
+              },
+              "offers": [
+                {
+                  "id": "d66994c3b34549eba5c28cab6d875fd8",
+                  "retailer": "Absolute Computer & Mobile",
+                  "source_url": "https://absolutecomputer.com.np/catalogue/oneplus-13-price-in-nepal_726/",
+                  "image_url": null,
+                  "price": 141999.0,
+                  "currency": "NPR",
+                  "availability": "in_stock",
+                  "warranty": "1 year, per retailer",
+                  "quality": "web_snapshot",
+                  "checked_at": "2026-10-29T16:18:38.057205Z",
+                  "freshness": "unverified_snapshot",
+                  "is_demo": false,
+                  "product_id": "1c88e199ae52495d8732d4081c33dea8",
+                  "configuration_title": "OnePlus 13 16GB RAM 512GB Storage",
+                  "source_specs": {
+                    "processor": "Qualcomm Snapdragon 8 Elite (3nm)",
+                    "gpu": "Adreno 830",
+                    "ram_gb": 16,
+                    "storage_gb": 512,
+                    "display_inches": 6.82,
+                    "resolution": "3168x1440",
+                    "refresh_hz": 120,
+                    "battery_mah": 6000,
+                    "camera_mp": 50.0
+                  },
+                  "configuration_match": "source_identity",
+                  "source_note": "Cached page opened 2026-10-29: title and specification table identify 16GB/512GB, NPR 141999 including tax, 5 in stock. Region, selected color and condition unverified. Not a live stock check."
+                }
+              ],
+              "lowest_price": 141999.0,
+              "lowest_listed_price": 141999.0,
+              "source_product_ids": [
+                "1c88e199ae52495d8732d4081c33dea8"
+              ],
+              "comparison_basis": "source_identity",
+              "comparison_notes": [],
+              "match": null,
+              "match_notes": []
+            },
+            "score": 80,
+            "reasons": [
+              "Passes processor-family, memory, screen-size and price-range checks.",
+              "Same processor family; vendor tuning and clock speeds may differ."
+            ],
+            "differences": [
+              "Processor version: Qualcomm Snapdragon 8 Elite (3nm) vs Qualcomm Snapdragon 8 Elite for Galaxy; equal performance is not claimed.",
+              "ram gb: 16 vs requested 12",
+              "storage gb: 512 vs requested 256",
+              "display inches: 6.82 vs requested 6.9",
+              "resolution: 3168x1440 vs 3120x1440",
+              "battery mah: 6000 vs requested 5000",
+              "camera mp: 50.0 vs requested 200.0",
+              "NPR 40,801 less than reference offer"
+            ]
+          }
+        ],
+        "total": 1,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [],
+        "recommendation_reference": {
+          "id": "a9be1b92d41d46a09540d62d9b0a2226",
+          "title": "Samsung Galaxy S25 Ultra 12GB RAM 256GB Storage"
+        }
+      }
+    },
+    {
+      "query": "samsung s25 ultra 512gb",
+      "result_count": 0,
+      "alternative_count": 0,
+      "issues": [],
+      "response": {
+        "query": "samsung s25 ultra 512gb",
+        "interpreted": {
+          "category": "smartphone",
+          "brand": "Samsung",
+          "family": "GALAXY S25 ULTRA",
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": null,
+          "storage_gb": 512,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [],
+          "accessory_type": null,
+          "title_terms": []
+        },
+        "results": [],
+        "alternatives": [],
+        "total": 0,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [],
+        "recommendation_reference": null
+      }
+    },
+    {
+      "query": "Samsung Galaxy A56",
+      "result_count": 1,
+      "alternative_count": 0,
+      "issues": [],
+      "response": {
+        "query": "Samsung Galaxy A56",
+        "interpreted": {
+          "category": "smartphone",
+          "brand": "Samsung",
+          "family": "GALAXY A56",
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [],
+          "accessory_type": null,
+          "title_terms": []
+        },
+        "results": [
+          {
+            "id": "6a5a7ed7b94c46f685bd15bdb96444c2",
+            "title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+            "brand": "Samsung",
+            "family": "GALAXY A56",
+            "model_number": null,
+            "category": "smartphone",
+            "condition": "unknown",
+            "is_demo": false,
+            "specs": {
+              "processor": "Exynos 1580",
+              "gpu": null,
+              "ram_gb": 8,
+              "memory_layout": null,
+              "storage_gb": 256,
+              "storage_type": null,
+              "display_inches": 6.7,
+              "resolution": "2340x1080",
+              "refresh_hz": 120,
+              "battery_mah": 5000,
+              "camera_mp": 50.0,
+              "connection": null,
+              "anc": null,
+              "battery_hours": null,
+              "capacity_mah": null,
+              "output_watts": null,
+              "ports": null,
+              "accessory_type": null,
+              "compatible_with": null,
+              "color": null,
+              "region": null
+            },
+            "offers": [
+              {
+                "id": "177f2f8c83c040a3bc816df40bbe7f1c",
+                "retailer": "InfoTechs Nepal",
+                "source_url": "https://infotechsnepal.com.np/product/samsung-galaxy-a56-5g-256gb-octa-core-high-performance-8gb-ram-256gb-storage-6-7-inch/",
+                "image_url": null,
+                "price": 71999.0,
+                "currency": "NPR",
+                "availability": "unknown",
+                "warranty": null,
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T15:21:19.292170Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "6a5a7ed7b94c46f685bd15bdb96444c2",
+                "configuration_title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+                "source_specs": {
+                  "processor": "Exynos 1580",
+                  "ram_gb": 8,
+                  "storage_gb": 256,
+                  "display_inches": 6.7,
+                  "resolution": "2340x1080",
+                  "refresh_hz": 120,
+                  "battery_mah": 5000,
+                  "camera_mp": 50.0
+                },
+                "configuration_match": "named_configuration",
+                "source_note": "Opened page shows 71999 NPR and Buy Now; stock is not explicitly confirmed. Storage/RAM from title, not Max Memory. No manufacturer model number or selected color confirmed. Web cache age three days."
+              },
+              {
+                "id": "6bf9650a1ff340baa6f515ea2f51d6cb",
+                "retailer": "YetiDeal",
+                "source_url": "https://yetideal.com/products/samsung-galaxy-a56-5g-8gb-ram-256gb-storage-120hz-super-amoled-50mp-camera",
+                "image_url": null,
+                "price": 71999.0,
+                "currency": "NPR",
+                "availability": "in_stock",
+                "warranty": null,
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T15:21:19.292170Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "9c126d0ba0f64ea69435a63681e2ad18",
+                "configuration_title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+                "source_specs": {
+                  "processor": "Exynos 1580",
+                  "ram_gb": 8,
+                  "storage_gb": 256,
+                  "display_inches": 6.7,
+                  "refresh_hz": 120,
+                  "battery_mah": 5000,
+                  "camera_mp": 50.0
+                },
+                "configuration_match": "named_configuration",
+                "source_note": "Opened retailer page: price 71999 NPR and explicit In Stock. Generic description also lists other capacities; title identifies this 8/256 offer. Web cache age about two weeks; not a direct live fetch."
+              }
+            ],
+            "lowest_price": 71999.0,
+            "lowest_listed_price": 71999.0,
+            "source_product_ids": [
+              "6a5a7ed7b94c46f685bd15bdb96444c2",
+              "9c126d0ba0f64ea69435a63681e2ad18"
+            ],
+            "comparison_basis": "named_configuration",
+            "comparison_notes": [
+              "Retailers list the same model, RAM and storage. Regional model, color, condition and warranty may be unverified; confirm each listing before buying."
+            ],
+            "match": "possible",
+            "match_notes": [
+              "Incomplete configuration; confirm specifications with the source."
+            ]
+          }
+        ],
+        "alternatives": [],
+        "total": 1,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [],
+        "recommendation_reference": {
+          "id": "6a5a7ed7b94c46f685bd15bdb96444c2",
+          "title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage"
+        }
+      }
+    },
+    {
+      "query": "a56",
+      "result_count": 1,
+      "alternative_count": 0,
+      "issues": [],
+      "response": {
+        "query": "a56",
+        "interpreted": {
+          "category": "smartphone",
+          "brand": "Samsung",
+          "family": "GALAXY A56",
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [],
+          "accessory_type": null,
+          "title_terms": []
+        },
+        "results": [
+          {
+            "id": "6a5a7ed7b94c46f685bd15bdb96444c2",
+            "title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+            "brand": "Samsung",
+            "family": "GALAXY A56",
+            "model_number": null,
+            "category": "smartphone",
+            "condition": "unknown",
+            "is_demo": false,
+            "specs": {
+              "processor": "Exynos 1580",
+              "gpu": null,
+              "ram_gb": 8,
+              "memory_layout": null,
+              "storage_gb": 256,
+              "storage_type": null,
+              "display_inches": 6.7,
+              "resolution": "2340x1080",
+              "refresh_hz": 120,
+              "battery_mah": 5000,
+              "camera_mp": 50.0,
+              "connection": null,
+              "anc": null,
+              "battery_hours": null,
+              "capacity_mah": null,
+              "output_watts": null,
+              "ports": null,
+              "accessory_type": null,
+              "compatible_with": null,
+              "color": null,
+              "region": null
+            },
+            "offers": [
+              {
+                "id": "177f2f8c83c040a3bc816df40bbe7f1c",
+                "retailer": "InfoTechs Nepal",
+                "source_url": "https://infotechsnepal.com.np/product/samsung-galaxy-a56-5g-256gb-octa-core-high-performance-8gb-ram-256gb-storage-6-7-inch/",
+                "image_url": null,
+                "price": 71999.0,
+                "currency": "NPR",
+                "availability": "unknown",
+                "warranty": null,
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T15:21:19.292170Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "6a5a7ed7b94c46f685bd15bdb96444c2",
+                "configuration_title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+                "source_specs": {
+                  "processor": "Exynos 1580",
+                  "ram_gb": 8,
+                  "storage_gb": 256,
+                  "display_inches": 6.7,
+                  "resolution": "2340x1080",
+                  "refresh_hz": 120,
+                  "battery_mah": 5000,
+                  "camera_mp": 50.0
+                },
+                "configuration_match": "named_configuration",
+                "source_note": "Opened page shows 71999 NPR and Buy Now; stock is not explicitly confirmed. Storage/RAM from title, not Max Memory. No manufacturer model number or selected color confirmed. Web cache age three days."
+              },
+              {
+                "id": "6bf9650a1ff340baa6f515ea2f51d6cb",
+                "retailer": "YetiDeal",
+                "source_url": "https://yetideal.com/products/samsung-galaxy-a56-5g-8gb-ram-256gb-storage-120hz-super-amoled-50mp-camera",
+                "image_url": null,
+                "price": 71999.0,
+                "currency": "NPR",
+                "availability": "in_stock",
+                "warranty": null,
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T15:21:19.292170Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "9c126d0ba0f64ea69435a63681e2ad18",
+                "configuration_title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+                "source_specs": {
+                  "processor": "Exynos 1580",
+                  "ram_gb": 8,
+                  "storage_gb": 256,
+                  "display_inches": 6.7,
+                  "refresh_hz": 120,
+                  "battery_mah": 5000,
+                  "camera_mp": 50.0
+                },
+                "configuration_match": "named_configuration",
+                "source_note": "Opened retailer page: price 71999 NPR and explicit In Stock. Generic description also lists other capacities; title identifies this 8/256 offer. Web cache age about two weeks; not a direct live fetch."
+              }
+            ],
+            "lowest_price": 71999.0,
+            "lowest_listed_price": 71999.0,
+            "source_product_ids": [
+              "6a5a7ed7b94c46f685bd15bdb96444c2",
+              "9c126d0ba0f64ea69435a63681e2ad18"
+            ],
+            "comparison_basis": "named_configuration",
+            "comparison_notes": [
+              "Retailers list the same model, RAM and storage. Regional model, color, condition and warranty may be unverified; confirm each listing before buying."
+            ],
+            "match": "possible",
+            "match_notes": [
+              "Incomplete configuration; confirm specifications with the source."
+            ]
+          }
+        ],
+        "alternatives": [],
+        "total": 1,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [],
+        "recommendation_reference": {
+          "id": "6a5a7ed7b94c46f685bd15bdb96444c2",
+          "title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage"
+        }
+      }
+    },
+    {
+      "query": "samsung a56 8/256",
+      "result_count": 1,
+      "alternative_count": 0,
+      "issues": [],
+      "response": {
+        "query": "samsung a56 8/256",
+        "interpreted": {
+          "category": "smartphone",
+          "brand": "Samsung",
+          "family": "GALAXY A56",
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": 8,
+          "storage_gb": 256,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [],
+          "accessory_type": null,
+          "title_terms": []
+        },
+        "results": [
+          {
+            "id": "6a5a7ed7b94c46f685bd15bdb96444c2",
+            "title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+            "brand": "Samsung",
+            "family": "GALAXY A56",
+            "model_number": null,
+            "category": "smartphone",
+            "condition": "unknown",
+            "is_demo": false,
+            "specs": {
+              "processor": "Exynos 1580",
+              "gpu": null,
+              "ram_gb": 8,
+              "memory_layout": null,
+              "storage_gb": 256,
+              "storage_type": null,
+              "display_inches": 6.7,
+              "resolution": "2340x1080",
+              "refresh_hz": 120,
+              "battery_mah": 5000,
+              "camera_mp": 50.0,
+              "connection": null,
+              "anc": null,
+              "battery_hours": null,
+              "capacity_mah": null,
+              "output_watts": null,
+              "ports": null,
+              "accessory_type": null,
+              "compatible_with": null,
+              "color": null,
+              "region": null
+            },
+            "offers": [
+              {
+                "id": "177f2f8c83c040a3bc816df40bbe7f1c",
+                "retailer": "InfoTechs Nepal",
+                "source_url": "https://infotechsnepal.com.np/product/samsung-galaxy-a56-5g-256gb-octa-core-high-performance-8gb-ram-256gb-storage-6-7-inch/",
+                "image_url": null,
+                "price": 71999.0,
+                "currency": "NPR",
+                "availability": "unknown",
+                "warranty": null,
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T15:21:19.292170Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "6a5a7ed7b94c46f685bd15bdb96444c2",
+                "configuration_title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+                "source_specs": {
+                  "processor": "Exynos 1580",
+                  "ram_gb": 8,
+                  "storage_gb": 256,
+                  "display_inches": 6.7,
+                  "resolution": "2340x1080",
+                  "refresh_hz": 120,
+                  "battery_mah": 5000,
+                  "camera_mp": 50.0
+                },
+                "configuration_match": "named_configuration",
+                "source_note": "Opened page shows 71999 NPR and Buy Now; stock is not explicitly confirmed. Storage/RAM from title, not Max Memory. No manufacturer model number or selected color confirmed. Web cache age three days."
+              },
+              {
+                "id": "6bf9650a1ff340baa6f515ea2f51d6cb",
+                "retailer": "YetiDeal",
+                "source_url": "https://yetideal.com/products/samsung-galaxy-a56-5g-8gb-ram-256gb-storage-120hz-super-amoled-50mp-camera",
+                "image_url": null,
+                "price": 71999.0,
+                "currency": "NPR",
+                "availability": "in_stock",
+                "warranty": null,
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T15:21:19.292170Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "9c126d0ba0f64ea69435a63681e2ad18",
+                "configuration_title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+                "source_specs": {
+                  "processor": "Exynos 1580",
+                  "ram_gb": 8,
+                  "storage_gb": 256,
+                  "display_inches": 6.7,
+                  "refresh_hz": 120,
+                  "battery_mah": 5000,
+                  "camera_mp": 50.0
+                },
+                "configuration_match": "named_configuration",
+                "source_note": "Opened retailer page: price 71999 NPR and explicit In Stock. Generic description also lists other capacities; title identifies this 8/256 offer. Web cache age about two weeks; not a direct live fetch."
+              }
+            ],
+            "lowest_price": 71999.0,
+            "lowest_listed_price": 71999.0,
+            "source_product_ids": [
+              "6a5a7ed7b94c46f685bd15bdb96444c2",
+              "9c126d0ba0f64ea69435a63681e2ad18"
+            ],
+            "comparison_basis": "named_configuration",
+            "comparison_notes": [
+              "Retailers list the same model, RAM and storage. Regional model, color, condition and warranty may be unverified; confirm each listing before buying."
+            ],
+            "match": "possible",
+            "match_notes": [
+              "Incomplete configuration; confirm specifications with the source."
+            ]
+          }
+        ],
+        "alternatives": [],
+        "total": 1,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [],
+        "recommendation_reference": {
+          "id": "6a5a7ed7b94c46f685bd15bdb96444c2",
+          "title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage"
+        }
+      }
+    },
+    {
+      "query": "samsung galaxy a56 price in nepal",
+      "result_count": 1,
+      "alternative_count": 0,
+      "issues": [],
+      "response": {
+        "query": "samsung galaxy a56 price in nepal",
+        "interpreted": {
+          "category": "smartphone",
+          "brand": "Samsung",
+          "family": "GALAXY A56",
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [],
+          "accessory_type": null,
+          "title_terms": []
+        },
+        "results": [
+          {
+            "id": "6a5a7ed7b94c46f685bd15bdb96444c2",
+            "title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+            "brand": "Samsung",
+            "family": "GALAXY A56",
+            "model_number": null,
+            "category": "smartphone",
+            "condition": "unknown",
+            "is_demo": false,
+            "specs": {
+              "processor": "Exynos 1580",
+              "gpu": null,
+              "ram_gb": 8,
+              "memory_layout": null,
+              "storage_gb": 256,
+              "storage_type": null,
+              "display_inches": 6.7,
+              "resolution": "2340x1080",
+              "refresh_hz": 120,
+              "battery_mah": 5000,
+              "camera_mp": 50.0,
+              "connection": null,
+              "anc": null,
+              "battery_hours": null,
+              "capacity_mah": null,
+              "output_watts": null,
+              "ports": null,
+              "accessory_type": null,
+              "compatible_with": null,
+              "color": null,
+              "region": null
+            },
+            "offers": [
+              {
+                "id": "177f2f8c83c040a3bc816df40bbe7f1c",
+                "retailer": "InfoTechs Nepal",
+                "source_url": "https://infotechsnepal.com.np/product/samsung-galaxy-a56-5g-256gb-octa-core-high-performance-8gb-ram-256gb-storage-6-7-inch/",
+                "image_url": null,
+                "price": 71999.0,
+                "currency": "NPR",
+                "availability": "unknown",
+                "warranty": null,
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T15:21:19.292170Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "6a5a7ed7b94c46f685bd15bdb96444c2",
+                "configuration_title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+                "source_specs": {
+                  "processor": "Exynos 1580",
+                  "ram_gb": 8,
+                  "storage_gb": 256,
+                  "display_inches": 6.7,
+                  "resolution": "2340x1080",
+                  "refresh_hz": 120,
+                  "battery_mah": 5000,
+                  "camera_mp": 50.0
+                },
+                "configuration_match": "named_configuration",
+                "source_note": "Opened page shows 71999 NPR and Buy Now; stock is not explicitly confirmed. Storage/RAM from title, not Max Memory. No manufacturer model number or selected color confirmed. Web cache age three days."
+              },
+              {
+                "id": "6bf9650a1ff340baa6f515ea2f51d6cb",
+                "retailer": "YetiDeal",
+                "source_url": "https://yetideal.com/products/samsung-galaxy-a56-5g-8gb-ram-256gb-storage-120hz-super-amoled-50mp-camera",
+                "image_url": null,
+                "price": 71999.0,
+                "currency": "NPR",
+                "availability": "in_stock",
+                "warranty": null,
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T15:21:19.292170Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "9c126d0ba0f64ea69435a63681e2ad18",
+                "configuration_title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+                "source_specs": {
+                  "processor": "Exynos 1580",
+                  "ram_gb": 8,
+                  "storage_gb": 256,
+                  "display_inches": 6.7,
+                  "refresh_hz": 120,
+                  "battery_mah": 5000,
+                  "camera_mp": 50.0
+                },
+                "configuration_match": "named_configuration",
+                "source_note": "Opened retailer page: price 71999 NPR and explicit In Stock. Generic description also lists other capacities; title identifies this 8/256 offer. Web cache age about two weeks; not a direct live fetch."
+              }
+            ],
+            "lowest_price": 71999.0,
+            "lowest_listed_price": 71999.0,
+            "source_product_ids": [
+              "6a5a7ed7b94c46f685bd15bdb96444c2",
+              "9c126d0ba0f64ea69435a63681e2ad18"
+            ],
+            "comparison_basis": "named_configuration",
+            "comparison_notes": [
+              "Retailers list the same model, RAM and storage. Regional model, color, condition and warranty may be unverified; confirm each listing before buying."
+            ],
+            "match": "possible",
+            "match_notes": [
+              "Incomplete configuration; confirm specifications with the source."
+            ]
+          }
+        ],
+        "alternatives": [],
+        "total": 1,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [],
+        "recommendation_reference": {
+          "id": "6a5a7ed7b94c46f685bd15bdb96444c2",
+          "title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage"
+        }
+      }
+    },
+    {
+      "query": "samung a56",
+      "result_count": 1,
+      "alternative_count": 0,
+      "issues": [],
+      "response": {
+        "query": "samung a56",
+        "interpreted": {
+          "category": "smartphone",
+          "brand": "Samsung",
+          "family": "GALAXY A56",
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [
+            "Interpreted 'samung' as 'samsung'."
+          ],
+          "accessory_type": null,
+          "title_terms": []
+        },
+        "results": [
+          {
+            "id": "6a5a7ed7b94c46f685bd15bdb96444c2",
+            "title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+            "brand": "Samsung",
+            "family": "GALAXY A56",
+            "model_number": null,
+            "category": "smartphone",
+            "condition": "unknown",
+            "is_demo": false,
+            "specs": {
+              "processor": "Exynos 1580",
+              "gpu": null,
+              "ram_gb": 8,
+              "memory_layout": null,
+              "storage_gb": 256,
+              "storage_type": null,
+              "display_inches": 6.7,
+              "resolution": "2340x1080",
+              "refresh_hz": 120,
+              "battery_mah": 5000,
+              "camera_mp": 50.0,
+              "connection": null,
+              "anc": null,
+              "battery_hours": null,
+              "capacity_mah": null,
+              "output_watts": null,
+              "ports": null,
+              "accessory_type": null,
+              "compatible_with": null,
+              "color": null,
+              "region": null
+            },
+            "offers": [
+              {
+                "id": "177f2f8c83c040a3bc816df40bbe7f1c",
+                "retailer": "InfoTechs Nepal",
+                "source_url": "https://infotechsnepal.com.np/product/samsung-galaxy-a56-5g-256gb-octa-core-high-performance-8gb-ram-256gb-storage-6-7-inch/",
+                "image_url": null,
+                "price": 71999.0,
+                "currency": "NPR",
+                "availability": "unknown",
+                "warranty": null,
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T15:21:19.292170Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "6a5a7ed7b94c46f685bd15bdb96444c2",
+                "configuration_title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+                "source_specs": {
+                  "processor": "Exynos 1580",
+                  "ram_gb": 8,
+                  "storage_gb": 256,
+                  "display_inches": 6.7,
+                  "resolution": "2340x1080",
+                  "refresh_hz": 120,
+                  "battery_mah": 5000,
+                  "camera_mp": 50.0
+                },
+                "configuration_match": "named_configuration",
+                "source_note": "Opened page shows 71999 NPR and Buy Now; stock is not explicitly confirmed. Storage/RAM from title, not Max Memory. No manufacturer model number or selected color confirmed. Web cache age three days."
+              },
+              {
+                "id": "6bf9650a1ff340baa6f515ea2f51d6cb",
+                "retailer": "YetiDeal",
+                "source_url": "https://yetideal.com/products/samsung-galaxy-a56-5g-8gb-ram-256gb-storage-120hz-super-amoled-50mp-camera",
+                "image_url": null,
+                "price": 71999.0,
+                "currency": "NPR",
+                "availability": "in_stock",
+                "warranty": null,
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T15:21:19.292170Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "9c126d0ba0f64ea69435a63681e2ad18",
+                "configuration_title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+                "source_specs": {
+                  "processor": "Exynos 1580",
+                  "ram_gb": 8,
+                  "storage_gb": 256,
+                  "display_inches": 6.7,
+                  "refresh_hz": 120,
+                  "battery_mah": 5000,
+                  "camera_mp": 50.0
+                },
+                "configuration_match": "named_configuration",
+                "source_note": "Opened retailer page: price 71999 NPR and explicit In Stock. Generic description also lists other capacities; title identifies this 8/256 offer. Web cache age about two weeks; not a direct live fetch."
+              }
+            ],
+            "lowest_price": 71999.0,
+            "lowest_listed_price": 71999.0,
+            "source_product_ids": [
+              "6a5a7ed7b94c46f685bd15bdb96444c2",
+              "9c126d0ba0f64ea69435a63681e2ad18"
+            ],
+            "comparison_basis": "named_configuration",
+            "comparison_notes": [
+              "Retailers list the same model, RAM and storage. Regional model, color, condition and warranty may be unverified; confirm each listing before buying."
+            ],
+            "match": "possible",
+            "match_notes": [
+              "Incomplete configuration; confirm specifications with the source."
+            ]
+          }
+        ],
+        "alternatives": [],
+        "total": 1,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [
+          "Interpreted 'samung' as 'samsung'."
+        ],
+        "recommendation_reference": {
+          "id": "6a5a7ed7b94c46f685bd15bdb96444c2",
+          "title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage"
+        }
+      }
+    },
+    {
+      "query": "best samsung phone under 80000",
+      "result_count": 1,
+      "alternative_count": 0,
+      "issues": [],
+      "response": {
+        "query": "best samsung phone under 80000",
+        "interpreted": {
+          "category": "smartphone",
+          "brand": "Samsung",
+          "family": null,
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": 80000.0,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [],
+          "accessory_type": null,
+          "title_terms": []
+        },
+        "results": [
+          {
+            "id": "6a5a7ed7b94c46f685bd15bdb96444c2",
+            "title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+            "brand": "Samsung",
+            "family": "GALAXY A56",
+            "model_number": null,
+            "category": "smartphone",
+            "condition": "unknown",
+            "is_demo": false,
+            "specs": {
+              "processor": "Exynos 1580",
+              "gpu": null,
+              "ram_gb": 8,
+              "memory_layout": null,
+              "storage_gb": 256,
+              "storage_type": null,
+              "display_inches": 6.7,
+              "resolution": "2340x1080",
+              "refresh_hz": 120,
+              "battery_mah": 5000,
+              "camera_mp": 50.0,
+              "connection": null,
+              "anc": null,
+              "battery_hours": null,
+              "capacity_mah": null,
+              "output_watts": null,
+              "ports": null,
+              "accessory_type": null,
+              "compatible_with": null,
+              "color": null,
+              "region": null
+            },
+            "offers": [
+              {
+                "id": "177f2f8c83c040a3bc816df40bbe7f1c",
+                "retailer": "InfoTechs Nepal",
+                "source_url": "https://infotechsnepal.com.np/product/samsung-galaxy-a56-5g-256gb-octa-core-high-performance-8gb-ram-256gb-storage-6-7-inch/",
+                "image_url": null,
+                "price": 71999.0,
+                "currency": "NPR",
+                "availability": "unknown",
+                "warranty": null,
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T15:21:19.292170Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "6a5a7ed7b94c46f685bd15bdb96444c2",
+                "configuration_title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+                "source_specs": {
+                  "processor": "Exynos 1580",
+                  "ram_gb": 8,
+                  "storage_gb": 256,
+                  "display_inches": 6.7,
+                  "resolution": "2340x1080",
+                  "refresh_hz": 120,
+                  "battery_mah": 5000,
+                  "camera_mp": 50.0
+                },
+                "configuration_match": "named_configuration",
+                "source_note": "Opened page shows 71999 NPR and Buy Now; stock is not explicitly confirmed. Storage/RAM from title, not Max Memory. No manufacturer model number or selected color confirmed. Web cache age three days."
+              },
+              {
+                "id": "6bf9650a1ff340baa6f515ea2f51d6cb",
+                "retailer": "YetiDeal",
+                "source_url": "https://yetideal.com/products/samsung-galaxy-a56-5g-8gb-ram-256gb-storage-120hz-super-amoled-50mp-camera",
+                "image_url": null,
+                "price": 71999.0,
+                "currency": "NPR",
+                "availability": "in_stock",
+                "warranty": null,
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T15:21:19.292170Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "9c126d0ba0f64ea69435a63681e2ad18",
+                "configuration_title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+                "source_specs": {
+                  "processor": "Exynos 1580",
+                  "ram_gb": 8,
+                  "storage_gb": 256,
+                  "display_inches": 6.7,
+                  "refresh_hz": 120,
+                  "battery_mah": 5000,
+                  "camera_mp": 50.0
+                },
+                "configuration_match": "named_configuration",
+                "source_note": "Opened retailer page: price 71999 NPR and explicit In Stock. Generic description also lists other capacities; title identifies this 8/256 offer. Web cache age about two weeks; not a direct live fetch."
+              }
+            ],
+            "lowest_price": 71999.0,
+            "lowest_listed_price": 71999.0,
+            "source_product_ids": [
+              "6a5a7ed7b94c46f685bd15bdb96444c2",
+              "9c126d0ba0f64ea69435a63681e2ad18"
+            ],
+            "comparison_basis": "named_configuration",
+            "comparison_notes": [
+              "Retailers list the same model, RAM and storage. Regional model, color, condition and warranty may be unverified; confirm each listing before buying."
+            ],
+            "match": "possible",
+            "match_notes": [
+              "Incomplete configuration; confirm specifications with the source."
+            ]
+          }
+        ],
+        "alternatives": [],
+        "total": 1,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [],
+        "recommendation_reference": {
+          "id": "6a5a7ed7b94c46f685bd15bdb96444c2",
+          "title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage"
+        }
+      }
+    },
+    {
+      "query": "phones under 50000",
+      "result_count": 0,
+      "alternative_count": 0,
+      "issues": [],
+      "response": {
+        "query": "phones under 50000",
+        "interpreted": {
+          "category": "smartphone",
+          "brand": null,
+          "family": null,
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": 50000.0,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [],
+          "accessory_type": null,
+          "title_terms": []
+        },
+        "results": [],
+        "alternatives": [],
+        "total": 0,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [],
+        "recommendation_reference": null
+      }
+    },
+    {
+      "query": "OnePlus 13",
+      "result_count": 1,
+      "alternative_count": 0,
+      "issues": [],
+      "response": {
+        "query": "OnePlus 13",
+        "interpreted": {
+          "category": "smartphone",
+          "brand": "OnePlus",
+          "family": null,
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [
+            "Unrecognized model terms are required in matching titles: 13"
+          ],
+          "accessory_type": null,
+          "title_terms": [
+            "13"
+          ]
+        },
+        "results": [
+          {
+            "id": "1c88e199ae52495d8732d4081c33dea8",
+            "title": "OnePlus 13 16GB RAM 512GB Storage",
+            "brand": "OnePlus",
+            "family": "ONEPLUS 13",
+            "model_number": null,
+            "category": "smartphone",
+            "condition": "unknown",
+            "is_demo": false,
+            "specs": {
+              "processor": "Qualcomm Snapdragon 8 Elite (3nm)",
+              "gpu": "Adreno 830",
+              "ram_gb": 16,
+              "memory_layout": null,
+              "storage_gb": 512,
+              "storage_type": null,
+              "display_inches": 6.82,
+              "resolution": "3168x1440",
+              "refresh_hz": 120,
+              "battery_mah": 6000,
+              "camera_mp": 50.0,
+              "connection": null,
+              "anc": null,
+              "battery_hours": null,
+              "capacity_mah": null,
+              "output_watts": null,
+              "ports": null,
+              "accessory_type": null,
+              "compatible_with": null,
+              "color": null,
+              "region": null
+            },
+            "offers": [
+              {
+                "id": "d66994c3b34549eba5c28cab6d875fd8",
+                "retailer": "Absolute Computer & Mobile",
+                "source_url": "https://absolutecomputer.com.np/catalogue/oneplus-13-price-in-nepal_726/",
+                "image_url": null,
+                "price": 141999.0,
+                "currency": "NPR",
+                "availability": "in_stock",
+                "warranty": "1 year, per retailer",
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T16:18:38.057205Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "1c88e199ae52495d8732d4081c33dea8",
+                "configuration_title": "OnePlus 13 16GB RAM 512GB Storage",
+                "source_specs": {
+                  "processor": "Qualcomm Snapdragon 8 Elite (3nm)",
+                  "gpu": "Adreno 830",
+                  "ram_gb": 16,
+                  "storage_gb": 512,
+                  "display_inches": 6.82,
+                  "resolution": "3168x1440",
+                  "refresh_hz": 120,
+                  "battery_mah": 6000,
+                  "camera_mp": 50.0
+                },
+                "configuration_match": "source_identity",
+                "source_note": "Cached page opened 2026-10-29: title and specification table identify 16GB/512GB, NPR 141999 including tax, 5 in stock. Region, selected color and condition unverified. Not a live stock check."
+              }
+            ],
+            "lowest_price": 141999.0,
+            "lowest_listed_price": 141999.0,
+            "source_product_ids": [
+              "1c88e199ae52495d8732d4081c33dea8"
+            ],
+            "comparison_basis": "source_identity",
+            "comparison_notes": [],
+            "match": "possible",
+            "match_notes": [
+              "Incomplete configuration; confirm specifications with the source."
+            ]
+          }
+        ],
+        "alternatives": [],
+        "total": 1,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [
+          "Unrecognized model terms are required in matching titles: 13"
+        ],
+        "recommendation_reference": {
+          "id": "1c88e199ae52495d8732d4081c33dea8",
+          "title": "OnePlus 13 16GB RAM 512GB Storage"
+        }
+      }
+    },
+    {
+      "query": "OnePlus 12",
+      "result_count": 0,
+      "alternative_count": 0,
+      "issues": [],
+      "response": {
+        "query": "OnePlus 12",
+        "interpreted": {
+          "category": "smartphone",
+          "brand": "OnePlus",
+          "family": null,
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [
+            "Unrecognized model terms are required in matching titles: 12"
+          ],
+          "accessory_type": null,
+          "title_terms": [
+            "12"
+          ]
+        },
+        "results": [],
+        "alternatives": [],
+        "total": 0,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [
+          "Unrecognized model terms are required in matching titles: 12"
+        ],
+        "recommendation_reference": null
+      }
+    },
+    {
+      "query": "iPhone 16 Pro Max",
+      "result_count": 0,
+      "alternative_count": 0,
+      "issues": [],
+      "response": {
+        "query": "iPhone 16 Pro Max",
+        "interpreted": {
+          "category": "smartphone",
+          "brand": "Apple",
+          "family": "IPHONE 16 PRO MAX",
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [],
+          "accessory_type": null,
+          "title_terms": []
+        },
+        "results": [],
+        "alternatives": [],
+        "total": 0,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [],
+        "recommendation_reference": null
+      }
+    },
+    {
+      "query": "Redmi Note 14",
+      "result_count": 0,
+      "alternative_count": 0,
+      "issues": [],
+      "response": {
+        "query": "Redmi Note 14",
+        "interpreted": {
+          "category": "smartphone",
+          "brand": null,
+          "family": null,
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [
+            "Unrecognized model terms are required in matching titles: redmi, note, 14"
+          ],
+          "accessory_type": null,
+          "title_terms": [
+            "redmi",
+            "note",
+            "14"
+          ]
+        },
+        "results": [],
+        "alternatives": [],
+        "total": 0,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [
+          "Unrecognized model terms are required in matching titles: redmi, note, 14"
+        ],
+        "recommendation_reference": null
+      }
+    },
+    {
+      "query": "Lenovo LOQ",
+      "result_count": 1,
+      "alternative_count": 0,
+      "issues": [],
+      "response": {
+        "query": "Lenovo LOQ",
+        "interpreted": {
+          "category": "laptop",
+          "brand": "Lenovo",
+          "family": "LOQ",
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [],
+          "accessory_type": null,
+          "title_terms": []
+        },
+        "results": [
+          {
+            "id": "d42d6936a4464acbb66ea9a173fccd27",
+            "title": "Lenovo LOQ 15IRX9 i5-13450HX 16GB RAM 512GB SSD RTX 4050",
+            "brand": "Lenovo",
+            "family": "LOQ 15",
+            "model_number": "15IRX9",
+            "category": "laptop",
+            "condition": "unknown",
+            "is_demo": false,
+            "specs": {
+              "processor": "I5-13450HX",
+              "gpu": "RTX 4050",
+              "ram_gb": 16,
+              "memory_layout": null,
+              "storage_gb": 512,
+              "storage_type": "SSD",
+              "display_inches": 15.6,
+              "resolution": "1920x1080",
+              "refresh_hz": 144,
+              "battery_mah": null,
+              "camera_mp": null,
+              "connection": null,
+              "anc": null,
+              "battery_hours": null,
+              "capacity_mah": null,
+              "output_watts": null,
+              "ports": null,
+              "accessory_type": null,
+              "compatible_with": null,
+              "color": null,
+              "region": null
+            },
+            "offers": [
+              {
+                "id": "4fad0fd4412047529efa853e4c606519",
+                "retailer": "InfoTechs Nepal",
+                "source_url": "https://infotechsnepal.com.np/product/lenovo-loq-15-i5-13450hx-16gb-ram-512gb-ssd-rtx-4050-15-6-inch/",
+                "image_url": null,
+                "price": 187999.0,
+                "currency": "NPR",
+                "availability": "unknown",
+                "warranty": null,
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T15:21:19.292170Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "d42d6936a4464acbb66ea9a173fccd27",
+                "configuration_title": "Lenovo LOQ 15IRX9 i5-13450HX 16GB RAM 512GB SSD RTX 4050",
+                "source_specs": {
+                  "processor": "I5-13450HX",
+                  "gpu": "RTX 4050",
+                  "ram_gb": 16,
+                  "storage_gb": 512,
+                  "storage_type": "SSD",
+                  "display_inches": 15.6,
+                  "resolution": "1920x1080",
+                  "refresh_hz": 144
+                },
+                "configuration_match": "source_identity",
+                "source_note": "Opened page shows sale price 187999 NPR and original 220000. Earlier search snippet had 184999 and out of stock; that older snippet was not used. Two memory slots do not establish installed memory layout. Stock left unknown."
+              }
+            ],
+            "lowest_price": null,
+            "lowest_listed_price": 187999.0,
+            "source_product_ids": [
+              "d42d6936a4464acbb66ea9a173fccd27"
+            ],
+            "comparison_basis": "source_identity",
+            "comparison_notes": [],
+            "match": "possible",
+            "match_notes": [
+              "Incomplete configuration; confirm specifications with the source."
+            ]
+          }
+        ],
+        "alternatives": [],
+        "total": 1,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [],
+        "recommendation_reference": {
+          "id": "d42d6936a4464acbb66ea9a173fccd27",
+          "title": "Lenovo LOQ 15IRX9 i5-13450HX 16GB RAM 512GB SSD RTX 4050"
+        }
+      }
+    },
+    {
+      "query": "lenovo loq 16gb ram 512gb ssd",
+      "result_count": 1,
+      "alternative_count": 0,
+      "issues": [],
+      "response": {
+        "query": "lenovo loq 16gb ram 512gb ssd",
+        "interpreted": {
+          "category": "laptop",
+          "brand": "Lenovo",
+          "family": "LOQ",
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": 16,
+          "storage_gb": 512,
+          "storage_type": "SSD",
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [],
+          "accessory_type": null,
+          "title_terms": []
+        },
+        "results": [
+          {
+            "id": "d42d6936a4464acbb66ea9a173fccd27",
+            "title": "Lenovo LOQ 15IRX9 i5-13450HX 16GB RAM 512GB SSD RTX 4050",
+            "brand": "Lenovo",
+            "family": "LOQ 15",
+            "model_number": "15IRX9",
+            "category": "laptop",
+            "condition": "unknown",
+            "is_demo": false,
+            "specs": {
+              "processor": "I5-13450HX",
+              "gpu": "RTX 4050",
+              "ram_gb": 16,
+              "memory_layout": null,
+              "storage_gb": 512,
+              "storage_type": "SSD",
+              "display_inches": 15.6,
+              "resolution": "1920x1080",
+              "refresh_hz": 144,
+              "battery_mah": null,
+              "camera_mp": null,
+              "connection": null,
+              "anc": null,
+              "battery_hours": null,
+              "capacity_mah": null,
+              "output_watts": null,
+              "ports": null,
+              "accessory_type": null,
+              "compatible_with": null,
+              "color": null,
+              "region": null
+            },
+            "offers": [
+              {
+                "id": "4fad0fd4412047529efa853e4c606519",
+                "retailer": "InfoTechs Nepal",
+                "source_url": "https://infotechsnepal.com.np/product/lenovo-loq-15-i5-13450hx-16gb-ram-512gb-ssd-rtx-4050-15-6-inch/",
+                "image_url": null,
+                "price": 187999.0,
+                "currency": "NPR",
+                "availability": "unknown",
+                "warranty": null,
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T15:21:19.292170Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "d42d6936a4464acbb66ea9a173fccd27",
+                "configuration_title": "Lenovo LOQ 15IRX9 i5-13450HX 16GB RAM 512GB SSD RTX 4050",
+                "source_specs": {
+                  "processor": "I5-13450HX",
+                  "gpu": "RTX 4050",
+                  "ram_gb": 16,
+                  "storage_gb": 512,
+                  "storage_type": "SSD",
+                  "display_inches": 15.6,
+                  "resolution": "1920x1080",
+                  "refresh_hz": 144
+                },
+                "configuration_match": "source_identity",
+                "source_note": "Opened page shows sale price 187999 NPR and original 220000. Earlier search snippet had 184999 and out of stock; that older snippet was not used. Two memory slots do not establish installed memory layout. Stock left unknown."
+              }
+            ],
+            "lowest_price": null,
+            "lowest_listed_price": 187999.0,
+            "source_product_ids": [
+              "d42d6936a4464acbb66ea9a173fccd27"
+            ],
+            "comparison_basis": "source_identity",
+            "comparison_notes": [],
+            "match": "possible",
+            "match_notes": [
+              "Incomplete configuration; confirm specifications with the source."
+            ]
+          }
+        ],
+        "alternatives": [],
+        "total": 1,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [],
+        "recommendation_reference": {
+          "id": "d42d6936a4464acbb66ea9a173fccd27",
+          "title": "Lenovo LOQ 15IRX9 i5-13450HX 16GB RAM 512GB SSD RTX 4050"
+        }
+      }
+    },
+    {
+      "query": "gaming laptop under 150000",
+      "result_count": 0,
+      "alternative_count": 0,
+      "issues": [],
+      "response": {
+        "query": "gaming laptop under 150000",
+        "interpreted": {
+          "category": "laptop",
+          "brand": null,
+          "family": null,
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": 150000.0,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [],
+          "accessory_type": null,
+          "title_terms": []
+        },
+        "results": [],
+        "alternatives": [],
+        "total": 0,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [],
+        "recommendation_reference": null
+      }
+    },
+    {
+      "query": "laptop 16gb ram",
+      "result_count": 1,
+      "alternative_count": 0,
+      "issues": [],
+      "response": {
+        "query": "laptop 16gb ram",
+        "interpreted": {
+          "category": "laptop",
+          "brand": null,
+          "family": null,
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": 16,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [],
+          "accessory_type": null,
+          "title_terms": []
+        },
+        "results": [
+          {
+            "id": "d42d6936a4464acbb66ea9a173fccd27",
+            "title": "Lenovo LOQ 15IRX9 i5-13450HX 16GB RAM 512GB SSD RTX 4050",
+            "brand": "Lenovo",
+            "family": "LOQ 15",
+            "model_number": "15IRX9",
+            "category": "laptop",
+            "condition": "unknown",
+            "is_demo": false,
+            "specs": {
+              "processor": "I5-13450HX",
+              "gpu": "RTX 4050",
+              "ram_gb": 16,
+              "memory_layout": null,
+              "storage_gb": 512,
+              "storage_type": "SSD",
+              "display_inches": 15.6,
+              "resolution": "1920x1080",
+              "refresh_hz": 144,
+              "battery_mah": null,
+              "camera_mp": null,
+              "connection": null,
+              "anc": null,
+              "battery_hours": null,
+              "capacity_mah": null,
+              "output_watts": null,
+              "ports": null,
+              "accessory_type": null,
+              "compatible_with": null,
+              "color": null,
+              "region": null
+            },
+            "offers": [
+              {
+                "id": "4fad0fd4412047529efa853e4c606519",
+                "retailer": "InfoTechs Nepal",
+                "source_url": "https://infotechsnepal.com.np/product/lenovo-loq-15-i5-13450hx-16gb-ram-512gb-ssd-rtx-4050-15-6-inch/",
+                "image_url": null,
+                "price": 187999.0,
+                "currency": "NPR",
+                "availability": "unknown",
+                "warranty": null,
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T15:21:19.292170Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "d42d6936a4464acbb66ea9a173fccd27",
+                "configuration_title": "Lenovo LOQ 15IRX9 i5-13450HX 16GB RAM 512GB SSD RTX 4050",
+                "source_specs": {
+                  "processor": "I5-13450HX",
+                  "gpu": "RTX 4050",
+                  "ram_gb": 16,
+                  "storage_gb": 512,
+                  "storage_type": "SSD",
+                  "display_inches": 15.6,
+                  "resolution": "1920x1080",
+                  "refresh_hz": 144
+                },
+                "configuration_match": "source_identity",
+                "source_note": "Opened page shows sale price 187999 NPR and original 220000. Earlier search snippet had 184999 and out of stock; that older snippet was not used. Two memory slots do not establish installed memory layout. Stock left unknown."
+              }
+            ],
+            "lowest_price": null,
+            "lowest_listed_price": 187999.0,
+            "source_product_ids": [
+              "d42d6936a4464acbb66ea9a173fccd27"
+            ],
+            "comparison_basis": "source_identity",
+            "comparison_notes": [],
+            "match": "possible",
+            "match_notes": [
+              "Incomplete configuration; confirm specifications with the source."
+            ]
+          }
+        ],
+        "alternatives": [],
+        "total": 1,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [],
+        "recommendation_reference": {
+          "id": "d42d6936a4464acbb66ea9a173fccd27",
+          "title": "Lenovo LOQ 15IRX9 i5-13450HX 16GB RAM 512GB SSD RTX 4050"
+        }
+      }
+    },
+    {
+      "query": "cheap laptop",
+      "result_count": 1,
+      "alternative_count": 0,
+      "issues": [],
+      "response": {
+        "query": "cheap laptop",
+        "interpreted": {
+          "category": "laptop",
+          "brand": null,
+          "family": null,
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [],
+          "accessory_type": null,
+          "title_terms": []
+        },
+        "results": [
+          {
+            "id": "d42d6936a4464acbb66ea9a173fccd27",
+            "title": "Lenovo LOQ 15IRX9 i5-13450HX 16GB RAM 512GB SSD RTX 4050",
+            "brand": "Lenovo",
+            "family": "LOQ 15",
+            "model_number": "15IRX9",
+            "category": "laptop",
+            "condition": "unknown",
+            "is_demo": false,
+            "specs": {
+              "processor": "I5-13450HX",
+              "gpu": "RTX 4050",
+              "ram_gb": 16,
+              "memory_layout": null,
+              "storage_gb": 512,
+              "storage_type": "SSD",
+              "display_inches": 15.6,
+              "resolution": "1920x1080",
+              "refresh_hz": 144,
+              "battery_mah": null,
+              "camera_mp": null,
+              "connection": null,
+              "anc": null,
+              "battery_hours": null,
+              "capacity_mah": null,
+              "output_watts": null,
+              "ports": null,
+              "accessory_type": null,
+              "compatible_with": null,
+              "color": null,
+              "region": null
+            },
+            "offers": [
+              {
+                "id": "4fad0fd4412047529efa853e4c606519",
+                "retailer": "InfoTechs Nepal",
+                "source_url": "https://infotechsnepal.com.np/product/lenovo-loq-15-i5-13450hx-16gb-ram-512gb-ssd-rtx-4050-15-6-inch/",
+                "image_url": null,
+                "price": 187999.0,
+                "currency": "NPR",
+                "availability": "unknown",
+                "warranty": null,
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T15:21:19.292170Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "d42d6936a4464acbb66ea9a173fccd27",
+                "configuration_title": "Lenovo LOQ 15IRX9 i5-13450HX 16GB RAM 512GB SSD RTX 4050",
+                "source_specs": {
+                  "processor": "I5-13450HX",
+                  "gpu": "RTX 4050",
+                  "ram_gb": 16,
+                  "storage_gb": 512,
+                  "storage_type": "SSD",
+                  "display_inches": 15.6,
+                  "resolution": "1920x1080",
+                  "refresh_hz": 144
+                },
+                "configuration_match": "source_identity",
+                "source_note": "Opened page shows sale price 187999 NPR and original 220000. Earlier search snippet had 184999 and out of stock; that older snippet was not used. Two memory slots do not establish installed memory layout. Stock left unknown."
+              }
+            ],
+            "lowest_price": null,
+            "lowest_listed_price": 187999.0,
+            "source_product_ids": [
+              "d42d6936a4464acbb66ea9a173fccd27"
+            ],
+            "comparison_basis": "source_identity",
+            "comparison_notes": [],
+            "match": "possible",
+            "match_notes": [
+              "Incomplete configuration; confirm specifications with the source."
+            ]
+          }
+        ],
+        "alternatives": [],
+        "total": 1,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [],
+        "recommendation_reference": {
+          "id": "d42d6936a4464acbb66ea9a173fccd27",
+          "title": "Lenovo LOQ 15IRX9 i5-13450HX 16GB RAM 512GB SSD RTX 4050"
+        }
+      }
+    },
+    {
+      "query": "ASUS TUF A15",
+      "result_count": 0,
+      "alternative_count": 0,
+      "issues": [],
+      "response": {
+        "query": "ASUS TUF A15",
+        "interpreted": {
+          "category": "laptop",
+          "brand": "ASUS",
+          "family": "TUF A15",
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [],
+          "accessory_type": null,
+          "title_terms": []
+        },
+        "results": [],
+        "alternatives": [],
+        "total": 0,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [],
+        "recommendation_reference": null
+      }
+    },
+    {
+      "query": "MacBook Air M3",
+      "result_count": 0,
+      "alternative_count": 0,
+      "issues": [],
+      "response": {
+        "query": "MacBook Air M3",
+        "interpreted": {
+          "category": "laptop",
+          "brand": "Apple",
+          "family": null,
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [
+            "Unrecognized model terms are required in matching titles: macbook, air, m3"
+          ],
+          "accessory_type": null,
+          "title_terms": [
+            "macbook",
+            "air",
+            "m3"
+          ]
+        },
+        "results": [],
+        "alternatives": [],
+        "total": 0,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [
+          "Unrecognized model terms are required in matching titles: macbook, air, m3"
+        ],
+        "recommendation_reference": null
+      }
+    },
+    {
+      "query": "iPad",
+      "result_count": 1,
+      "alternative_count": 0,
+      "issues": [
+        "No resolved NPR price: Apple iPad A16 11-inch"
+      ],
+      "response": {
+        "query": "iPad",
+        "interpreted": {
+          "category": "tablet",
+          "brand": "Apple",
+          "family": null,
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [
+            "Unrecognized model terms are required in matching titles: ipad"
+          ],
+          "accessory_type": null,
+          "title_terms": [
+            "ipad"
+          ]
+        },
+        "results": [
+          {
+            "id": "aaef963ac29946e68fd8c58d1c4ca28d",
+            "title": "Apple iPad A16 11-inch",
+            "brand": "Apple",
+            "family": null,
+            "model_number": null,
+            "category": "tablet",
+            "condition": "unknown",
+            "is_demo": false,
+            "specs": {
+              "processor": "Apple A16",
+              "gpu": null,
+              "ram_gb": 6,
+              "memory_layout": null,
+              "storage_gb": null,
+              "storage_type": null,
+              "display_inches": 11.0,
+              "resolution": "2360x1640",
+              "refresh_hz": null,
+              "battery_mah": null,
+              "camera_mp": null,
+              "connection": null,
+              "anc": null,
+              "battery_hours": null,
+              "capacity_mah": null,
+              "output_watts": null,
+              "ports": null,
+              "accessory_type": null,
+              "compatible_with": null,
+              "color": null,
+              "region": null
+            },
+            "offers": [
+              {
+                "id": "4ddddf076510487caae282c21fd3c3fe",
+                "retailer": "Oliz Store",
+                "source_url": "https://www.olizstore.com/product/apple-ipad-a16-11%22",
+                "image_url": null,
+                "price": null,
+                "currency": "NPR",
+                "availability": "unknown",
+                "warranty": null,
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T15:21:19.292170Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "aaef963ac29946e68fd8c58d1c4ca28d",
+                "configuration_title": "Apple iPad A16 11-inch",
+                "source_specs": {
+                  "processor": "Apple A16",
+                  "ram_gb": 6,
+                  "display_inches": 11.0,
+                  "resolution": "2360x1640"
+                },
+                "configuration_match": "source_identity",
+                "source_note": "Product page has 128/256/512 GB choices and a zero/unresolved price. Collection page shows a range, not an exact variant price. Price and capacity intentionally unknown."
+              }
+            ],
+            "lowest_price": null,
+            "lowest_listed_price": null,
+            "source_product_ids": [
+              "aaef963ac29946e68fd8c58d1c4ca28d"
+            ],
+            "comparison_basis": "source_identity",
+            "comparison_notes": [],
+            "match": "possible",
+            "match_notes": [
+              "Incomplete configuration; confirm specifications with the source."
+            ]
+          }
+        ],
+        "alternatives": [],
+        "total": 1,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [
+          "Unrecognized model terms are required in matching titles: ipad"
+        ],
+        "recommendation_reference": {
+          "id": "aaef963ac29946e68fd8c58d1c4ca28d",
+          "title": "Apple iPad A16 11-inch"
+        }
+      }
+    },
+    {
+      "query": "iPad A16",
+      "result_count": 1,
+      "alternative_count": 0,
+      "issues": [
+        "No resolved NPR price: Apple iPad A16 11-inch"
+      ],
+      "response": {
+        "query": "iPad A16",
+        "interpreted": {
+          "category": "tablet",
+          "brand": "Apple",
+          "family": null,
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [
+            "Unrecognized model terms are required in matching titles: ipad, a16"
+          ],
+          "accessory_type": null,
+          "title_terms": [
+            "ipad",
+            "a16"
+          ]
+        },
+        "results": [
+          {
+            "id": "aaef963ac29946e68fd8c58d1c4ca28d",
+            "title": "Apple iPad A16 11-inch",
+            "brand": "Apple",
+            "family": null,
+            "model_number": null,
+            "category": "tablet",
+            "condition": "unknown",
+            "is_demo": false,
+            "specs": {
+              "processor": "Apple A16",
+              "gpu": null,
+              "ram_gb": 6,
+              "memory_layout": null,
+              "storage_gb": null,
+              "storage_type": null,
+              "display_inches": 11.0,
+              "resolution": "2360x1640",
+              "refresh_hz": null,
+              "battery_mah": null,
+              "camera_mp": null,
+              "connection": null,
+              "anc": null,
+              "battery_hours": null,
+              "capacity_mah": null,
+              "output_watts": null,
+              "ports": null,
+              "accessory_type": null,
+              "compatible_with": null,
+              "color": null,
+              "region": null
+            },
+            "offers": [
+              {
+                "id": "4ddddf076510487caae282c21fd3c3fe",
+                "retailer": "Oliz Store",
+                "source_url": "https://www.olizstore.com/product/apple-ipad-a16-11%22",
+                "image_url": null,
+                "price": null,
+                "currency": "NPR",
+                "availability": "unknown",
+                "warranty": null,
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T15:21:19.292170Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "aaef963ac29946e68fd8c58d1c4ca28d",
+                "configuration_title": "Apple iPad A16 11-inch",
+                "source_specs": {
+                  "processor": "Apple A16",
+                  "ram_gb": 6,
+                  "display_inches": 11.0,
+                  "resolution": "2360x1640"
+                },
+                "configuration_match": "source_identity",
+                "source_note": "Product page has 128/256/512 GB choices and a zero/unresolved price. Collection page shows a range, not an exact variant price. Price and capacity intentionally unknown."
+              }
+            ],
+            "lowest_price": null,
+            "lowest_listed_price": null,
+            "source_product_ids": [
+              "aaef963ac29946e68fd8c58d1c4ca28d"
+            ],
+            "comparison_basis": "source_identity",
+            "comparison_notes": [],
+            "match": "possible",
+            "match_notes": [
+              "Incomplete configuration; confirm specifications with the source."
+            ]
+          }
+        ],
+        "alternatives": [],
+        "total": 1,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [
+          "Unrecognized model terms are required in matching titles: ipad, a16"
+        ],
+        "recommendation_reference": {
+          "id": "aaef963ac29946e68fd8c58d1c4ca28d",
+          "title": "Apple iPad A16 11-inch"
+        }
+      }
+    },
+    {
+      "query": "ipad cover",
+      "result_count": 1,
+      "alternative_count": 0,
+      "issues": [],
+      "response": {
+        "query": "ipad cover",
+        "interpreted": {
+          "category": "accessory",
+          "brand": null,
+          "family": null,
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [
+            "Unrecognized model terms are required in matching titles: ipad"
+          ],
+          "accessory_type": "case",
+          "title_terms": [
+            "ipad"
+          ]
+        },
+        "results": [
+          {
+            "id": "3bafb50d508d46f2b538579317d7ad4a",
+            "title": "ESR iPad A16 Case iPad 11th/10th Generation Cover with Pencil Holder",
+            "brand": "ESR",
+            "family": null,
+            "model_number": null,
+            "category": "accessory",
+            "condition": "unknown",
+            "is_demo": false,
+            "specs": {
+              "processor": null,
+              "gpu": null,
+              "ram_gb": null,
+              "memory_layout": null,
+              "storage_gb": null,
+              "storage_type": null,
+              "display_inches": null,
+              "resolution": null,
+              "refresh_hz": null,
+              "battery_mah": null,
+              "camera_mp": null,
+              "connection": null,
+              "anc": null,
+              "battery_hours": null,
+              "capacity_mah": null,
+              "output_watts": null,
+              "ports": null,
+              "accessory_type": "case",
+              "compatible_with": "iPad 10.2 (selected option; conflicts with title)",
+              "color": null,
+              "region": null
+            },
+            "offers": [
+              {
+                "id": "ef5201381872477aaa30ca286cace719",
+                "retailer": "Daraz",
+                "source_url": "https://www.daraz.com.np/products/esr-ipad-a16-case-ipad-11th10th-generation-case-20252022-vertical-stand-cover-multi-stand-angles-ultra-stable-cover-with-pencil-holder-i389150118.html",
+                "image_url": null,
+                "price": 4499.0,
+                "currency": "NPR",
+                "availability": "unknown",
+                "warranty": null,
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T15:21:19.292170Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "3bafb50d508d46f2b538579317d7ad4a",
+                "configuration_title": "ESR iPad A16 Case iPad 11th/10th Generation Cover with Pencil Holder",
+                "source_specs": {
+                  "accessory_type": "case",
+                  "compatible_with": "iPad 10.2 (selected option; conflicts with title)"
+                },
+                "configuration_match": "source_identity",
+                "source_note": "Current listed amount 4499 NPR; 4454 is a future promotion and 5499 is crossed out. Selected compatibility says iPad 10.2 despite A16 title. Not recommended as compatible with A16 without confirmation. Cached page about one month old."
+              }
+            ],
+            "lowest_price": null,
+            "lowest_listed_price": 4499.0,
+            "source_product_ids": [
+              "3bafb50d508d46f2b538579317d7ad4a"
+            ],
+            "comparison_basis": "source_identity",
+            "comparison_notes": [],
+            "match": "possible",
+            "match_notes": [
+              "Incomplete configuration; confirm specifications with the source."
+            ]
+          }
+        ],
+        "alternatives": [],
+        "total": 1,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [
+          "Unrecognized model terms are required in matching titles: ipad"
+        ],
+        "recommendation_reference": {
+          "id": "3bafb50d508d46f2b538579317d7ad4a",
+          "title": "ESR iPad A16 Case iPad 11th/10th Generation Cover with Pencil Holder"
+        }
+      }
+    },
+    {
+      "query": "Samsung A56 screen protector",
+      "result_count": 1,
+      "alternative_count": 0,
+      "issues": [],
+      "response": {
+        "query": "Samsung A56 screen protector",
+        "interpreted": {
+          "category": "accessory",
+          "brand": null,
+          "family": null,
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [
+            "Unrecognized model terms are required in matching titles: samsung, a56"
+          ],
+          "accessory_type": "screen_protector",
+          "title_terms": [
+            "samsung",
+            "a56"
+          ]
+        },
+        "results": [
+          {
+            "id": "b25f6cf1ffa6444f99f09706d5c17923",
+            "title": "3Pcs protective film for Samsung Galaxy A34 A54 A16 A15 A36 A55 A56 A25 A35 screen protector tempered glass",
+            "brand": "No Brand",
+            "family": null,
+            "model_number": null,
+            "category": "accessory",
+            "condition": "unknown",
+            "is_demo": false,
+            "specs": {
+              "processor": null,
+              "gpu": null,
+              "ram_gb": null,
+              "memory_layout": null,
+              "storage_gb": null,
+              "storage_type": null,
+              "display_inches": null,
+              "resolution": null,
+              "refresh_hz": null,
+              "battery_mah": null,
+              "camera_mp": null,
+              "connection": null,
+              "anc": null,
+              "battery_hours": null,
+              "capacity_mah": null,
+              "output_watts": null,
+              "ports": null,
+              "accessory_type": "screen_protector",
+              "compatible_with": "Samsung Galaxy A56 (selected option)",
+              "color": null,
+              "region": null
+            },
+            "offers": [
+              {
+                "id": "0f68286618f44952810506d901b1f33f",
+                "retailer": "Daraz",
+                "source_url": "https://www.daraz.com.np/products/3pcs-protective-film-for-a34-a54-a16-a15-a36-a55-a56-a25-a35-screen-protector-tempered-glass-i512933797.html",
+                "image_url": null,
+                "price": 671.0,
+                "currency": "NPR",
+                "availability": "unknown",
+                "warranty": null,
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T15:21:19.292170Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "b25f6cf1ffa6444f99f09706d5c17923",
+                "configuration_title": "3Pcs protective film for Samsung Galaxy A34 A54 A16 A15 A36 A55 A56 A25 A35 screen protector tempered glass",
+                "source_specs": {
+                  "accessory_type": "screen_protector",
+                  "compatible_with": "Samsung Galaxy A56 (selected option)"
+                },
+                "configuration_match": "source_identity",
+                "source_note": "Retailer page lists 671 NPR, selected option For Galaxy A56 and seller Buy More Save More Store. Title includes many compatible phones. Stock/condition unverified. Cached page, not live collection."
+              }
+            ],
+            "lowest_price": null,
+            "lowest_listed_price": 671.0,
+            "source_product_ids": [
+              "b25f6cf1ffa6444f99f09706d5c17923"
+            ],
+            "comparison_basis": "source_identity",
+            "comparison_notes": [],
+            "match": "possible",
+            "match_notes": [
+              "Incomplete configuration; confirm specifications with the source."
+            ]
+          }
+        ],
+        "alternatives": [],
+        "total": 1,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [
+          "Unrecognized model terms are required in matching titles: samsung, a56"
+        ],
+        "recommendation_reference": {
+          "id": "b25f6cf1ffa6444f99f09706d5c17923",
+          "title": "3Pcs protective film for Samsung Galaxy A34 A54 A16 A15 A36 A55 A56 A25 A35 screen protector tempered glass"
+        }
+      }
+    },
+    {
+      "query": "wireless earbuds",
+      "result_count": 0,
+      "alternative_count": 0,
+      "issues": [],
+      "response": {
+        "query": "wireless earbuds",
+        "interpreted": {
+          "category": "headphones",
+          "brand": null,
+          "family": null,
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [
+            "Unrecognized model terms are required in matching titles: wireless"
+          ],
+          "accessory_type": null,
+          "title_terms": [
+            "wireless"
+          ]
+        },
+        "results": [],
+        "alternatives": [],
+        "total": 0,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [
+          "Unrecognized model terms are required in matching titles: wireless"
+        ],
+        "recommendation_reference": null
+      }
+    },
+    {
+      "query": "AirPods Pro 2",
+      "result_count": 0,
+      "alternative_count": 0,
+      "issues": [],
+      "response": {
+        "query": "AirPods Pro 2",
+        "interpreted": {
+          "category": "headphones",
+          "brand": "Apple",
+          "family": null,
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [
+            "Unrecognized model terms are required in matching titles: airpods, pro, 2"
+          ],
+          "accessory_type": null,
+          "title_terms": [
+            "airpods",
+            "pro",
+            "2"
+          ]
+        },
+        "results": [],
+        "alternatives": [],
+        "total": 0,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [
+          "Unrecognized model terms are required in matching titles: airpods, pro, 2"
+        ],
+        "recommendation_reference": null
+      }
+    },
+    {
+      "query": "power bank 20000mah",
+      "result_count": 0,
+      "alternative_count": 0,
+      "issues": [],
+      "response": {
+        "query": "power bank 20000mah",
+        "interpreted": {
+          "category": "power_bank",
+          "brand": null,
+          "family": null,
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [
+            "Unrecognized model terms are required in matching titles: 20000mah"
+          ],
+          "accessory_type": null,
+          "title_terms": [
+            "20000mah"
+          ]
+        },
+        "results": [],
+        "alternatives": [],
+        "total": 0,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [
+          "Unrecognized model terms are required in matching titles: 20000mah"
+        ],
+        "recommendation_reference": null
+      }
+    },
+    {
+      "query": "bluetooth speaker",
+      "result_count": 0,
+      "alternative_count": 0,
+      "issues": [],
+      "response": {
+        "query": "bluetooth speaker",
+        "interpreted": {
+          "category": null,
+          "brand": null,
+          "family": null,
+          "model_number": null,
+          "processor": null,
+          "gpu": null,
+          "ram_gb": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [
+            "Unrecognized terms are searched in product titles. Refine with the structured filters."
+          ],
+          "accessory_type": null,
+          "title_terms": [
+            "bluetooth",
+            "speaker"
+          ]
+        },
+        "results": [],
+        "alternatives": [],
+        "total": 0,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [
+          "Unrecognized terms are searched in product titles. Refine with the structured filters."
+        ],
+        "recommendation_reference": null
+      }
+    }
+  ],
+  "method": "Actual FastAPI routes/search/ingestion with isolated in-memory SQLite and saved retailer observations. No response mocks or synthetic seed data. Not a running-site, browser, PostgreSQL, or fresh-retailer test.",
+  "imported_snapshot_records": 14,
+  "snapshot_observation_times": [
+    "2026-10-29T15:21:19.292170+00:00",
+    "2026-10-29T15:53:10.044965+00:00",
+    "2026-10-29T16:18:38.057205+00:00"
+  ],
+  "health": {
+    "status": "ok",
+    "data_mode": "live"
+  },
+  "sources": {
+    "data_mode": "live",
+    "sources": [
+      {
+        "id": "yetideal",
+        "name": "YetiDeal",
+        "domain": "yetideal.com",
+        "is_demo": false
+      },
+      {
+        "id": "infotechs-nepal",
+        "name": "InfoTechs Nepal",
+        "domain": "infotechsnepal.com.np",
+        "is_demo": false
+      },
+      {
+        "id": "daraz",
+        "name": "Daraz",
+        "domain": "www.daraz.com.np",
+        "is_demo": false
+      },
+      {
+        "id": "oliz-store",
+        "name": "Oliz Store",
+        "domain": "www.olizstore.com",
+        "is_demo": false
+      },
+      {
+        "id": "mission-technologies",
+        "name": "Mission Technologies",
+        "domain": "missiontechnologies.com.np",
+        "is_demo": false
+      },
+      {
+        "id": "absolute-computer",
+        "name": "Absolute Computer & Mobile",
+        "domain": "absolutecomputer.com.np",
+        "is_demo": false
+      },
+      {
+        "id": "dealayo",
+        "name": "DealAyo",
+        "domain": "dealayo.com",
+        "is_demo": false
+      },
+      {
+        "id": "fatafat-sewa",
+        "name": "Fatafat Sewa",
+        "domain": "fatafatsewa.com",
+        "is_demo": false
+      }
+    ],
+    "jobs": [],
+    "notice": "Only explicitly configured and approved sources are collected."
+  },
+  "product_details": {
+    "d031764c640840ba8b0aab1d4f3252e1": {
+      "detail": {
+        "id": "d031764c640840ba8b0aab1d4f3252e1",
+        "title": "Samsung Galaxy S25 12GB RAM 256GB Storage",
+        "brand": "Samsung",
+        "family": "GALAXY S25",
+        "model_number": null,
+        "category": "smartphone",
+        "condition": "unknown",
+        "is_demo": false,
+        "specs": {
+          "processor": "Snapdragon 8 Elite for Galaxy",
+          "gpu": null,
+          "ram_gb": 12,
+          "memory_layout": null,
+          "storage_gb": 256,
+          "storage_type": null,
+          "display_inches": 6.2,
+          "resolution": null,
+          "refresh_hz": 120,
+          "battery_mah": 4000,
+          "camera_mp": 50.0,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": "Corel Red",
+          "region": null
+        },
+        "offers": [
+          {
+            "id": "ba291a98624449b0bb2507a4b64af37b",
+            "retailer": "DealAyo",
+            "source_url": "https://dealayo.com/samsung-galaxy-s25-12gb-ram-256gb-storage-smartphone.html",
+            "image_url": null,
+            "price": 114999.0,
+            "currency": "NPR",
+            "availability": "out_of_stock",
+            "warranty": null,
+            "quality": "web_snapshot",
+            "checked_at": "2026-10-29T16:18:38.057205Z",
+            "freshness": "unverified_snapshot",
+            "is_demo": false,
+            "product_id": "7433fe3ae16b47998a3cdc7fc0b910c5",
+            "configuration_title": "Samsung Galaxy S25 12GB RAM 256GB Storage",
+            "source_specs": {
+              "ram_gb": 12,
+              "storage_gb": 256
+            },
+            "configuration_match": "named_configuration",
+            "source_note": "Observed on cached retailer collection https://dealayo.com/featured/s25-series.html on 2026-10-29: exact 12/256 title, NPR 114999, explicitly out of stock. Product URL comes from its link; product detail could not be fetched. Regional model and color unverified."
+          },
+          {
+            "id": "14aefaa99b3e413f864ef0d38284b786",
+            "retailer": "Fatafat Sewa",
+            "source_url": "https://fatafatsewa.com/product-detail/samsung-galaxy-s25-5g-price-in-nepal",
+            "image_url": null,
+            "price": 114999.0,
+            "currency": "NPR",
+            "availability": "out_of_stock",
+            "warranty": null,
+            "quality": "web_snapshot",
+            "checked_at": "2026-10-29T16:18:38.057205Z",
+            "freshness": "unverified_snapshot",
+            "is_demo": false,
+            "product_id": "d031764c640840ba8b0aab1d4f3252e1",
+            "configuration_title": "Samsung Galaxy S25 12GB RAM 256GB Storage",
+            "source_specs": {
+              "processor": "Snapdragon 8 Elite for Galaxy",
+              "ram_gb": 12,
+              "storage_gb": 256,
+              "display_inches": 6.2,
+              "refresh_hz": 120,
+              "battery_mah": 4000,
+              "camera_mp": 50.0,
+              "color": "Corel Red"
+            },
+            "configuration_match": "named_configuration",
+            "source_note": "Cached page opened 2026-10-29: exact 12+256 title and highlights; full price NPR 114999, not NPR 50000 booking amount. Explicitly out of stock. Selected color is written as Corel Red by the retailer; confirm color and regional model. Earlier search snippets had conflicting chip details; only the opened page highlights were used."
+          }
+        ],
+        "lowest_price": null,
+        "lowest_listed_price": null,
+        "source_product_ids": [
+          "7433fe3ae16b47998a3cdc7fc0b910c5",
+          "d031764c640840ba8b0aab1d4f3252e1"
+        ],
+        "comparison_basis": "named_configuration",
+        "comparison_notes": [
+          "Retailers list the same model, RAM and storage. Regional model, color, condition and warranty may be unverified; confirm each listing before buying."
+        ],
+        "match": null,
+        "match_notes": []
+      },
+      "/offers": [
+        {
+          "id": "ba291a98624449b0bb2507a4b64af37b",
+          "retailer": "DealAyo",
+          "source_url": "https://dealayo.com/samsung-galaxy-s25-12gb-ram-256gb-storage-smartphone.html",
+          "image_url": null,
+          "price": 114999.0,
+          "currency": "NPR",
+          "availability": "out_of_stock",
+          "warranty": null,
+          "quality": "web_snapshot",
+          "checked_at": "2026-10-29T16:18:38.057205Z",
+          "freshness": "unverified_snapshot",
+          "is_demo": false,
+          "product_id": "7433fe3ae16b47998a3cdc7fc0b910c5",
+          "configuration_title": "Samsung Galaxy S25 12GB RAM 256GB Storage",
+          "source_specs": {
+            "ram_gb": 12,
+            "storage_gb": 256
+          },
+          "configuration_match": "named_configuration",
+          "source_note": "Observed on cached retailer collection https://dealayo.com/featured/s25-series.html on 2026-10-29: exact 12/256 title, NPR 114999, explicitly out of stock. Product URL comes from its link; product detail could not be fetched. Regional model and color unverified."
+        },
+        {
+          "id": "14aefaa99b3e413f864ef0d38284b786",
+          "retailer": "Fatafat Sewa",
+          "source_url": "https://fatafatsewa.com/product-detail/samsung-galaxy-s25-5g-price-in-nepal",
+          "image_url": null,
+          "price": 114999.0,
+          "currency": "NPR",
+          "availability": "out_of_stock",
+          "warranty": null,
+          "quality": "web_snapshot",
+          "checked_at": "2026-10-29T16:18:38.057205Z",
+          "freshness": "unverified_snapshot",
+          "is_demo": false,
+          "product_id": "d031764c640840ba8b0aab1d4f3252e1",
+          "configuration_title": "Samsung Galaxy S25 12GB RAM 256GB Storage",
+          "source_specs": {
+            "processor": "Snapdragon 8 Elite for Galaxy",
+            "ram_gb": 12,
+            "storage_gb": 256,
+            "display_inches": 6.2,
+            "refresh_hz": 120,
+            "battery_mah": 4000,
+            "camera_mp": 50.0,
+            "color": "Corel Red"
+          },
+          "configuration_match": "named_configuration",
+          "source_note": "Cached page opened 2026-10-29: exact 12+256 title and highlights; full price NPR 114999, not NPR 50000 booking amount. Explicitly out of stock. Selected color is written as Corel Red by the retailer; confirm color and regional model. Earlier search snippets had conflicting chip details; only the opened page highlights were used."
+        }
+      ],
+      "/alternatives": [],
+      "/price-history": {
+        "observations": [
+          {
+            "listing_id": "ba291a98624449b0bb2507a4b64af37b",
+            "retailer_id": "dealayo",
+            "price": 114999.0,
+            "currency": "NPR",
+            "observed_at": "2026-10-29T16:18:38.057205"
+          },
+          {
+            "listing_id": "14aefaa99b3e413f864ef0d38284b786",
+            "retailer_id": "fatafat-sewa",
+            "price": 114999.0,
+            "currency": "NPR",
+            "observed_at": "2026-10-29T16:18:38.057205"
+          }
+        ],
+        "sufficient_history": false,
+        "message": "Price history needs observations from at least two different times."
+      }
+    },
+    "a9be1b92d41d46a09540d62d9b0a2226": {
+      "detail": {
+        "id": "a9be1b92d41d46a09540d62d9b0a2226",
+        "title": "Samsung Galaxy S25 Ultra 12GB RAM 256GB Storage",
+        "brand": "Samsung",
+        "family": "GALAXY S25 ULTRA",
+        "model_number": null,
+        "category": "smartphone",
+        "condition": "unknown",
+        "is_demo": false,
+        "specs": {
+          "processor": "Qualcomm Snapdragon 8 Elite for Galaxy",
+          "gpu": "Adreno 830",
+          "ram_gb": 12,
+          "memory_layout": null,
+          "storage_gb": 256,
+          "storage_type": null,
+          "display_inches": 6.9,
+          "resolution": "3120x1440",
+          "refresh_hz": 120,
+          "battery_mah": 5000,
+          "camera_mp": 200.0,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "offers": [
+          {
+            "id": "e266211f5c7e455ab31015ffcf481b76",
+            "retailer": "Mission Technologies",
+            "source_url": "https://missiontechnologies.com.np/products/samsung-galaxy-s25-ultra-12gb-ram-256gb-storage",
+            "image_url": null,
+            "price": 182800.0,
+            "currency": "NPR",
+            "availability": "in_stock",
+            "warranty": null,
+            "quality": "web_snapshot",
+            "checked_at": "2026-10-29T16:18:38.057205Z",
+            "freshness": "unverified_snapshot",
+            "is_demo": false,
+            "product_id": "d5631218d9a94540b873aa7be1595a63",
+            "configuration_title": "Samsung Galaxy S25 Ultra 12GB RAM 256GB Storage",
+            "source_specs": {
+              "ram_gb": 12,
+              "storage_gb": 256
+            },
+            "configuration_match": "named_configuration",
+            "source_note": "Cached page opened 2026-10-29: title specifies 12/256; price NPR 182800; page says 10 in stock. WARNING: description lists conflicting processors (Snapdragon 8 Gen 4 / Exynos 2400). Processor details are excluded and must be confirmed with the retailer. Region, color and condition unverified; not a live stock check."
+          },
+          {
+            "id": "86d3b8f3a1184b47b0d01a87b4ddc735",
+            "retailer": "Absolute Computer & Mobile",
+            "source_url": "https://absolutecomputer.com.np/catalogue/samsung-galaxy-s25-ultra_722/",
+            "image_url": null,
+            "price": 184999.0,
+            "currency": "NPR",
+            "availability": "in_stock",
+            "warranty": "1 year, per retailer",
+            "quality": "web_snapshot",
+            "checked_at": "2026-10-29T16:18:38.057205Z",
+            "freshness": "unverified_snapshot",
+            "is_demo": false,
+            "product_id": "6a65b73adbf44d25a6af9e1582242537",
+            "configuration_title": "Samsung Galaxy S25 Ultra 12GB RAM 256GB Storage",
+            "source_specs": {
+              "processor": "Qualcomm Snapdragon 8 Elite (3nm)",
+              "gpu": "Adreno 830",
+              "ram_gb": 12,
+              "storage_gb": 256,
+              "display_inches": 6.9,
+              "resolution": "3120x1440",
+              "battery_mah": 5000,
+              "camera_mp": 200.0
+            },
+            "configuration_match": "named_configuration",
+            "source_note": "Cached page opened 2026-10-29: 12+256 title, NPR 184999 including tax, 4 in stock. Regional model and selected color unverified. Processor branding differs from the InfoTechs listing; confirm the exact model before purchase. Not a live stock check."
+          },
+          {
+            "id": "bc0c92ad7ffe43b2a2c73cfb6773661c",
+            "retailer": "DealAyo",
+            "source_url": "https://dealayo.com/samsung-galaxy-s25-ultra-12gb-ram-256gb-storage-smartphone.html",
+            "image_url": null,
+            "price": 184999.0,
+            "currency": "NPR",
+            "availability": "unknown",
+            "warranty": null,
+            "quality": "web_snapshot",
+            "checked_at": "2026-10-29T16:18:38.057205Z",
+            "freshness": "unverified_snapshot",
+            "is_demo": false,
+            "product_id": "ab15d3373b074e7b97d0d3b86a294d35",
+            "configuration_title": "Samsung Galaxy S25 Ultra 12GB RAM 256GB Storage",
+            "source_specs": {
+              "ram_gb": 12,
+              "storage_gb": 256
+            },
+            "configuration_match": "named_configuration",
+            "source_note": "Observed on cached retailer collection https://dealayo.com/featured/s25-series.html on 2026-10-29. Collection explicitly lists 12/256 and NPR 184999. Product URL comes from its link; product detail could not be fetched. Add to Cart is not explicit stock confirmation. Regional model and color unverified."
+          },
+          {
+            "id": "0119b75aafe043e19ccedbbfc3618f5c",
+            "retailer": "InfoTechs Nepal",
+            "source_url": "https://infotechsnepal.com.np/product/samsung-galaxy-s25-ultra-12gb-ram-256gb-storage-octa-core-processor-adreno-830-6-9-dynamic-ltpo-amoled-2x-display/",
+            "image_url": null,
+            "price": 184999.0,
+            "currency": "NPR",
+            "availability": "unknown",
+            "warranty": "1 year; manufacturing defects only, per retailer",
+            "quality": "web_snapshot",
+            "checked_at": "2026-10-29T15:53:10.044965Z",
+            "freshness": "unverified_snapshot",
+            "is_demo": false,
+            "product_id": "a9be1b92d41d46a09540d62d9b0a2226",
+            "configuration_title": "Samsung Galaxy S25 Ultra 12GB RAM 256GB Storage",
+            "source_specs": {
+              "processor": "Qualcomm Snapdragon 8 Elite for Galaxy",
+              "gpu": "Adreno 830",
+              "ram_gb": 12,
+              "storage_gb": 256,
+              "display_inches": 6.9,
+              "resolution": "3120x1440",
+              "refresh_hz": 120,
+              "battery_mah": 5000,
+              "camera_mp": 200.0
+            },
+            "configuration_match": "named_configuration",
+            "source_note": "Product page opened on 2026-10-29 through web browsing; source reported cached yesterday. Title and specification table explicitly identify 12GB RAM / 256GB. Current price 184999 NPR; old price 200000 excluded. Buy Now is not explicit stock. Regional model identifier, selected color and condition not verified. Cached observation, not a direct live collector result."
+          }
+        ],
+        "lowest_price": 182800.0,
+        "lowest_listed_price": 182800.0,
+        "source_product_ids": [
+          "6a65b73adbf44d25a6af9e1582242537",
+          "a9be1b92d41d46a09540d62d9b0a2226",
+          "ab15d3373b074e7b97d0d3b86a294d35",
+          "d5631218d9a94540b873aa7be1595a63"
+        ],
+        "comparison_basis": "named_configuration",
+        "comparison_notes": [
+          "Retailers list the same model, RAM and storage. Regional model, color, condition and warranty may be unverified; confirm each listing before buying."
+        ],
+        "match": null,
+        "match_notes": []
+      },
+      "/offers": [
+        {
+          "id": "e266211f5c7e455ab31015ffcf481b76",
+          "retailer": "Mission Technologies",
+          "source_url": "https://missiontechnologies.com.np/products/samsung-galaxy-s25-ultra-12gb-ram-256gb-storage",
+          "image_url": null,
+          "price": 182800.0,
+          "currency": "NPR",
+          "availability": "in_stock",
+          "warranty": null,
+          "quality": "web_snapshot",
+          "checked_at": "2026-10-29T16:18:38.057205Z",
+          "freshness": "unverified_snapshot",
+          "is_demo": false,
+          "product_id": "d5631218d9a94540b873aa7be1595a63",
+          "configuration_title": "Samsung Galaxy S25 Ultra 12GB RAM 256GB Storage",
+          "source_specs": {
+            "ram_gb": 12,
+            "storage_gb": 256
+          },
+          "configuration_match": "named_configuration",
+          "source_note": "Cached page opened 2026-10-29: title specifies 12/256; price NPR 182800; page says 10 in stock. WARNING: description lists conflicting processors (Snapdragon 8 Gen 4 / Exynos 2400). Processor details are excluded and must be confirmed with the retailer. Region, color and condition unverified; not a live stock check."
+        },
+        {
+          "id": "86d3b8f3a1184b47b0d01a87b4ddc735",
+          "retailer": "Absolute Computer & Mobile",
+          "source_url": "https://absolutecomputer.com.np/catalogue/samsung-galaxy-s25-ultra_722/",
+          "image_url": null,
+          "price": 184999.0,
+          "currency": "NPR",
+          "availability": "in_stock",
+          "warranty": "1 year, per retailer",
+          "quality": "web_snapshot",
+          "checked_at": "2026-10-29T16:18:38.057205Z",
+          "freshness": "unverified_snapshot",
+          "is_demo": false,
+          "product_id": "6a65b73adbf44d25a6af9e1582242537",
+          "configuration_title": "Samsung Galaxy S25 Ultra 12GB RAM 256GB Storage",
+          "source_specs": {
+            "processor": "Qualcomm Snapdragon 8 Elite (3nm)",
+            "gpu": "Adreno 830",
+            "ram_gb": 12,
+            "storage_gb": 256,
+            "display_inches": 6.9,
+            "resolution": "3120x1440",
+            "battery_mah": 5000,
+            "camera_mp": 200.0
+          },
+          "configuration_match": "named_configuration",
+          "source_note": "Cached page opened 2026-10-29: 12+256 title, NPR 184999 including tax, 4 in stock. Regional model and selected color unverified. Processor branding differs from the InfoTechs listing; confirm the exact model before purchase. Not a live stock check."
+        },
+        {
+          "id": "bc0c92ad7ffe43b2a2c73cfb6773661c",
+          "retailer": "DealAyo",
+          "source_url": "https://dealayo.com/samsung-galaxy-s25-ultra-12gb-ram-256gb-storage-smartphone.html",
+          "image_url": null,
+          "price": 184999.0,
+          "currency": "NPR",
+          "availability": "unknown",
+          "warranty": null,
+          "quality": "web_snapshot",
+          "checked_at": "2026-10-29T16:18:38.057205Z",
+          "freshness": "unverified_snapshot",
+          "is_demo": false,
+          "product_id": "ab15d3373b074e7b97d0d3b86a294d35",
+          "configuration_title": "Samsung Galaxy S25 Ultra 12GB RAM 256GB Storage",
+          "source_specs": {
+            "ram_gb": 12,
+            "storage_gb": 256
+          },
+          "configuration_match": "named_configuration",
+          "source_note": "Observed on cached retailer collection https://dealayo.com/featured/s25-series.html on 2026-10-29. Collection explicitly lists 12/256 and NPR 184999. Product URL comes from its link; product detail could not be fetched. Add to Cart is not explicit stock confirmation. Regional model and color unverified."
+        },
+        {
+          "id": "0119b75aafe043e19ccedbbfc3618f5c",
+          "retailer": "InfoTechs Nepal",
+          "source_url": "https://infotechsnepal.com.np/product/samsung-galaxy-s25-ultra-12gb-ram-256gb-storage-octa-core-processor-adreno-830-6-9-dynamic-ltpo-amoled-2x-display/",
+          "image_url": null,
+          "price": 184999.0,
+          "currency": "NPR",
+          "availability": "unknown",
+          "warranty": "1 year; manufacturing defects only, per retailer",
+          "quality": "web_snapshot",
+          "checked_at": "2026-10-29T15:53:10.044965Z",
+          "freshness": "unverified_snapshot",
+          "is_demo": false,
+          "product_id": "a9be1b92d41d46a09540d62d9b0a2226",
+          "configuration_title": "Samsung Galaxy S25 Ultra 12GB RAM 256GB Storage",
+          "source_specs": {
+            "processor": "Qualcomm Snapdragon 8 Elite for Galaxy",
+            "gpu": "Adreno 830",
+            "ram_gb": 12,
+            "storage_gb": 256,
+            "display_inches": 6.9,
+            "resolution": "3120x1440",
+            "refresh_hz": 120,
+            "battery_mah": 5000,
+            "camera_mp": 200.0
+          },
+          "configuration_match": "named_configuration",
+          "source_note": "Product page opened on 2026-10-29 through web browsing; source reported cached yesterday. Title and specification table explicitly identify 12GB RAM / 256GB. Current price 184999 NPR; old price 200000 excluded. Buy Now is not explicit stock. Regional model identifier, selected color and condition not verified. Cached observation, not a direct live collector result."
+        }
+      ],
+      "/alternatives": [
+        {
+          "product": {
+            "id": "1c88e199ae52495d8732d4081c33dea8",
+            "title": "OnePlus 13 16GB RAM 512GB Storage",
+            "brand": "OnePlus",
+            "family": "ONEPLUS 13",
+            "model_number": null,
+            "category": "smartphone",
+            "condition": "unknown",
+            "is_demo": false,
+            "specs": {
+              "processor": "Qualcomm Snapdragon 8 Elite (3nm)",
+              "gpu": "Adreno 830",
+              "ram_gb": 16,
+              "memory_layout": null,
+              "storage_gb": 512,
+              "storage_type": null,
+              "display_inches": 6.82,
+              "resolution": "3168x1440",
+              "refresh_hz": 120,
+              "battery_mah": 6000,
+              "camera_mp": 50.0,
+              "connection": null,
+              "anc": null,
+              "battery_hours": null,
+              "capacity_mah": null,
+              "output_watts": null,
+              "ports": null,
+              "accessory_type": null,
+              "compatible_with": null,
+              "color": null,
+              "region": null
+            },
+            "offers": [
+              {
+                "id": "d66994c3b34549eba5c28cab6d875fd8",
+                "retailer": "Absolute Computer & Mobile",
+                "source_url": "https://absolutecomputer.com.np/catalogue/oneplus-13-price-in-nepal_726/",
+                "image_url": null,
+                "price": 141999.0,
+                "currency": "NPR",
+                "availability": "in_stock",
+                "warranty": "1 year, per retailer",
+                "quality": "web_snapshot",
+                "checked_at": "2026-10-29T16:18:38.057205Z",
+                "freshness": "unverified_snapshot",
+                "is_demo": false,
+                "product_id": "1c88e199ae52495d8732d4081c33dea8",
+                "configuration_title": "OnePlus 13 16GB RAM 512GB Storage",
+                "source_specs": {
+                  "processor": "Qualcomm Snapdragon 8 Elite (3nm)",
+                  "gpu": "Adreno 830",
+                  "ram_gb": 16,
+                  "storage_gb": 512,
+                  "display_inches": 6.82,
+                  "resolution": "3168x1440",
+                  "refresh_hz": 120,
+                  "battery_mah": 6000,
+                  "camera_mp": 50.0
+                },
+                "configuration_match": "source_identity",
+                "source_note": "Cached page opened 2026-10-29: title and specification table identify 16GB/512GB, NPR 141999 including tax, 5 in stock. Region, selected color and condition unverified. Not a live stock check."
+              }
+            ],
+            "lowest_price": 141999.0,
+            "lowest_listed_price": 141999.0,
+            "source_product_ids": [
+              "1c88e199ae52495d8732d4081c33dea8"
+            ],
+            "comparison_basis": "source_identity",
+            "comparison_notes": [],
+            "match": null,
+            "match_notes": []
+          },
+          "score": 80,
+          "reasons": [
+            "Passes processor-family, memory, screen-size and price-range checks.",
+            "Same processor family; vendor tuning and clock speeds may differ."
+          ],
+          "differences": [
+            "Processor version: Qualcomm Snapdragon 8 Elite (3nm) vs Qualcomm Snapdragon 8 Elite for Galaxy; equal performance is not claimed.",
+            "ram gb: 16 vs requested 12",
+            "storage gb: 512 vs requested 256",
+            "display inches: 6.82 vs requested 6.9",
+            "resolution: 3168x1440 vs 3120x1440",
+            "battery mah: 6000 vs requested 5000",
+            "camera mp: 50.0 vs requested 200.0",
+            "NPR 40,801 less than reference offer"
+          ]
+        }
+      ],
+      "/price-history": {
+        "observations": [
+          {
+            "listing_id": "0119b75aafe043e19ccedbbfc3618f5c",
+            "retailer_id": "infotechs-nepal",
+            "price": 184999.0,
+            "currency": "NPR",
+            "observed_at": "2026-10-29T15:53:10.044965"
+          },
+          {
+            "listing_id": "86d3b8f3a1184b47b0d01a87b4ddc735",
+            "retailer_id": "absolute-computer",
+            "price": 184999.0,
+            "currency": "NPR",
+            "observed_at": "2026-10-29T16:18:38.057205"
+          },
+          {
+            "listing_id": "bc0c92ad7ffe43b2a2c73cfb6773661c",
+            "retailer_id": "dealayo",
+            "price": 184999.0,
+            "currency": "NPR",
+            "observed_at": "2026-10-29T16:18:38.057205"
+          },
+          {
+            "listing_id": "e266211f5c7e455ab31015ffcf481b76",
+            "retailer_id": "mission-technologies",
+            "price": 182800.0,
+            "currency": "NPR",
+            "observed_at": "2026-10-29T16:18:38.057205"
+          }
+        ],
+        "sufficient_history": false,
+        "message": "Price history needs observations from at least two different times."
+      }
+    },
+    "6a5a7ed7b94c46f685bd15bdb96444c2": {
+      "detail": {
+        "id": "6a5a7ed7b94c46f685bd15bdb96444c2",
+        "title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+        "brand": "Samsung",
+        "family": "GALAXY A56",
+        "model_number": null,
+        "category": "smartphone",
+        "condition": "unknown",
+        "is_demo": false,
+        "specs": {
+          "processor": "Exynos 1580",
+          "gpu": null,
+          "ram_gb": 8,
+          "memory_layout": null,
+          "storage_gb": 256,
+          "storage_type": null,
+          "display_inches": 6.7,
+          "resolution": "2340x1080",
+          "refresh_hz": 120,
+          "battery_mah": 5000,
+          "camera_mp": 50.0,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "offers": [
+          {
+            "id": "177f2f8c83c040a3bc816df40bbe7f1c",
+            "retailer": "InfoTechs Nepal",
+            "source_url": "https://infotechsnepal.com.np/product/samsung-galaxy-a56-5g-256gb-octa-core-high-performance-8gb-ram-256gb-storage-6-7-inch/",
+            "image_url": null,
+            "price": 71999.0,
+            "currency": "NPR",
+            "availability": "unknown",
+            "warranty": null,
+            "quality": "web_snapshot",
+            "checked_at": "2026-10-29T15:21:19.292170Z",
+            "freshness": "unverified_snapshot",
+            "is_demo": false,
+            "product_id": "6a5a7ed7b94c46f685bd15bdb96444c2",
+            "configuration_title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+            "source_specs": {
+              "processor": "Exynos 1580",
+              "ram_gb": 8,
+              "storage_gb": 256,
+              "display_inches": 6.7,
+              "resolution": "2340x1080",
+              "refresh_hz": 120,
+              "battery_mah": 5000,
+              "camera_mp": 50.0
+            },
+            "configuration_match": "named_configuration",
+            "source_note": "Opened page shows 71999 NPR and Buy Now; stock is not explicitly confirmed. Storage/RAM from title, not Max Memory. No manufacturer model number or selected color confirmed. Web cache age three days."
+          },
+          {
+            "id": "6bf9650a1ff340baa6f515ea2f51d6cb",
+            "retailer": "YetiDeal",
+            "source_url": "https://yetideal.com/products/samsung-galaxy-a56-5g-8gb-ram-256gb-storage-120hz-super-amoled-50mp-camera",
+            "image_url": null,
+            "price": 71999.0,
+            "currency": "NPR",
+            "availability": "in_stock",
+            "warranty": null,
+            "quality": "web_snapshot",
+            "checked_at": "2026-10-29T15:21:19.292170Z",
+            "freshness": "unverified_snapshot",
+            "is_demo": false,
+            "product_id": "9c126d0ba0f64ea69435a63681e2ad18",
+            "configuration_title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+            "source_specs": {
+              "processor": "Exynos 1580",
+              "ram_gb": 8,
+              "storage_gb": 256,
+              "display_inches": 6.7,
+              "refresh_hz": 120,
+              "battery_mah": 5000,
+              "camera_mp": 50.0
+            },
+            "configuration_match": "named_configuration",
+            "source_note": "Opened retailer page: price 71999 NPR and explicit In Stock. Generic description also lists other capacities; title identifies this 8/256 offer. Web cache age about two weeks; not a direct live fetch."
+          }
+        ],
+        "lowest_price": 71999.0,
+        "lowest_listed_price": 71999.0,
+        "source_product_ids": [
+          "6a5a7ed7b94c46f685bd15bdb96444c2",
+          "9c126d0ba0f64ea69435a63681e2ad18"
+        ],
+        "comparison_basis": "named_configuration",
+        "comparison_notes": [
+          "Retailers list the same model, RAM and storage. Regional model, color, condition and warranty may be unverified; confirm each listing before buying."
+        ],
+        "match": null,
+        "match_notes": []
+      },
+      "/offers": [
+        {
+          "id": "177f2f8c83c040a3bc816df40bbe7f1c",
+          "retailer": "InfoTechs Nepal",
+          "source_url": "https://infotechsnepal.com.np/product/samsung-galaxy-a56-5g-256gb-octa-core-high-performance-8gb-ram-256gb-storage-6-7-inch/",
+          "image_url": null,
+          "price": 71999.0,
+          "currency": "NPR",
+          "availability": "unknown",
+          "warranty": null,
+          "quality": "web_snapshot",
+          "checked_at": "2026-10-29T15:21:19.292170Z",
+          "freshness": "unverified_snapshot",
+          "is_demo": false,
+          "product_id": "6a5a7ed7b94c46f685bd15bdb96444c2",
+          "configuration_title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+          "source_specs": {
+            "processor": "Exynos 1580",
+            "ram_gb": 8,
+            "storage_gb": 256,
+            "display_inches": 6.7,
+            "resolution": "2340x1080",
+            "refresh_hz": 120,
+            "battery_mah": 5000,
+            "camera_mp": 50.0
+          },
+          "configuration_match": "named_configuration",
+          "source_note": "Opened page shows 71999 NPR and Buy Now; stock is not explicitly confirmed. Storage/RAM from title, not Max Memory. No manufacturer model number or selected color confirmed. Web cache age three days."
+        },
+        {
+          "id": "6bf9650a1ff340baa6f515ea2f51d6cb",
+          "retailer": "YetiDeal",
+          "source_url": "https://yetideal.com/products/samsung-galaxy-a56-5g-8gb-ram-256gb-storage-120hz-super-amoled-50mp-camera",
+          "image_url": null,
+          "price": 71999.0,
+          "currency": "NPR",
+          "availability": "in_stock",
+          "warranty": null,
+          "quality": "web_snapshot",
+          "checked_at": "2026-10-29T15:21:19.292170Z",
+          "freshness": "unverified_snapshot",
+          "is_demo": false,
+          "product_id": "9c126d0ba0f64ea69435a63681e2ad18",
+          "configuration_title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+          "source_specs": {
+            "processor": "Exynos 1580",
+            "ram_gb": 8,
+            "storage_gb": 256,
+            "display_inches": 6.7,
+            "refresh_hz": 120,
+            "battery_mah": 5000,
+            "camera_mp": 50.0
+          },
+          "configuration_match": "named_configuration",
+          "source_note": "Opened retailer page: price 71999 NPR and explicit In Stock. Generic description also lists other capacities; title identifies this 8/256 offer. Web cache age about two weeks; not a direct live fetch."
+        }
+      ],
+      "/alternatives": [],
+      "/price-history": {
+        "observations": [
+          {
+            "listing_id": "177f2f8c83c040a3bc816df40bbe7f1c",
+            "retailer_id": "infotechs-nepal",
+            "price": 71999.0,
+            "currency": "NPR",
+            "observed_at": "2026-10-29T15:21:19.292170"
+          },
+          {
+            "listing_id": "6bf9650a1ff340baa6f515ea2f51d6cb",
+            "retailer_id": "yetideal",
+            "price": 71999.0,
+            "currency": "NPR",
+            "observed_at": "2026-10-29T15:21:19.292170"
+          }
+        ],
+        "sufficient_history": false,
+        "message": "Price history needs observations from at least two different times."
+      }
+    },
+    "1c88e199ae52495d8732d4081c33dea8": {
+      "detail": {
+        "id": "1c88e199ae52495d8732d4081c33dea8",
+        "title": "OnePlus 13 16GB RAM 512GB Storage",
+        "brand": "OnePlus",
+        "family": "ONEPLUS 13",
+        "model_number": null,
+        "category": "smartphone",
+        "condition": "unknown",
+        "is_demo": false,
+        "specs": {
+          "processor": "Qualcomm Snapdragon 8 Elite (3nm)",
+          "gpu": "Adreno 830",
+          "ram_gb": 16,
+          "memory_layout": null,
+          "storage_gb": 512,
+          "storage_type": null,
+          "display_inches": 6.82,
+          "resolution": "3168x1440",
+          "refresh_hz": 120,
+          "battery_mah": 6000,
+          "camera_mp": 50.0,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "offers": [
+          {
+            "id": "d66994c3b34549eba5c28cab6d875fd8",
+            "retailer": "Absolute Computer & Mobile",
+            "source_url": "https://absolutecomputer.com.np/catalogue/oneplus-13-price-in-nepal_726/",
+            "image_url": null,
+            "price": 141999.0,
+            "currency": "NPR",
+            "availability": "in_stock",
+            "warranty": "1 year, per retailer",
+            "quality": "web_snapshot",
+            "checked_at": "2026-10-29T16:18:38.057205Z",
+            "freshness": "unverified_snapshot",
+            "is_demo": false,
+            "product_id": "1c88e199ae52495d8732d4081c33dea8",
+            "configuration_title": "OnePlus 13 16GB RAM 512GB Storage",
+            "source_specs": {
+              "processor": "Qualcomm Snapdragon 8 Elite (3nm)",
+              "gpu": "Adreno 830",
+              "ram_gb": 16,
+              "storage_gb": 512,
+              "display_inches": 6.82,
+              "resolution": "3168x1440",
+              "refresh_hz": 120,
+              "battery_mah": 6000,
+              "camera_mp": 50.0
+            },
+            "configuration_match": "source_identity",
+            "source_note": "Cached page opened 2026-10-29: title and specification table identify 16GB/512GB, NPR 141999 including tax, 5 in stock. Region, selected color and condition unverified. Not a live stock check."
+          }
+        ],
+        "lowest_price": 141999.0,
+        "lowest_listed_price": 141999.0,
+        "source_product_ids": [
+          "1c88e199ae52495d8732d4081c33dea8"
+        ],
+        "comparison_basis": "source_identity",
+        "comparison_notes": [],
+        "match": null,
+        "match_notes": []
+      },
+      "/offers": [
+        {
+          "id": "d66994c3b34549eba5c28cab6d875fd8",
+          "retailer": "Absolute Computer & Mobile",
+          "source_url": "https://absolutecomputer.com.np/catalogue/oneplus-13-price-in-nepal_726/",
+          "image_url": null,
+          "price": 141999.0,
+          "currency": "NPR",
+          "availability": "in_stock",
+          "warranty": "1 year, per retailer",
+          "quality": "web_snapshot",
+          "checked_at": "2026-10-29T16:18:38.057205Z",
+          "freshness": "unverified_snapshot",
+          "is_demo": false,
+          "product_id": "1c88e199ae52495d8732d4081c33dea8",
+          "configuration_title": "OnePlus 13 16GB RAM 512GB Storage",
+          "source_specs": {
+            "processor": "Qualcomm Snapdragon 8 Elite (3nm)",
+            "gpu": "Adreno 830",
+            "ram_gb": 16,
+            "storage_gb": 512,
+            "display_inches": 6.82,
+            "resolution": "3168x1440",
+            "refresh_hz": 120,
+            "battery_mah": 6000,
+            "camera_mp": 50.0
+          },
+          "configuration_match": "source_identity",
+          "source_note": "Cached page opened 2026-10-29: title and specification table identify 16GB/512GB, NPR 141999 including tax, 5 in stock. Region, selected color and condition unverified. Not a live stock check."
+        }
+      ],
+      "/alternatives": [],
+      "/price-history": {
+        "observations": [
+          {
+            "listing_id": "d66994c3b34549eba5c28cab6d875fd8",
+            "retailer_id": "absolute-computer",
+            "price": 141999.0,
+            "currency": "NPR",
+            "observed_at": "2026-10-29T16:18:38.057205"
+          }
+        ],
+        "sufficient_history": false,
+        "message": "Price history needs observations from at least two different times."
+      }
+    },
+    "d42d6936a4464acbb66ea9a173fccd27": {
+      "detail": {
+        "id": "d42d6936a4464acbb66ea9a173fccd27",
+        "title": "Lenovo LOQ 15IRX9 i5-13450HX 16GB RAM 512GB SSD RTX 4050",
+        "brand": "Lenovo",
+        "family": "LOQ 15",
+        "model_number": "15IRX9",
+        "category": "laptop",
+        "condition": "unknown",
+        "is_demo": false,
+        "specs": {
+          "processor": "I5-13450HX",
+          "gpu": "RTX 4050",
+          "ram_gb": 16,
+          "memory_layout": null,
+          "storage_gb": 512,
+          "storage_type": "SSD",
+          "display_inches": 15.6,
+          "resolution": "1920x1080",
+          "refresh_hz": 144,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "offers": [
+          {
+            "id": "4fad0fd4412047529efa853e4c606519",
+            "retailer": "InfoTechs Nepal",
+            "source_url": "https://infotechsnepal.com.np/product/lenovo-loq-15-i5-13450hx-16gb-ram-512gb-ssd-rtx-4050-15-6-inch/",
+            "image_url": null,
+            "price": 187999.0,
+            "currency": "NPR",
+            "availability": "unknown",
+            "warranty": null,
+            "quality": "web_snapshot",
+            "checked_at": "2026-10-29T15:21:19.292170Z",
+            "freshness": "unverified_snapshot",
+            "is_demo": false,
+            "product_id": "d42d6936a4464acbb66ea9a173fccd27",
+            "configuration_title": "Lenovo LOQ 15IRX9 i5-13450HX 16GB RAM 512GB SSD RTX 4050",
+            "source_specs": {
+              "processor": "I5-13450HX",
+              "gpu": "RTX 4050",
+              "ram_gb": 16,
+              "storage_gb": 512,
+              "storage_type": "SSD",
+              "display_inches": 15.6,
+              "resolution": "1920x1080",
+              "refresh_hz": 144
+            },
+            "configuration_match": "source_identity",
+            "source_note": "Opened page shows sale price 187999 NPR and original 220000. Earlier search snippet had 184999 and out of stock; that older snippet was not used. Two memory slots do not establish installed memory layout. Stock left unknown."
+          }
+        ],
+        "lowest_price": null,
+        "lowest_listed_price": 187999.0,
+        "source_product_ids": [
+          "d42d6936a4464acbb66ea9a173fccd27"
+        ],
+        "comparison_basis": "source_identity",
+        "comparison_notes": [],
+        "match": null,
+        "match_notes": []
+      },
+      "/offers": [
+        {
+          "id": "4fad0fd4412047529efa853e4c606519",
+          "retailer": "InfoTechs Nepal",
+          "source_url": "https://infotechsnepal.com.np/product/lenovo-loq-15-i5-13450hx-16gb-ram-512gb-ssd-rtx-4050-15-6-inch/",
+          "image_url": null,
+          "price": 187999.0,
+          "currency": "NPR",
+          "availability": "unknown",
+          "warranty": null,
+          "quality": "web_snapshot",
+          "checked_at": "2026-10-29T15:21:19.292170Z",
+          "freshness": "unverified_snapshot",
+          "is_demo": false,
+          "product_id": "d42d6936a4464acbb66ea9a173fccd27",
+          "configuration_title": "Lenovo LOQ 15IRX9 i5-13450HX 16GB RAM 512GB SSD RTX 4050",
+          "source_specs": {
+            "processor": "I5-13450HX",
+            "gpu": "RTX 4050",
+            "ram_gb": 16,
+            "storage_gb": 512,
+            "storage_type": "SSD",
+            "display_inches": 15.6,
+            "resolution": "1920x1080",
+            "refresh_hz": 144
+          },
+          "configuration_match": "source_identity",
+          "source_note": "Opened page shows sale price 187999 NPR and original 220000. Earlier search snippet had 184999 and out of stock; that older snippet was not used. Two memory slots do not establish installed memory layout. Stock left unknown."
+        }
+      ],
+      "/alternatives": [],
+      "/price-history": {
+        "observations": [
+          {
+            "listing_id": "4fad0fd4412047529efa853e4c606519",
+            "retailer_id": "infotechs-nepal",
+            "price": 187999.0,
+            "currency": "NPR",
+            "observed_at": "2026-10-29T15:21:19.292170"
+          }
+        ],
+        "sufficient_history": false,
+        "message": "Price history needs observations from at least two different times."
+      }
+    },
+    "aaef963ac29946e68fd8c58d1c4ca28d": {
+      "detail": {
+        "id": "aaef963ac29946e68fd8c58d1c4ca28d",
+        "title": "Apple iPad A16 11-inch",
+        "brand": "Apple",
+        "family": null,
+        "model_number": null,
+        "category": "tablet",
+        "condition": "unknown",
+        "is_demo": false,
+        "specs": {
+          "processor": "Apple A16",
+          "gpu": null,
+          "ram_gb": 6,
+          "memory_layout": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": 11.0,
+          "resolution": "2360x1640",
+          "refresh_hz": null,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": null,
+          "compatible_with": null,
+          "color": null,
+          "region": null
+        },
+        "offers": [
+          {
+            "id": "4ddddf076510487caae282c21fd3c3fe",
+            "retailer": "Oliz Store",
+            "source_url": "https://www.olizstore.com/product/apple-ipad-a16-11%22",
+            "image_url": null,
+            "price": null,
+            "currency": "NPR",
+            "availability": "unknown",
+            "warranty": null,
+            "quality": "web_snapshot",
+            "checked_at": "2026-10-29T15:21:19.292170Z",
+            "freshness": "unverified_snapshot",
+            "is_demo": false,
+            "product_id": "aaef963ac29946e68fd8c58d1c4ca28d",
+            "configuration_title": "Apple iPad A16 11-inch",
+            "source_specs": {
+              "processor": "Apple A16",
+              "ram_gb": 6,
+              "display_inches": 11.0,
+              "resolution": "2360x1640"
+            },
+            "configuration_match": "source_identity",
+            "source_note": "Product page has 128/256/512 GB choices and a zero/unresolved price. Collection page shows a range, not an exact variant price. Price and capacity intentionally unknown."
+          }
+        ],
+        "lowest_price": null,
+        "lowest_listed_price": null,
+        "source_product_ids": [
+          "aaef963ac29946e68fd8c58d1c4ca28d"
+        ],
+        "comparison_basis": "source_identity",
+        "comparison_notes": [],
+        "match": null,
+        "match_notes": []
+      },
+      "/offers": [
+        {
+          "id": "4ddddf076510487caae282c21fd3c3fe",
+          "retailer": "Oliz Store",
+          "source_url": "https://www.olizstore.com/product/apple-ipad-a16-11%22",
+          "image_url": null,
+          "price": null,
+          "currency": "NPR",
+          "availability": "unknown",
+          "warranty": null,
+          "quality": "web_snapshot",
+          "checked_at": "2026-10-29T15:21:19.292170Z",
+          "freshness": "unverified_snapshot",
+          "is_demo": false,
+          "product_id": "aaef963ac29946e68fd8c58d1c4ca28d",
+          "configuration_title": "Apple iPad A16 11-inch",
+          "source_specs": {
+            "processor": "Apple A16",
+            "ram_gb": 6,
+            "display_inches": 11.0,
+            "resolution": "2360x1640"
+          },
+          "configuration_match": "source_identity",
+          "source_note": "Product page has 128/256/512 GB choices and a zero/unresolved price. Collection page shows a range, not an exact variant price. Price and capacity intentionally unknown."
+        }
+      ],
+      "/alternatives": [],
+      "/price-history": {
+        "observations": [],
+        "sufficient_history": false,
+        "message": "Price history needs observations from at least two different times."
+      }
+    },
+    "3bafb50d508d46f2b538579317d7ad4a": {
+      "detail": {
+        "id": "3bafb50d508d46f2b538579317d7ad4a",
+        "title": "ESR iPad A16 Case iPad 11th/10th Generation Cover with Pencil Holder",
+        "brand": "ESR",
+        "family": null,
+        "model_number": null,
+        "category": "accessory",
+        "condition": "unknown",
+        "is_demo": false,
+        "specs": {
+          "processor": null,
+          "gpu": null,
+          "ram_gb": null,
+          "memory_layout": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "resolution": null,
+          "refresh_hz": null,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": "case",
+          "compatible_with": "iPad 10.2 (selected option; conflicts with title)",
+          "color": null,
+          "region": null
+        },
+        "offers": [
+          {
+            "id": "ef5201381872477aaa30ca286cace719",
+            "retailer": "Daraz",
+            "source_url": "https://www.daraz.com.np/products/esr-ipad-a16-case-ipad-11th10th-generation-case-20252022-vertical-stand-cover-multi-stand-angles-ultra-stable-cover-with-pencil-holder-i389150118.html",
+            "image_url": null,
+            "price": 4499.0,
+            "currency": "NPR",
+            "availability": "unknown",
+            "warranty": null,
+            "quality": "web_snapshot",
+            "checked_at": "2026-10-29T15:21:19.292170Z",
+            "freshness": "unverified_snapshot",
+            "is_demo": false,
+            "product_id": "3bafb50d508d46f2b538579317d7ad4a",
+            "configuration_title": "ESR iPad A16 Case iPad 11th/10th Generation Cover with Pencil Holder",
+            "source_specs": {
+              "accessory_type": "case",
+              "compatible_with": "iPad 10.2 (selected option; conflicts with title)"
+            },
+            "configuration_match": "source_identity",
+            "source_note": "Current listed amount 4499 NPR; 4454 is a future promotion and 5499 is crossed out. Selected compatibility says iPad 10.2 despite A16 title. Not recommended as compatible with A16 without confirmation. Cached page about one month old."
+          }
+        ],
+        "lowest_price": null,
+        "lowest_listed_price": 4499.0,
+        "source_product_ids": [
+          "3bafb50d508d46f2b538579317d7ad4a"
+        ],
+        "comparison_basis": "source_identity",
+        "comparison_notes": [],
+        "match": null,
+        "match_notes": []
+      },
+      "/offers": [
+        {
+          "id": "ef5201381872477aaa30ca286cace719",
+          "retailer": "Daraz",
+          "source_url": "https://www.daraz.com.np/products/esr-ipad-a16-case-ipad-11th10th-generation-case-20252022-vertical-stand-cover-multi-stand-angles-ultra-stable-cover-with-pencil-holder-i389150118.html",
+          "image_url": null,
+          "price": 4499.0,
+          "currency": "NPR",
+          "availability": "unknown",
+          "warranty": null,
+          "quality": "web_snapshot",
+          "checked_at": "2026-10-29T15:21:19.292170Z",
+          "freshness": "unverified_snapshot",
+          "is_demo": false,
+          "product_id": "3bafb50d508d46f2b538579317d7ad4a",
+          "configuration_title": "ESR iPad A16 Case iPad 11th/10th Generation Cover with Pencil Holder",
+          "source_specs": {
+            "accessory_type": "case",
+            "compatible_with": "iPad 10.2 (selected option; conflicts with title)"
+          },
+          "configuration_match": "source_identity",
+          "source_note": "Current listed amount 4499 NPR; 4454 is a future promotion and 5499 is crossed out. Selected compatibility says iPad 10.2 despite A16 title. Not recommended as compatible with A16 without confirmation. Cached page about one month old."
+        }
+      ],
+      "/alternatives": [],
+      "/price-history": {
+        "observations": [
+          {
+            "listing_id": "ef5201381872477aaa30ca286cace719",
+            "retailer_id": "daraz",
+            "price": 4499.0,
+            "currency": "NPR",
+            "observed_at": "2026-10-29T15:21:19.292170"
+          }
+        ],
+        "sufficient_history": false,
+        "message": "Price history needs observations from at least two different times."
+      }
+    },
+    "b25f6cf1ffa6444f99f09706d5c17923": {
+      "detail": {
+        "id": "b25f6cf1ffa6444f99f09706d5c17923",
+        "title": "3Pcs protective film for Samsung Galaxy A34 A54 A16 A15 A36 A55 A56 A25 A35 screen protector tempered glass",
+        "brand": "No Brand",
+        "family": null,
+        "model_number": null,
+        "category": "accessory",
+        "condition": "unknown",
+        "is_demo": false,
+        "specs": {
+          "processor": null,
+          "gpu": null,
+          "ram_gb": null,
+          "memory_layout": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "resolution": null,
+          "refresh_hz": null,
+          "battery_mah": null,
+          "camera_mp": null,
+          "connection": null,
+          "anc": null,
+          "battery_hours": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "ports": null,
+          "accessory_type": "screen_protector",
+          "compatible_with": "Samsung Galaxy A56 (selected option)",
+          "color": null,
+          "region": null
+        },
+        "offers": [
+          {
+            "id": "0f68286618f44952810506d901b1f33f",
+            "retailer": "Daraz",
+            "source_url": "https://www.daraz.com.np/products/3pcs-protective-film-for-a34-a54-a16-a15-a36-a55-a56-a25-a35-screen-protector-tempered-glass-i512933797.html",
+            "image_url": null,
+            "price": 671.0,
+            "currency": "NPR",
+            "availability": "unknown",
+            "warranty": null,
+            "quality": "web_snapshot",
+            "checked_at": "2026-10-29T15:21:19.292170Z",
+            "freshness": "unverified_snapshot",
+            "is_demo": false,
+            "product_id": "b25f6cf1ffa6444f99f09706d5c17923",
+            "configuration_title": "3Pcs protective film for Samsung Galaxy A34 A54 A16 A15 A36 A55 A56 A25 A35 screen protector tempered glass",
+            "source_specs": {
+              "accessory_type": "screen_protector",
+              "compatible_with": "Samsung Galaxy A56 (selected option)"
+            },
+            "configuration_match": "source_identity",
+            "source_note": "Retailer page lists 671 NPR, selected option For Galaxy A56 and seller Buy More Save More Store. Title includes many compatible phones. Stock/condition unverified. Cached page, not live collection."
+          }
+        ],
+        "lowest_price": null,
+        "lowest_listed_price": 671.0,
+        "source_product_ids": [
+          "b25f6cf1ffa6444f99f09706d5c17923"
+        ],
+        "comparison_basis": "source_identity",
+        "comparison_notes": [],
+        "match": null,
+        "match_notes": []
+      },
+      "/offers": [
+        {
+          "id": "0f68286618f44952810506d901b1f33f",
+          "retailer": "Daraz",
+          "source_url": "https://www.daraz.com.np/products/3pcs-protective-film-for-a34-a54-a16-a15-a36-a55-a56-a25-a35-screen-protector-tempered-glass-i512933797.html",
+          "image_url": null,
+          "price": 671.0,
+          "currency": "NPR",
+          "availability": "unknown",
+          "warranty": null,
+          "quality": "web_snapshot",
+          "checked_at": "2026-10-29T15:21:19.292170Z",
+          "freshness": "unverified_snapshot",
+          "is_demo": false,
+          "product_id": "b25f6cf1ffa6444f99f09706d5c17923",
+          "configuration_title": "3Pcs protective film for Samsung Galaxy A34 A54 A16 A15 A36 A55 A56 A25 A35 screen protector tempered glass",
+          "source_specs": {
+            "accessory_type": "screen_protector",
+            "compatible_with": "Samsung Galaxy A56 (selected option)"
+          },
+          "configuration_match": "source_identity",
+          "source_note": "Retailer page lists 671 NPR, selected option For Galaxy A56 and seller Buy More Save More Store. Title includes many compatible phones. Stock/condition unverified. Cached page, not live collection."
+        }
+      ],
+      "/alternatives": [],
+      "/price-history": {
+        "observations": [
+          {
+            "listing_id": "0f68286618f44952810506d901b1f33f",
+            "retailer_id": "daraz",
+            "price": 671.0,
+            "currency": "NPR",
+            "observed_at": "2026-10-29T15:21:19.292170"
+          }
+        ],
+        "sufficient_history": false,
+        "message": "Price history needs observations from at least two different times."
+      }
+    }
+  },
+  "filter_checks": [
+    {
+      "check": "price_asc",
+      "passed": true,
+      "prices": [
+        71999.0,
+        141999.0,
+        182800.0
+      ]
+    },
+    {
+      "check": "price_desc",
+      "passed": true,
+      "prices": [
+        182800.0,
+        141999.0,
+        71999.0
+      ]
+    },
+    {
+      "check": "Phone budget NPR 50000",
+      "passed": true,
+      "count": 0,
+      "prices": []
+    },
+    {
+      "check": "Phone budget NPR 80000",
+      "passed": true,
+      "count": 1,
+      "prices": [
+        71999.0
+      ]
+    },
+    {
+      "check": "512GB filter excludes 256GB offers",
+      "passed": true,
+      "count": 0
+    }
+  ],
+  "acceptance_failures": [],
+  "summary": {
+    "queries_completed": 30,
+    "queries_with_matches": 18,
+    "queries_without_matches": 12,
+    "queries_with_alternatives": 2,
+    "queries_with_issues": 3,
+    "offer_freshness_occurrences": {
+      "unverified_snapshot": 31
+    }
+  }
+}

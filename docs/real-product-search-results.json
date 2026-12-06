@@ -1,0 +1,541 @@
+{
+  "method": "Real retailer page observations replayed through FastAPI using isolated SQLite; no live HTTP scraper or PostgreSQL transport",
+  "searches": [
+    {
+      "query": "Samsung Galaxy A56",
+      "interpreted": {
+        "category": "smartphone",
+        "brand": "Samsung",
+        "family": "GALAXY A56",
+        "model_number": null,
+        "processor": null,
+        "gpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "display_inches": null,
+        "refresh_hz": null,
+        "min_price": null,
+        "max_price": null,
+        "condition": null,
+        "gpu_or_better": false,
+        "warnings": [],
+        "accessory_type": null,
+        "title_terms": []
+      },
+      "count": 2,
+      "results": [
+        {
+          "title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+          "category": "smartphone",
+          "match": "possible",
+          "lowest_in_stock_npr": 71999.0,
+          "offers": [
+            {
+              "retailer": "YetiDeal",
+              "price": 71999.0,
+              "currency": "NPR",
+              "availability": "in_stock",
+              "freshness": "unverified_snapshot",
+              "source_url": "https://yetideal.com/products/samsung-galaxy-a56-5g-8gb-ram-256gb-storage-120hz-super-amoled-50mp-camera"
+            }
+          ]
+        },
+        {
+          "title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+          "category": "smartphone",
+          "match": "possible",
+          "lowest_in_stock_npr": null,
+          "offers": [
+            {
+              "retailer": "InfoTechs Nepal",
+              "price": 71999.0,
+              "currency": "NPR",
+              "availability": "unknown",
+              "freshness": "unverified_snapshot",
+              "source_url": "https://infotechsnepal.com.np/product/samsung-galaxy-a56-5g-256gb-octa-core-high-performance-8gb-ram-256gb-storage-6-7-inch/"
+            }
+          ]
+        }
+      ],
+      "alternative_count": 0
+    },
+    {
+      "query": "A56",
+      "interpreted": {
+        "category": "smartphone",
+        "brand": null,
+        "family": null,
+        "model_number": null,
+        "processor": null,
+        "gpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "display_inches": null,
+        "refresh_hz": null,
+        "min_price": null,
+        "max_price": null,
+        "condition": null,
+        "gpu_or_better": false,
+        "warnings": [
+          "Unrecognized model terms are required in matching titles: a56"
+        ],
+        "accessory_type": null,
+        "title_terms": [
+          "a56"
+        ]
+      },
+      "count": 2,
+      "results": [
+        {
+          "title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+          "category": "smartphone",
+          "match": "possible",
+          "lowest_in_stock_npr": 71999.0,
+          "offers": [
+            {
+              "retailer": "YetiDeal",
+              "price": 71999.0,
+              "currency": "NPR",
+              "availability": "in_stock",
+              "freshness": "unverified_snapshot",
+              "source_url": "https://yetideal.com/products/samsung-galaxy-a56-5g-8gb-ram-256gb-storage-120hz-super-amoled-50mp-camera"
+            }
+          ]
+        },
+        {
+          "title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+          "category": "smartphone",
+          "match": "possible",
+          "lowest_in_stock_npr": null,
+          "offers": [
+            {
+              "retailer": "InfoTechs Nepal",
+              "price": 71999.0,
+              "currency": "NPR",
+              "availability": "unknown",
+              "freshness": "unverified_snapshot",
+              "source_url": "https://infotechsnepal.com.np/product/samsung-galaxy-a56-5g-256gb-octa-core-high-performance-8gb-ram-256gb-storage-6-7-inch/"
+            }
+          ]
+        }
+      ],
+      "alternative_count": 0
+    },
+    {
+      "query": "Samsung A56",
+      "interpreted": {
+        "category": "smartphone",
+        "brand": "Samsung",
+        "family": null,
+        "model_number": null,
+        "processor": null,
+        "gpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "display_inches": null,
+        "refresh_hz": null,
+        "min_price": null,
+        "max_price": null,
+        "condition": null,
+        "gpu_or_better": false,
+        "warnings": [
+          "Unrecognized model terms are required in matching titles: a56"
+        ],
+        "accessory_type": null,
+        "title_terms": [
+          "a56"
+        ]
+      },
+      "count": 2,
+      "results": [
+        {
+          "title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+          "category": "smartphone",
+          "match": "possible",
+          "lowest_in_stock_npr": 71999.0,
+          "offers": [
+            {
+              "retailer": "YetiDeal",
+              "price": 71999.0,
+              "currency": "NPR",
+              "availability": "in_stock",
+              "freshness": "unverified_snapshot",
+              "source_url": "https://yetideal.com/products/samsung-galaxy-a56-5g-8gb-ram-256gb-storage-120hz-super-amoled-50mp-camera"
+            }
+          ]
+        },
+        {
+          "title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+          "category": "smartphone",
+          "match": "possible",
+          "lowest_in_stock_npr": null,
+          "offers": [
+            {
+              "retailer": "InfoTechs Nepal",
+              "price": 71999.0,
+              "currency": "NPR",
+              "availability": "unknown",
+              "freshness": "unverified_snapshot",
+              "source_url": "https://infotechsnepal.com.np/product/samsung-galaxy-a56-5g-256gb-octa-core-high-performance-8gb-ram-256gb-storage-6-7-inch/"
+            }
+          ]
+        }
+      ],
+      "alternative_count": 0
+    },
+    {
+      "query": "Samsung Galaxy A56 8GB RAM 256GB",
+      "interpreted": {
+        "category": "smartphone",
+        "brand": "Samsung",
+        "family": "GALAXY A56",
+        "model_number": null,
+        "processor": null,
+        "gpu": null,
+        "ram_gb": 8,
+        "storage_gb": 256,
+        "storage_type": null,
+        "display_inches": null,
+        "refresh_hz": null,
+        "min_price": null,
+        "max_price": null,
+        "condition": null,
+        "gpu_or_better": false,
+        "warnings": [],
+        "accessory_type": null,
+        "title_terms": []
+      },
+      "count": 2,
+      "results": [
+        {
+          "title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+          "category": "smartphone",
+          "match": "possible",
+          "lowest_in_stock_npr": 71999.0,
+          "offers": [
+            {
+              "retailer": "YetiDeal",
+              "price": 71999.0,
+              "currency": "NPR",
+              "availability": "in_stock",
+              "freshness": "unverified_snapshot",
+              "source_url": "https://yetideal.com/products/samsung-galaxy-a56-5g-8gb-ram-256gb-storage-120hz-super-amoled-50mp-camera"
+            }
+          ]
+        },
+        {
+          "title": "Samsung Galaxy A56 5G 8GB RAM 256GB Storage",
+          "category": "smartphone",
+          "match": "possible",
+          "lowest_in_stock_npr": null,
+          "offers": [
+            {
+              "retailer": "InfoTechs Nepal",
+              "price": 71999.0,
+              "currency": "NPR",
+              "availability": "unknown",
+              "freshness": "unverified_snapshot",
+              "source_url": "https://infotechsnepal.com.np/product/samsung-galaxy-a56-5g-256gb-octa-core-high-performance-8gb-ram-256gb-storage-6-7-inch/"
+            }
+          ]
+        }
+      ],
+      "alternative_count": 0
+    },
+    {
+      "query": "iPad A16",
+      "interpreted": {
+        "category": "tablet",
+        "brand": "Apple",
+        "family": null,
+        "model_number": null,
+        "processor": null,
+        "gpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "display_inches": null,
+        "refresh_hz": null,
+        "min_price": null,
+        "max_price": null,
+        "condition": null,
+        "gpu_or_better": false,
+        "warnings": [
+          "Unrecognized model terms are required in matching titles: ipad, a16"
+        ],
+        "accessory_type": null,
+        "title_terms": [
+          "ipad",
+          "a16"
+        ]
+      },
+      "count": 1,
+      "results": [
+        {
+          "title": "Apple iPad A16 11-inch",
+          "category": "tablet",
+          "match": "possible",
+          "lowest_in_stock_npr": null,
+          "offers": [
+            {
+              "retailer": "Oliz Store",
+              "price": null,
+              "currency": "NPR",
+              "availability": "unknown",
+              "freshness": "unverified_snapshot",
+              "source_url": "https://www.olizstore.com/product/apple-ipad-a16-11%22"
+            }
+          ]
+        }
+      ],
+      "alternative_count": 0
+    },
+    {
+      "query": "Lenovo LOQ",
+      "interpreted": {
+        "category": "laptop",
+        "brand": "Lenovo",
+        "family": "LOQ",
+        "model_number": null,
+        "processor": null,
+        "gpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "display_inches": null,
+        "refresh_hz": null,
+        "min_price": null,
+        "max_price": null,
+        "condition": null,
+        "gpu_or_better": false,
+        "warnings": [],
+        "accessory_type": null,
+        "title_terms": []
+      },
+      "count": 1,
+      "results": [
+        {
+          "title": "Lenovo LOQ 15IRX9 i5-13450HX 16GB RAM 512GB SSD RTX 4050",
+          "category": "laptop",
+          "match": "possible",
+          "lowest_in_stock_npr": null,
+          "offers": [
+            {
+              "retailer": "InfoTechs Nepal",
+              "price": 187999.0,
+              "currency": "NPR",
+              "availability": "unknown",
+              "freshness": "unverified_snapshot",
+              "source_url": "https://infotechsnepal.com.np/product/lenovo-loq-15-i5-13450hx-16gb-ram-512gb-ssd-rtx-4050-15-6-inch/"
+            }
+          ]
+        }
+      ],
+      "alternative_count": 0
+    },
+    {
+      "query": "Samsung Galaxy A56 screen protector",
+      "interpreted": {
+        "category": "accessory",
+        "brand": null,
+        "family": null,
+        "model_number": null,
+        "processor": null,
+        "gpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "display_inches": null,
+        "refresh_hz": null,
+        "min_price": null,
+        "max_price": null,
+        "condition": null,
+        "gpu_or_better": false,
+        "warnings": [
+          "Unrecognized model terms are required in matching titles: samsung, galaxy, a56"
+        ],
+        "accessory_type": "screen_protector",
+        "title_terms": [
+          "samsung",
+          "galaxy",
+          "a56"
+        ]
+      },
+      "count": 1,
+      "results": [
+        {
+          "title": "3Pcs protective film for Samsung Galaxy A34 A54 A16 A15 A36 A55 A56 A25 A35 screen protector tempered glass",
+          "category": "accessory",
+          "match": "possible",
+          "lowest_in_stock_npr": null,
+          "offers": [
+            {
+              "retailer": "Daraz",
+              "price": 671.0,
+              "currency": "NPR",
+              "availability": "unknown",
+              "freshness": "unverified_snapshot",
+              "source_url": "https://www.daraz.com.np/products/3pcs-protective-film-for-a34-a54-a16-a15-a36-a55-a56-a25-a35-screen-protector-tempered-glass-i512933797.html"
+            }
+          ]
+        }
+      ],
+      "alternative_count": 0
+    },
+    {
+      "query": "iPad A16 cover",
+      "interpreted": {
+        "category": "accessory",
+        "brand": null,
+        "family": null,
+        "model_number": null,
+        "processor": null,
+        "gpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "display_inches": null,
+        "refresh_hz": null,
+        "min_price": null,
+        "max_price": null,
+        "condition": null,
+        "gpu_or_better": false,
+        "warnings": [
+          "Unrecognized model terms are required in matching titles: ipad, a16"
+        ],
+        "accessory_type": "case",
+        "title_terms": [
+          "ipad",
+          "a16"
+        ]
+      },
+      "count": 1,
+      "results": [
+        {
+          "title": "ESR iPad A16 Case iPad 11th/10th Generation Cover with Pencil Holder",
+          "category": "accessory",
+          "match": "possible",
+          "lowest_in_stock_npr": null,
+          "offers": [
+            {
+              "retailer": "Daraz",
+              "price": 4499.0,
+              "currency": "NPR",
+              "availability": "unknown",
+              "freshness": "unverified_snapshot",
+              "source_url": "https://www.daraz.com.np/products/esr-ipad-a16-case-ipad-11th10th-generation-case-20252022-vertical-stand-cover-multi-stand-angles-ultra-stable-cover-with-pencil-holder-i389150118.html"
+            }
+          ]
+        }
+      ],
+      "alternative_count": 0
+    },
+    {
+      "query": "Logitech Combo Touch iPad",
+      "interpreted": {
+        "category": "accessory",
+        "brand": null,
+        "family": null,
+        "model_number": null,
+        "processor": null,
+        "gpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "display_inches": null,
+        "refresh_hz": null,
+        "min_price": null,
+        "max_price": null,
+        "condition": null,
+        "gpu_or_better": false,
+        "warnings": [
+          "Unrecognized model terms are required in matching titles: logitech, ipad"
+        ],
+        "accessory_type": "keyboard_case",
+        "title_terms": [
+          "logitech",
+          "ipad"
+        ]
+      },
+      "count": 1,
+      "results": [
+        {
+          "title": "Logitech Combo Touch for iPad 11 A16 and iPad 10.9 10th Gen",
+          "category": "accessory",
+          "match": "possible",
+          "lowest_in_stock_npr": null,
+          "offers": [
+            {
+              "retailer": "Oliz Store",
+              "price": 34000.0,
+              "currency": "NPR",
+              "availability": "unknown",
+              "freshness": "unverified_snapshot",
+              "source_url": "https://www.olizstore.com/product/logitech-combo-touch-for-ipad-11-%28a16%29-and-ipad-10.9-%2810th-gen%29"
+            }
+          ]
+        }
+      ],
+      "alternative_count": 0
+    },
+    {
+      "query": "iPhone 16 Pro Max 256GB",
+      "interpreted": {
+        "category": "smartphone",
+        "brand": "Apple",
+        "family": "IPHONE 16 PRO MAX",
+        "model_number": null,
+        "processor": null,
+        "gpu": null,
+        "ram_gb": null,
+        "storage_gb": 256,
+        "storage_type": null,
+        "display_inches": null,
+        "refresh_hz": null,
+        "min_price": null,
+        "max_price": null,
+        "condition": null,
+        "gpu_or_better": false,
+        "warnings": [],
+        "accessory_type": null,
+        "title_terms": []
+      },
+      "count": 0,
+      "results": [],
+      "alternative_count": 0
+    },
+    {
+      "query": "Wireless headphones",
+      "interpreted": {
+        "category": "headphones",
+        "brand": null,
+        "family": null,
+        "model_number": null,
+        "processor": null,
+        "gpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "display_inches": null,
+        "refresh_hz": null,
+        "min_price": null,
+        "max_price": null,
+        "condition": null,
+        "gpu_or_better": false,
+        "warnings": [
+          "Unrecognized model terms are required in matching titles: wireless"
+        ],
+        "accessory_type": null,
+        "title_terms": [
+          "wireless"
+        ]
+      },
+      "count": 0,
+      "results": [],
+      "alternative_count": 0
+    }
+  ]
+}

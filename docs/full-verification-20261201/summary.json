@@ -1,0 +1,300 @@
+{
+  "complete": true,
+  "queries": 74,
+  "groups": {
+    "broad": {
+      "queries": 1,
+      "with_matches": 1,
+      "empty": 0,
+      "baseline_with_matches": 1
+    },
+    "concise": {
+      "queries": 37,
+      "with_matches": 25,
+      "empty": 12,
+      "baseline_with_matches": 20
+    },
+    "full_spec": {
+      "queries": 36,
+      "with_matches": 7,
+      "empty": 29,
+      "baseline_with_matches": 4
+    }
+  },
+  "browser_http_errors": [],
+  "browser_runtime_errors": [],
+  "first_fresh_listed_price": {
+    "samples": 30,
+    "median_seconds": 23.97,
+    "p95_seconds": 31.0,
+    "min_seconds": 7.93,
+    "max_seconds": 48.88
+  },
+  "lookup_completion": {
+    "samples": 74,
+    "median_seconds": 45.3,
+    "p95_seconds": 49.12,
+    "min_seconds": 3.43,
+    "max_seconds": 64.13
+  },
+  "fresh_prices_before_lookup_completion": 29,
+  "integrity": {
+    "counts": {
+      "queries": 74,
+      "results": 555,
+      "offers": 555,
+      "alternatives": 522,
+      "possible_results": 555,
+      "fully_verified_results": 0
+    },
+    "issues": [],
+    "passed": true,
+    "complete": true,
+    "browser_errors": []
+  },
+  "sources": {
+    "hukut": {
+      "name": "Hukut",
+      "checks": 74,
+      "with_imports": 0,
+      "imported_observations": 0,
+      "statuses": {
+        "unavailable": 74
+      }
+    },
+    "maxell": {
+      "name": "Maxell Computer",
+      "checks": 74,
+      "with_imports": 36,
+      "imported_observations": 124,
+      "statuses": {
+        "completed": 35,
+        "unavailable": 38,
+        "partial": 1
+      }
+    },
+    "itti": {
+      "name": "ITTI",
+      "checks": 74,
+      "with_imports": 24,
+      "imported_observations": 59,
+      "statuses": {
+        "unavailable": 50,
+        "partial": 9,
+        "completed": 15
+      }
+    },
+    "oliz": {
+      "name": "Oliz Store",
+      "checks": 74,
+      "with_imports": 4,
+      "imported_observations": 42,
+      "statuses": {
+        "unavailable": 70,
+        "completed": 4
+      }
+    },
+    "bigbyte": {
+      "name": "Bigbyte IT World",
+      "checks": 74,
+      "with_imports": 45,
+      "imported_observations": 143,
+      "statuses": {
+        "completed": 15,
+        "partial": 30,
+        "unavailable": 29
+      }
+    },
+    "mudita": {
+      "name": "Mudita Store",
+      "checks": 74,
+      "with_imports": 37,
+      "imported_observations": 86,
+      "statuses": {
+        "partial": 36,
+        "completed": 1,
+        "unavailable": 37
+      }
+    },
+    "nagmani": {
+      "name": "Nagmani",
+      "checks": 74,
+      "with_imports": 23,
+      "imported_observations": 81,
+      "statuses": {
+        "completed": 21,
+        "partial": 2,
+        "unavailable": 51
+      }
+    },
+    "neostore": {
+      "name": "NeoStore",
+      "checks": 74,
+      "with_imports": 0,
+      "imported_observations": 0,
+      "statuses": {
+        "unavailable": 74
+      }
+    },
+    "megatech": {
+      "name": "Megatech",
+      "checks": 74,
+      "with_imports": 4,
+      "imported_observations": 11,
+      "statuses": {
+        "unavailable": 70,
+        "partial": 1,
+        "completed": 3
+      }
+    },
+    "infotechs": {
+      "name": "InfoTechs Nepal",
+      "checks": 74,
+      "with_imports": 61,
+      "imported_observations": 220,
+      "statuses": {
+        "completed": 50,
+        "partial": 11,
+        "unavailable": 13
+      }
+    }
+  },
+  "findings": [
+    {
+      "severity": "high_dependency_advisory",
+      "finding": "npm audit flags react-router and react-router-dom 7.18.4, with two upstream advisories.",
+      "evidence": "npm-audit.json",
+      "advisories": [
+        "https://github.com/advisories/GHSA-2rq8-3rm6-2w8f",
+        "https://github.com/advisories/GHSA-qhgm-jj2j-75wj"
+      ],
+      "scope": "Advisories describe Framework/SSR/RSC features. This app uses client-side BrowserRouter with static Nginx hosting; exploitability of these paths is not established. The dependency audit still fails.",
+      "suggested_fix": "Upgrade react-router-dom to a compatible patched release (npm reports 7.18.7), then rerun frontend tests/build/browser checks."
+    },
+    {
+      "severity": "test_maintenance",
+      "finding": "The existing smoke script hard-codes four sources, while the deployment config contains ten. Its comparison option also assumes a specific preloaded phone catalog.",
+      "evidence": [
+        "deployment-smoke.json",
+        "production-smoke.json"
+      ],
+      "suggested_fix": "Derive expected sources from configuration and keep fixture-specific comparison assertions separate from live deployment smoke checks. A verification copy with the ten-source assertion passed."
+    },
+    {
+      "severity": "ui_wording",
+      "finding": "The sidebar says capacities act as minimums for alternatives, but the new same-family fallback intentionally permits lower RAM/storage when no direct matches exist.",
+      "source": "frontend/src/SearchPage.tsx",
+      "suggested_fix": "Explain the no-direct-match exception and keep the actual lower capacity visible in each alternative."
+    },
+    {
+      "severity": "test_maintenance",
+      "finding": "The historical shopper name rule rejects the valid TUF Gaming A15 alias; six captured alerts were false positives. The frontend suite also emits one ComparePage act(...) warning despite passing all 25 tests.",
+      "evidence": [
+        "read-only-categories-review.json",
+        "frontend-tests.log"
+      ],
+      "suggested_fix": "Accept the explicit Gaming name alias in the historical checker and await comparison state updates in the frontend test."
+    },
+    {
+      "severity": "coverage_and_performance",
+      "finding": "41 of 74 requested queries returned no direct matches. Full-spec coverage improved from 4/36 to 7/36; concise coverage improved from 20/37 to 25/37. Hukut and NeoStore imported zero observations.",
+      "timing": {
+        "median_first_fresh_price_response_seconds": 23.97,
+        "median_lookup_completion_seconds": 45.3
+      },
+      "evidence": [
+        "summary.json",
+        "live-74/browser-live.json"
+      ],
+      "suggested_fix": "Investigate remaining retailer collection coverage and slow source completion; preserve explicit uncertainty and known CPU/GPU constraints. The proposed 3\u20138-second target was not achieved."
+    }
+  ],
+  "read_only_categories": {
+    "queries": 30,
+    "with_matches": 13,
+    "issues": 6,
+    "filters_passed": 5,
+    "filters_with_nonempty_results": 3,
+    "errors": 0
+  },
+  "read_only_category_review": {
+    "original_alerts": 6,
+    "false_positive_alerts": [
+      {
+        "query": "ASUS TUF A15",
+        "alert": "Wrong model: Asus TUF Gaming A15 (AMD Ryzen 7 7445HS Processor | 16GB RAM | 512GB SSD | NVIDIA Geforce RTX 3050 4GB Graphics | 1-Zone RGB Backlit Keyboard | 15.6\" FHD WV IPS  144Hz Display)",
+        "reason": "The historical checker requires contiguous ASUS TUF A15; the extra Gaming marketing term preserves the A15 model."
+      },
+      {
+        "query": "ASUS TUF A15",
+        "alert": "Wrong model: Asus TUF Gaming A15 (AMD Ryzen 7 7445HS Processor | 16GB RAM | 512GB SSD | NVIDIA Geforce RTX 3050 4GB Graphics | 1-Zone RGB Backlit Keyboard | 15.6\" FHD WV IPS  144Hz Display)",
+        "reason": "The historical checker requires contiguous ASUS TUF A15; the extra Gaming marketing term preserves the A15 model."
+      },
+      {
+        "query": "ASUS TUF A15",
+        "alert": "Wrong model: Asus TUF Gaming A15 (AMD Ryzen 7 170 Processor | 16GB RAM | 512GB SSD | NVIDIA Geforce RTX 3050 4GB Graphics |  1-Zone RGB Keyboard | 15.6\u2033 FHD 144Hz IPS Display | 2 Yrs Int\u2019l Warranty | 1 year Perfect Warranty)",
+        "reason": "The historical checker requires contiguous ASUS TUF A15; the extra Gaming marketing term preserves the A15 model."
+      },
+      {
+        "query": "ASUS TUF A15",
+        "alert": "Wrong model: ASUS TUF Gaming A15 FA506NF - 7TH | RYZEN 5 7535HS | 8GB RAM | 512 GB G4 NVMe SSD |15.6 FHD IPS 144 Hz RTX 2050 4G | BACKLIT KB | Win 11 |2 Year Int'l Warranty | 1 Year Perfect Warranty",
+        "reason": "The historical checker requires contiguous ASUS TUF A15; the extra Gaming marketing term preserves the A15 model."
+      },
+      {
+        "query": "ASUS TUF A15",
+        "alert": "Wrong model: ASUS TUF Gaming A15 Ryzen 7 6800H 8GB 512GB 3050Ti",
+        "reason": "The historical checker requires contiguous ASUS TUF A15; the extra Gaming marketing term preserves the A15 model."
+      },
+      {
+        "query": "ASUS TUF A15",
+        "alert": "Wrong model: ASUS TUF Gaming A15 FA507 (Ryzen 7 7435HS, 16GB RAM, 512GB SSD, RTX 4050, 15.6\u2033 FHD 144Hz, 2-Year Warranty )",
+        "reason": "The historical checker requires contiguous ASUS TUF A15; the extra Gaming marketing term preserves the A15 model."
+      }
+    ],
+    "confirmed_issues": [],
+    "method": "Offline review of captured response titles using an explicit TUF Gaming A15 alias, independent of the application matcher. No new HTTP requests. Search assertions cover each default first result page."
+  },
+  "coverage_gained": [
+    {
+      "number": 1,
+      "query": "asus tuf a15 ryzen 7 rtx 4060",
+      "matches": 1
+    },
+    {
+      "number": 23,
+      "query": "ASUS Zenbook 14 OLED Core Ultra 7 155H 16GB RAM 1TB SSD under NPR 200000",
+      "matches": 1
+    },
+    {
+      "number": 33,
+      "query": "lenovo ideapad slim 5 core ultra 5",
+      "matches": 3
+    },
+    {
+      "number": 39,
+      "query": "acer aspire 5 i5 rtx 2050",
+      "matches": 1
+    },
+    {
+      "number": 42,
+      "query": "hp omnibook x 14 core ultra 7",
+      "matches": 1
+    },
+    {
+      "number": 45,
+      "query": "dell xps 13 core ultra 7",
+      "matches": 3
+    },
+    {
+      "number": 61,
+      "query": "Acer Nitro V 16 Ryzen 7 8845HS RTX 4060 16GB RAM 512GB SSD 16 inch 165Hz",
+      "matches": 1
+    },
+    {
+      "number": 63,
+      "query": "Acer Swift Go 14 Core Ultra 7 155H 16GB RAM 1TB SSD 14 inch 90Hz",
+      "matches": 1
+    }
+  ],
+  "coverage_lost": []
+}

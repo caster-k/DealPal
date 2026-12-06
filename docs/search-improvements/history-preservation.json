@@ -1,0 +1,6 @@
+{
+  "method": "Compared price_observations IDs from the pre-change pg_dump with the local database after repair and explicit live searches. No restore was performed.",
+  "original_count": 16,
+  "current_count": 69,
+  "missing": []
+}

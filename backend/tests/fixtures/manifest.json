@@ -1,0 +1,80 @@
+[
+  {
+    "file": "product-01.html",
+    "retailer": "demo-a",
+    "url": "https://demo-a.invalid/products/1",
+    "checked_at": "2026-10-01T00:00:00+00:00"
+  },
+  {
+    "file": "product-01-b.html",
+    "retailer": "demo-b",
+    "url": "https://demo-b.invalid/products/tuf-a15",
+    "checked_at": "2026-10-01T00:00:00+00:00"
+  },
+  {
+    "file": "product-02.html",
+    "retailer": "demo-a",
+    "url": "https://demo-a.invalid/products/2",
+    "checked_at": "2026-10-01T00:00:00+00:00"
+  },
+  {
+    "file": "product-03.html",
+    "retailer": "demo-a",
+    "url": "https://demo-a.invalid/products/3",
+    "checked_at": "2026-10-01T00:00:00+00:00"
+  },
+  {
+    "file": "product-04.html",
+    "retailer": "demo-a",
+    "url": "https://demo-a.invalid/products/4",
+    "checked_at": "2026-10-01T00:00:00+00:00"
+  },
+  {
+    "file": "product-05.html",
+    "retailer": "demo-a",
+    "url": "https://demo-a.invalid/products/5",
+    "checked_at": "2026-10-01T00:00:00+00:00"
+  },
+  {
+    "file": "product-06.html",
+    "retailer": "demo-a",
+    "url": "https://demo-a.invalid/products/6",
+    "checked_at": "2026-10-01T00:00:00+00:00"
+  },
+  {
+    "file": "product-07.html",
+    "retailer": "demo-a",
+    "url": "https://demo-a.invalid/products/7",
+    "checked_at": "2026-10-01T00:00:00+00:00"
+  },
+  {
+    "file": "product-08.html",
+    "retailer": "demo-a",
+    "url": "https://demo-a.invalid/products/8",
+    "checked_at": "2026-10-01T00:00:00+00:00"
+  },
+  {
+    "file": "product-09.html",
+    "retailer": "demo-a",
+    "url": "https://demo-a.invalid/products/9",
+    "checked_at": "2026-10-01T00:00:00+00:00"
+  },
+  {
+    "file": "product-10.html",
+    "retailer": "demo-a",
+    "url": "https://demo-a.invalid/products/10",
+    "checked_at": "2026-10-01T00:00:00+00:00"
+  },
+  {
+    "file": "product-11.html",
+    "retailer": "demo-a",
+    "url": "https://demo-a.invalid/products/11",
+    "checked_at": "2026-10-01T00:00:00+00:00"
+  },
+  {
+    "file": "product-12.html",
+    "retailer": "demo-a",
+    "url": "https://demo-a.invalid/products/12",
+    "checked_at": "2026-10-01T00:00:00+00:00"
+  }
+]

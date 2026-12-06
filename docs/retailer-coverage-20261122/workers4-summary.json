@@ -1,0 +1,14 @@
+{
+  "query": "ASUS TUF A15",
+  "workers": 4,
+  "duration_seconds": 62.908,
+  "cpu_seconds": 7.512,
+  "peak_rss_kib": 314768,
+  "sources": 10,
+  "sources_with_prices": [
+    "maxell",
+    "bigbyte",
+    "mudita",
+    "nagmani"
+  ]
+}

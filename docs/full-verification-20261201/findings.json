@@ -1,0 +1,50 @@
+[
+  {
+    "severity": "high_dependency_advisory",
+    "finding": "npm audit flags react-router and react-router-dom 7.18.4, with two upstream advisories.",
+    "evidence": "npm-audit.json",
+    "advisories": [
+      "https://github.com/advisories/GHSA-2rq8-3rm6-2w8f",
+      "https://github.com/advisories/GHSA-qhgm-jj2j-75wj"
+    ],
+    "scope": "Advisories describe Framework/SSR/RSC features. This app uses client-side BrowserRouter with static Nginx hosting; exploitability of these paths is not established. The dependency audit still fails.",
+    "suggested_fix": "Upgrade react-router-dom to a compatible patched release (npm reports 7.18.7), then rerun frontend tests/build/browser checks."
+  },
+  {
+    "severity": "test_maintenance",
+    "finding": "The existing smoke script hard-codes four sources, while the deployment config contains ten. Its comparison option also assumes a specific preloaded phone catalog.",
+    "evidence": [
+      "deployment-smoke.json",
+      "production-smoke.json"
+    ],
+    "suggested_fix": "Derive expected sources from configuration and keep fixture-specific comparison assertions separate from live deployment smoke checks. A verification copy with the ten-source assertion passed."
+  },
+  {
+    "severity": "ui_wording",
+    "finding": "The sidebar says capacities act as minimums for alternatives, but the new same-family fallback intentionally permits lower RAM/storage when no direct matches exist.",
+    "source": "frontend/src/SearchPage.tsx",
+    "suggested_fix": "Explain the no-direct-match exception and keep the actual lower capacity visible in each alternative."
+  },
+  {
+    "severity": "test_maintenance",
+    "finding": "The historical shopper name rule rejects the valid TUF Gaming A15 alias; six captured alerts were false positives. The frontend suite also emits one ComparePage act(...) warning despite passing all 25 tests.",
+    "evidence": [
+      "read-only-categories-review.json",
+      "frontend-tests.log"
+    ],
+    "suggested_fix": "Accept the explicit Gaming name alias in the historical checker and await comparison state updates in the frontend test."
+  },
+  {
+    "severity": "coverage_and_performance",
+    "finding": "41 of 74 requested queries returned no direct matches. Full-spec coverage improved from 4/36 to 7/36; concise coverage improved from 20/37 to 25/37. Hukut and NeoStore imported zero observations.",
+    "timing": {
+      "median_first_fresh_price_response_seconds": 23.97,
+      "median_lookup_completion_seconds": 45.3
+    },
+    "evidence": [
+      "summary.json",
+      "live-74/browser-live.json"
+    ],
+    "suggested_fix": "Investigate remaining retailer collection coverage and slow source completion; preserve explicit uncertainty and known CPU/GPU constraints. The proposed 3\u20138-second target was not achieved."
+  }
+]

@@ -1,0 +1,1561 @@
+[
+  {
+    "query": "MacBook Air 13 M5",
+    "interpreted": {
+      "category": "laptop",
+      "brand": "Apple",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: macbook, air, 13, m5"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "macbook",
+        "air",
+        "13",
+        "m5"
+      ]
+    }
+  },
+  {
+    "query": "MacBook Air 15 M5",
+    "interpreted": {
+      "category": "laptop",
+      "brand": "Apple",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: macbook, air, 15, m5"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "macbook",
+        "air",
+        "15",
+        "m5"
+      ]
+    }
+  },
+  {
+    "query": "MacBook Pro 14 M5",
+    "interpreted": {
+      "category": "laptop",
+      "brand": "Apple",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: macbook, pro, 14, m5"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "macbook",
+        "pro",
+        "14",
+        "m5"
+      ]
+    }
+  },
+  {
+    "query": "MacBook Pro 14 M5 Pro",
+    "interpreted": {
+      "category": "laptop",
+      "brand": "Apple",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: macbook, pro, 14, m5, pro"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "macbook",
+        "pro",
+        "14",
+        "m5",
+        "pro"
+      ]
+    }
+  },
+  {
+    "query": "MacBook Pro 16 M5 Max",
+    "interpreted": {
+      "category": "laptop",
+      "brand": "Apple",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: macbook, pro, 16, m5, max"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "macbook",
+        "pro",
+        "16",
+        "m5",
+        "max"
+      ]
+    }
+  },
+  {
+    "query": "ASUS Zenbook 14 OLED",
+    "interpreted": {
+      "category": "laptop",
+      "brand": "ASUS",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: zenbook, 14, oled"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "zenbook",
+        "14",
+        "oled"
+      ]
+    }
+  },
+  {
+    "query": "ASUS Zenbook S 14",
+    "interpreted": {
+      "category": "laptop",
+      "brand": "ASUS",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: zenbook, s, 14"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "zenbook",
+        "s",
+        "14"
+      ]
+    }
+  },
+  {
+    "query": "ASUS Vivobook S 14 OLED",
+    "interpreted": {
+      "category": "laptop",
+      "brand": "ASUS",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: vivobook, s, 14, oled"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "vivobook",
+        "s",
+        "14",
+        "oled"
+      ]
+    }
+  },
+  {
+    "query": "ASUS ProArt P16",
+    "interpreted": {
+      "category": null,
+      "brand": "ASUS",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: proart, p16"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "proart",
+        "p16"
+      ]
+    }
+  },
+  {
+    "query": "ASUS ROG Zephyrus G14",
+    "interpreted": {
+      "category": null,
+      "brand": "ASUS",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: rog, zephyrus, g14"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "rog",
+        "zephyrus",
+        "g14"
+      ]
+    }
+  },
+  {
+    "query": "Dell XPS 13",
+    "interpreted": {
+      "category": null,
+      "brand": "Dell",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: xps, 13"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "xps",
+        "13"
+      ]
+    }
+  },
+  {
+    "query": "Dell XPS 14",
+    "interpreted": {
+      "category": null,
+      "brand": "Dell",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: xps, 14"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "xps",
+        "14"
+      ]
+    }
+  },
+  {
+    "query": "Dell XPS 16",
+    "interpreted": {
+      "category": null,
+      "brand": "Dell",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: xps, 16"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "xps",
+        "16"
+      ]
+    }
+  },
+  {
+    "query": "Dell Inspiron 14 Plus",
+    "interpreted": {
+      "category": null,
+      "brand": "Dell",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: inspiron, 14, plus"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "inspiron",
+        "14",
+        "plus"
+      ]
+    }
+  },
+  {
+    "query": "Dell Alienware 16",
+    "interpreted": {
+      "category": null,
+      "brand": "Dell",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: alienware, 16"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "alienware",
+        "16"
+      ]
+    }
+  },
+  {
+    "query": "HP OmniBook Ultra Flip 14",
+    "interpreted": {
+      "category": null,
+      "brand": "HP",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: omnibook, ultra, flip, 14"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "omnibook",
+        "ultra",
+        "flip",
+        "14"
+      ]
+    }
+  },
+  {
+    "query": "HP OmniBook X 14",
+    "interpreted": {
+      "category": null,
+      "brand": "HP",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: omnibook, x, 14"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "omnibook",
+        "x",
+        "14"
+      ]
+    }
+  },
+  {
+    "query": "HP Spectre x360 14",
+    "interpreted": {
+      "category": null,
+      "brand": "HP",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: spectre, x360, 14"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "spectre",
+        "x360",
+        "14"
+      ]
+    }
+  },
+  {
+    "query": "HP Envy 16",
+    "interpreted": {
+      "category": null,
+      "brand": "HP",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: envy, 16"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "envy",
+        "16"
+      ]
+    }
+  },
+  {
+    "query": "HP Omen 16",
+    "interpreted": {
+      "category": null,
+      "brand": "HP",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: omen, 16"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "omen",
+        "16"
+      ]
+    }
+  },
+  {
+    "query": "Lenovo Yoga Slim 7i",
+    "interpreted": {
+      "category": null,
+      "brand": "Lenovo",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: yoga, slim, 7i"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "yoga",
+        "slim",
+        "7i"
+      ]
+    }
+  },
+  {
+    "query": "Lenovo Yoga Pro 9i",
+    "interpreted": {
+      "category": null,
+      "brand": "Lenovo",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: yoga, pro, 9i"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "yoga",
+        "pro",
+        "9i"
+      ]
+    }
+  },
+  {
+    "query": "Lenovo ThinkPad X1 Carbon",
+    "interpreted": {
+      "category": "laptop",
+      "brand": "Lenovo",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: thinkpad, x1, carbon"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "thinkpad",
+        "x1",
+        "carbon"
+      ]
+    }
+  },
+  {
+    "query": "Lenovo ThinkPad T14",
+    "interpreted": {
+      "category": "laptop",
+      "brand": "Lenovo",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: thinkpad, t14"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "thinkpad",
+        "t14"
+      ]
+    }
+  },
+  {
+    "query": "Lenovo Legion Pro 7i",
+    "interpreted": {
+      "category": null,
+      "brand": "Lenovo",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: legion, pro, 7i"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "legion",
+        "pro",
+        "7i"
+      ]
+    }
+  },
+  {
+    "query": "Acer Swift Go 14",
+    "interpreted": {
+      "category": null,
+      "brand": "Acer",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: swift, go, 14"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "swift",
+        "go",
+        "14"
+      ]
+    }
+  },
+  {
+    "query": "Acer Swift 16 AI",
+    "interpreted": {
+      "category": null,
+      "brand": "Acer",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: swift, 16, ai"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "swift",
+        "16",
+        "ai"
+      ]
+    }
+  },
+  {
+    "query": "Acer Aspire 16 AI",
+    "interpreted": {
+      "category": null,
+      "brand": "Acer",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: aspire, 16, ai"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "aspire",
+        "16",
+        "ai"
+      ]
+    }
+  },
+  {
+    "query": "Acer Nitro V 16",
+    "interpreted": {
+      "category": "laptop",
+      "brand": "Acer",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: nitro, v, 16"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "nitro",
+        "v",
+        "16"
+      ]
+    }
+  },
+  {
+    "query": "Acer Predator Helios Neo 16",
+    "interpreted": {
+      "category": null,
+      "brand": "Acer",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: predator, helios, neo, 16"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "predator",
+        "helios",
+        "neo",
+        "16"
+      ]
+    }
+  },
+  {
+    "query": "MSI Prestige 14 AI Evo",
+    "interpreted": {
+      "category": null,
+      "brand": null,
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized terms are searched in product titles. Refine with the structured filters."
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "msi",
+        "prestige",
+        "14",
+        "ai",
+        "evo"
+      ]
+    }
+  },
+  {
+    "query": "MSI Stealth 16 AI Studio",
+    "interpreted": {
+      "category": null,
+      "brand": null,
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized terms are searched in product titles. Refine with the structured filters."
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "msi",
+        "stealth",
+        "16",
+        "ai",
+        "studio"
+      ]
+    }
+  },
+  {
+    "query": "MSI Raider 18 HX",
+    "interpreted": {
+      "category": null,
+      "brand": null,
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized terms are searched in product titles. Refine with the structured filters."
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "msi",
+        "raider",
+        "18",
+        "hx"
+      ]
+    }
+  },
+  {
+    "query": "MSI Cyborg 15",
+    "interpreted": {
+      "category": null,
+      "brand": null,
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized terms are searched in product titles. Refine with the structured filters."
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "msi",
+        "cyborg",
+        "15"
+      ]
+    }
+  },
+  {
+    "query": "MSI Vector 16 HX",
+    "interpreted": {
+      "category": null,
+      "brand": null,
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized terms are searched in product titles. Refine with the structured filters."
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "msi",
+        "vector",
+        "16",
+        "hx"
+      ]
+    }
+  },
+  {
+    "query": "Samsung Galaxy Book6 Ultra",
+    "interpreted": {
+      "category": null,
+      "brand": "Samsung",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: galaxy, book6, ultra"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "galaxy",
+        "book6",
+        "ultra"
+      ]
+    }
+  },
+  {
+    "query": "Samsung Galaxy Book6 Pro",
+    "interpreted": {
+      "category": null,
+      "brand": "Samsung",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: galaxy, book6, pro"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "galaxy",
+        "book6",
+        "pro"
+      ]
+    }
+  },
+  {
+    "query": "Microsoft Surface Laptop",
+    "interpreted": {
+      "category": "laptop",
+      "brand": null,
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: microsoft, surface"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "microsoft",
+        "surface"
+      ]
+    }
+  },
+  {
+    "query": "Microsoft Surface Pro",
+    "interpreted": {
+      "category": null,
+      "brand": null,
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized terms are searched in product titles. Refine with the structured filters."
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "microsoft",
+        "surface",
+        "pro"
+      ]
+    }
+  },
+  {
+    "query": "Framework Laptop 13",
+    "interpreted": {
+      "category": "laptop",
+      "brand": null,
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: framework, 13"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "framework",
+        "13"
+      ]
+    }
+  },
+  {
+    "query": "Framework Laptop 16",
+    "interpreted": {
+      "category": "laptop",
+      "brand": null,
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: framework, 16"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "framework",
+        "16"
+      ]
+    }
+  },
+  {
+    "query": "Razer Blade 14",
+    "interpreted": {
+      "category": null,
+      "brand": null,
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized terms are searched in product titles. Refine with the structured filters."
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "razer",
+        "blade",
+        "14"
+      ]
+    }
+  },
+  {
+    "query": "Razer Blade 16",
+    "interpreted": {
+      "category": null,
+      "brand": null,
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized terms are searched in product titles. Refine with the structured filters."
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "razer",
+        "blade",
+        "16"
+      ]
+    }
+  },
+  {
+    "query": "LG Gram Pro 16",
+    "interpreted": {
+      "category": null,
+      "brand": null,
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized terms are searched in product titles. Refine with the structured filters."
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "lg",
+        "gram",
+        "pro",
+        "16"
+      ]
+    }
+  },
+  {
+    "query": "Huawei MateBook X Pro",
+    "interpreted": {
+      "category": null,
+      "brand": null,
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized terms are searched in product titles. Refine with the structured filters."
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "huawei",
+        "matebook",
+        "x",
+        "pro"
+      ]
+    }
+  },
+  {
+    "query": "Microsoft Surface Laptop Studio 2",
+    "interpreted": {
+      "category": "laptop",
+      "brand": null,
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: microsoft, surface, studio, 2"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "microsoft",
+        "surface",
+        "studio",
+        "2"
+      ]
+    }
+  },
+  {
+    "query": "Gigabyte Aero 16 OLED",
+    "interpreted": {
+      "category": null,
+      "brand": null,
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized terms are searched in product titles. Refine with the structured filters."
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "gigabyte",
+        "aero",
+        "16",
+        "oled"
+      ]
+    }
+  },
+  {
+    "query": "Gigabyte Aorus Master 16",
+    "interpreted": {
+      "category": null,
+      "brand": null,
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized terms are searched in product titles. Refine with the structured filters."
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "gigabyte",
+        "aorus",
+        "master",
+        "16"
+      ]
+    }
+  },
+  {
+    "query": "Microsoft Surface Laptop Go",
+    "interpreted": {
+      "category": "laptop",
+      "brand": null,
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: microsoft, surface, go"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "microsoft",
+        "surface",
+        "go"
+      ]
+    }
+  },
+  {
+    "query": "Apple MacBook Neo",
+    "interpreted": {
+      "category": "laptop",
+      "brand": "Apple",
+      "family": null,
+      "model_number": null,
+      "processor": null,
+      "gpu": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "storage_type": null,
+      "display_inches": null,
+      "refresh_hz": null,
+      "min_price": null,
+      "max_price": null,
+      "condition": null,
+      "gpu_or_better": false,
+      "warnings": [
+        "Unrecognized model terms are required in matching titles: macbook, neo"
+      ],
+      "accessory_type": null,
+      "capacity_mah": null,
+      "output_watts": null,
+      "title_terms": [
+        "macbook",
+        "neo"
+      ]
+    }
+  }
+]

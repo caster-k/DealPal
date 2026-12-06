@@ -1,0 +1,40 @@
+{
+  "verified_at": "2026-10-29T15:39:52.408Z",
+  "method": "Running Docker stack, HTTP through Nginx to FastAPI and PostgreSQL; executed inside backend container",
+  "passed": true,
+  "checks": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/search?q=Samsung+Galaxy+A56",
+      "status": 200
+    },
+    {
+      "path": "/compare",
+      "status": 200
+    },
+    {
+      "path": "/methodology",
+      "status": 200
+    },
+    {
+      "path": "/assets/index-C3ITMoK7.js",
+      "status": 200
+    },
+    {
+      "path": "/assets/index-Du49pqNp.css",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/health",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/products/search?q=Samsung+Galaxy+A56",
+      "status": 200
+    }
+  ],
+  "note": "Infrastructure smoke test only; run app.verify_live for real product collection."
+}

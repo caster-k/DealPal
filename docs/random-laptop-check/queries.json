@@ -1,0 +1,30 @@
+{
+  "pool": [
+    "Lenovo LOQ",
+    "Lenovo IdeaPad Slim 3",
+    "Lenovo ThinkPad E14",
+    "HP Victus",
+    "HP Pavilion 15",
+    "HP Envy x360",
+    "ASUS TUF Gaming A15",
+    "ASUS Vivobook 15",
+    "ASUS Zenbook 14",
+    "Acer Aspire 5",
+    "Acer Nitro V 15",
+    "Acer Swift Go 14",
+    "Dell Inspiron 15",
+    "Dell Latitude 5440",
+    "MSI Modern 14",
+    "MSI Thin 15",
+    "Apple MacBook Air",
+    "Apple MacBook Pro"
+  ],
+  "selection": "SystemRandom.sample without replacement",
+  "queries": [
+    "HP Victus",
+    "Lenovo LOQ",
+    "MSI Modern 14",
+    "Apple MacBook Pro",
+    "Acer Nitro V 15"
+  ]
+}

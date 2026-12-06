@@ -1,0 +1,10 @@
+{
+  "checked_at": "2026-11-20T01:42:03.473347+00:00",
+  "base_url": "http://127.0.0.1:8088",
+  "method": "Network HTTP to running API; retailer provenance required",
+  "failures": [
+    "Live verification could not finish: ConnectError"
+  ],
+  "searches": [],
+  "passed": false
+}

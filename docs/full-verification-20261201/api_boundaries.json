@@ -1,0 +1,95 @@
+{
+  "target": "http://127.0.0.1:8098",
+  "checks": [
+    {
+      "case": {
+        "page": 0
+      },
+      "status": 422,
+      "passed": true
+    },
+    {
+      "case": {
+        "page_size": 49
+      },
+      "status": 422,
+      "passed": true
+    },
+    {
+      "case": {
+        "category": "invalid"
+      },
+      "status": 422,
+      "passed": true
+    },
+    {
+      "case": {
+        "sort": "invalid"
+      },
+      "status": 422,
+      "passed": true
+    },
+    {
+      "case": {
+        "min_price": -1
+      },
+      "status": 422,
+      "passed": true
+    },
+    {
+      "case": {
+        "max_price": "NaN"
+      },
+      "status": 422,
+      "passed": true
+    },
+    {
+      "case": {
+        "ram_gb": 2049
+      },
+      "status": 422,
+      "passed": true
+    },
+    {
+      "case": {
+        "storage_gb": 65537
+      },
+      "status": 422,
+      "passed": true
+    },
+    {
+      "case": "/api/v1/products/nonexistent",
+      "status": 404,
+      "passed": true
+    },
+    {
+      "case": "/api/v1/products/nonexistent/offers",
+      "status": 404,
+      "passed": true
+    },
+    {
+      "case": "/api/v1/products/nonexistent/price-history",
+      "status": 404,
+      "passed": true
+    },
+    {
+      "case": "bounded invalid requests are rate limited without a valid crawl",
+      "statuses": [
+        422,
+        422,
+        422,
+        422,
+        429,
+        429,
+        429,
+        429
+      ],
+      "passed": true
+    },
+    {
+      "case": "healthy after boundary and rate checks",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,13 @@
+{
+  "backup_path": "backups/before-full-verification-20261201.dump",
+  "restored_database": "dealpal_restore_verify_20261201",
+  "counts": {
+    "products": 480,
+    "listings": 480,
+    "observations": 1466,
+    "schema_versions": 2
+  },
+  "restore_exit_code": 0,
+  "live_database_replaced": false,
+  "sha256": "1ed4688fdff02da3fd1f166f3ab403c0b2dce195f1cdba2bd82cdc6fbd185a67"
+}

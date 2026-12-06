@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "queries": 74,
+    "results": 555,
+    "offers": 555,
+    "alternatives": 522,
+    "possible_results": 555,
+    "fully_verified_results": 0
+  },
+  "issues": [],
+  "passed": true,
+  "complete": true,
+  "browser_errors": []
+}

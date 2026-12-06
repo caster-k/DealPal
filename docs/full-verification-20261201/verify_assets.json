@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "assets": [
+    {
+      "asset": "/assets/index-C0KhHTgO.js",
+      "sha256": "48aabe53fa0f92eb299a6080fcea4986bbc590ac5dc24f7323ca88e152377e99",
+      "matches_build": true
+    },
+    {
+      "asset": "/assets/index-2tJUmzTh.css",
+      "sha256": "fed3aac60bd610e26982643d19b1634c66ec8c980f8037bffabc04166c996232",
+      "matches_build": true
+    }
+  ]
+}

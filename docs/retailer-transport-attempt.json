@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-10-29T15:19:39.369913+00:00",
+  "method": "Direct configured adapter transport attempt from this sandbox",
+  "sources": [
+    {
+      "source": "infotechs-nepal",
+      "imported": 0,
+      "passed": false,
+      "error_type": "gaierror",
+      "error": "[Errno -3] Temporary failure in name resolution"
+    }
+  ]
+}

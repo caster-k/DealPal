@@ -1,0 +1,2334 @@
+{
+  "started_at": "2026-12-01T15:01:17.997Z",
+  "target": "http://127.0.0.1:8088",
+  "method": "Sequential real Chromium shopper form submissions through local run.sh deployment; no mocks. 12-second pauses between searches. Retailer robots/cooldowns enforced by the app.",
+  "scope": "All 74 original report queries, including exact specifications. Live browser submissions; empty results do not prove market unavailability.",
+  "homepage_api_requests": [],
+  "browser_errors": [],
+  "queries": [
+    {
+      "number": 1,
+      "query": "asus tuf a15 ryzen 7 rtx 4060",
+      "started_at": "2026-12-01T15:01:21.056Z",
+      "first_catalog_response_ms": 1351,
+      "first_priced_result_ms": 29367,
+      "first_fresh_price_ms": 29367,
+      "progressive_reads": [
+        {
+          "elapsed": 1351,
+          "total": 0,
+          "status": 200,
+          "priced": false,
+          "fresh": false
+        },
+        {
+          "elapsed": 3967,
+          "total": 0,
+          "status": 200,
+          "priced": false,
+          "fresh": false
+        },
+        {
+          "elapsed": 7426,
+          "total": 0,
+          "status": 200,
+          "priced": false,
+          "fresh": false
+        },
+        {
+          "elapsed": 11056,
+          "total": 0,
+          "status": 200,
+          "priced": false,
+          "fresh": false
+        },
+        {
+          "elapsed": 15356,
+          "total": 0,
+          "status": 200,
+          "priced": false,
+          "fresh": false
+        },
+        {
+          "elapsed": 19063,
+          "total": 0,
+          "status": 200,
+          "priced": false,
+          "fresh": false
+        },
+        {
+          "elapsed": 22653,
+          "total": 0,
+          "status": 200,
+          "priced": false,
+          "fresh": false
+        },
+        {
+          "elapsed": 27068,
+          "total": 0,
+          "status": 200,
+          "priced": false,
+          "fresh": false
+        },
+        {
+          "elapsed": 29367,
+          "total": 1,
+          "status": 200,
+          "priced": true,
+          "fresh": true
+        },
+        {
+          "elapsed": 32673,
+          "total": 1,
+          "status": 200,
+          "priced": true,
+          "fresh": true
+        },
+        {
+          "elapsed": 37774,
+          "total": 1,
+          "status": 200,
+          "priced": true,
+          "fresh": true
+        },
+        {
+          "elapsed": 40891,
+          "total": 1,
+          "status": 200,
+          "priced": true,
+          "fresh": true
+        },
+        {
+          "elapsed": 44687,
+          "total": 1,
+          "status": 200,
+          "priced": true,
+          "fresh": true
+        },
+        {
+          "elapsed": 49368,
+          "total": 1,
+          "status": 200,
+          "priced": true,
+          "fresh": true
+        }
+      ],
+      "final_catalog_response_ms": 49368,
+      "lookup_response_ms": 47164,
+      "ui_settled_ms": 49871,
+      "catalog_requests": 15,
+      "lookup_http": 200,
+      "lookup": {
+        "status": "completed",
+        "cache_hit": false,
+        "lookup_id": "938d301f3e624276b0020fe0a10c1734",
+        "sources": [
+          {
+            "id": "hukut",
+            "name": "Hukut",
+            "status": "unavailable",
+            "cache_hit": false,
+            "job_id": "bf2de1b69dfe518cb208487a74604900",
+            "duration_ms": 3159,
+            "verified_prices": 0,
+            "imported": 0,
+            "message": "No matching listing found in the accessible pages checked. Coverage is limited."
+          },
+          {
+            "id": "maxell",
+            "name": "Maxell Computer",
+            "status": "completed",
+            "cache_hit": false,
+            "job_id": "658b5afad01f553687a8b7400b17d3d8",
+            "duration_ms": 11243,
+            "verified_prices": 3,
+            "imported": 3,
+            "message": "Prices checked; review matching and alternative configurations."
+          },
+          {
+            "id": "itti",
+            "name": "ITTI",
+            "status": "unavailable",
+            "cache_hit": false,
+            "job_id": "40f09b9828a354eebc7488c3082663b6",
+            "duration_ms": 3415,
+            "verified_prices": 0,
+            "imported": 0,
+            "message": "No matching listing found in the accessible pages checked. Coverage is limited."
+          },
+          {
+            "id": "oliz",
+            "name": "Oliz Store",
+            "status": "unavailable",
+            "cache_hit": false,
+            "job_id": "848b1a793bf35c2dac5348742a7c7fee",
+            "duration_ms": 3922,
+            "verified_prices": 0,
+            "imported": 0,
+            "message": "No matching listing found in the accessible pages checked. Coverage is limited."
+          },
+          {
+            "id": "bigbyte",
+            "name": "Bigbyte IT World",
+            "status": "completed",
+            "cache_hit": false,
+            "job_id": "75b0e61177c2587b802933e879d25cb2",
+            "duration_ms": 10372,
+            "verified_prices": 6,
+            "imported": 6,
+            "message": "Prices checked; review matching and alternative configurations."
+          },
+          {
+            "id": "mudita",
+            "name": "Mudita Store",
+            "status": "partial",
+            "cache_hit": false,
+            "job_id": "4422a45d06f350db8850ed87da3a454a",
+            "duration_ms": 46282,
+            "verified_prices": 3,
+            "imported": 3,
+            "message": "Some pages could not be checked."
+          },
+          {
+            "id": "nagmani",
+            "name": "Nagmani",
+            "status": "completed",
+            "cache_hit": false,
+            "job_id": "9e14de93962c5c1db58a64453a0dc21d",
+            "duration_ms": 9839,
+            "verified_prices": 4,
+            "imported": 4,
+            "message": "Prices checked; review matching and alternative configurations."
+          },
+          {
+            "id": "neostore",
+            "name": "NeoStore",
+            "status": "unavailable",
+            "cache_hit": false,
+            "job_id": "419f179d3cca5199929c274e8b2ef0a6",
+            "duration_ms": 2579,
+            "verified_prices": 0,
+            "imported": 0,
+            "message": "Retailer access or response time prevented a complete check. Try again later."
+          },
+          {
+            "id": "megatech",
+            "name": "Megatech",
+            "status": "unavailable",
+            "cache_hit": false,
+            "job_id": "6c878f2057b351fba5d5f48a97372221",
+            "duration_ms": 4179,
+            "verified_prices": 0,
+            "imported": 0,
+            "message": "No matching listing found in the accessible pages checked. Coverage is limited."
+          },
+          {
+            "id": "infotechs",
+            "name": "InfoTechs Nepal",
+            "status": "completed",
+            "cache_hit": false,
+            "job_id": "c7fe99b1352c50c79bde3a516a537d28",
+            "duration_ms": 25829,
+            "verified_prices": 6,
+            "imported": 6,
+            "message": "Prices checked; review matching and alternative configurations."
+          }
+        ],
+        "message": "Retailer checks finished. Availability and coverage vary by source."
+      },
+      "search_http": 200,
+      "search": {
+        "query": "asus tuf a15 ryzen 7 rtx 4060",
+        "model_query": "ASUS TUF A15",
+        "interpreted": {
+          "category": "laptop",
+          "brand": "ASUS",
+          "family": "TUF A15",
+          "model_number": null,
+          "processor": "RYZEN 7",
+          "gpu": "RTX 4060",
+          "ram_gb": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [],
+          "accessory_type": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "title_terms": []
+        },
+        "results": [
+          {
+            "id": "72870cafaec247bba5ce26ec10e11cd8",
+            "title": "ASUS TUF GAMING A15 (AMD Ryzen 7 7435HS Processor | 16GB RAM | 1TB SSD | NVIDIA Geforce RTX 4060 8GB Graphics |  15.6 FHD Display | 2 Year Int'l Warranty | 1 Year Perfect warranty)",
+            "brand": "ASUS",
+            "family": "TUF A15",
+            "model_number": null,
+            "category": "laptop",
+            "condition": "new",
+            "is_demo": false,
+            "specs": {
+              "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title",
+              "summary": "Explore ASUS TUF laptop prices in Nepal, including TUF A15, A17, and F15 series for powerful gaming performance. Shop the best deals at InfoTechs Nepal.",
+              "processor": "RYZEN 7 7435HS",
+              "gpu": "RTX 4060",
+              "ram_gb": 16,
+              "memory_layout": null,
+              "storage_gb": 1024,
+              "storage_type": "SSD",
+              "display_inches": null,
+              "resolution": null,
+              "refresh_hz": null,
+              "battery_mah": null,
+              "camera_mp": null,
+              "connection": null,
+              "anc": null,
+              "battery_hours": null,
+              "capacity_mah": null,
+              "output_watts": null,
+              "ports": null,
+              "accessory_type": null,
+              "compatible_with": null,
+              "color": null,
+              "region": null
+            },
+            "offers": [
+              {
+                "id": "962e533ae5d3411f9182a90c522bd0d3",
+                "retailer": "InfoTechs Nepal",
+                "source_url": "https://infotechsnepal.com.np/product/asus-tuf-gaming-a15-ryzen-7-7435hs-16gb-ram-1tb-ssd-rtx-4060-15-6-inch/",
+                "image_url": null,
+                "price": 184999,
+                "currency": "NPR",
+                "availability": "out_of_stock",
+                "warranty": null,
+                "quality": "incomplete",
+                "checked_at": "2026-12-01T15:01:32.979932Z",
+                "freshness": "recent",
+                "is_demo": false,
+                "product_id": "72870cafaec247bba5ce26ec10e11cd8",
+                "configuration_title": "ASUS TUF GAMING A15 (AMD Ryzen 7 7435HS Processor | 16GB RAM | 1TB SSD | NVIDIA Geforce RTX 4060 8GB Graphics |  15.6 FHD Display | 2 Year Int'l Warranty | 1 Year Perfect warranty)",
+                "source_specs": {
+                  "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title",
+                  "summary": "Explore ASUS TUF laptop prices in Nepal, including TUF A15, A17, and F15 series for powerful gaming performance. Shop the best deals at InfoTechs Nepal.",
+                  "processor": "RYZEN 7 7435HS",
+                  "gpu": "RTX 4060",
+                  "ram_gb": 16,
+                  "storage_gb": 1024,
+                  "storage_type": "SSD"
+                },
+                "configuration_match": "source_identity",
+                "source_note": null
+              }
+            ],
+            "lowest_price": null,
+            "lowest_listed_price": null,
+            "source_product_ids": [
+              "72870cafaec247bba5ce26ec10e11cd8"
+            ],
+            "comparison_basis": "source_identity",
+            "comparison_notes": [],
+            "match": "possible",
+            "match_notes": [
+              "Incomplete configuration; confirm specifications with the source."
+            ]
+          }
+        ],
+        "alternatives": [
+          {
+            "product": {
+              "id": "d362646d814f402d8f0dfafd81cd274d",
+              "title": "Lenovo IdeaPad Slim 3 15ARP10 (15.3\" WUXGA Touch, AMD Ryzen 7 170, 16GB RAM, 512GB SSD)",
+              "brand": "Lenovo",
+              "family": null,
+              "model_number": null,
+              "category": "laptop",
+              "condition": "new",
+              "is_demo": false,
+              "specs": {
+                "evidence": "processor: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title",
+                "summary": "Buy Lenovo IdeaPad Slim 3 15ARP10 (15.3\" WUXGA Touch, AMD Ryzen 7 170, 16GB RAM, 512GB SSD) in Laptops. Intel Core Ultra / Ryzen · NVIDIA GeForce / Integrated ·",
+                "processor": "RYZEN 7 170",
+                "gpu": null,
+                "ram_gb": 16,
+                "memory_layout": null,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 15.3,
+                "resolution": null,
+                "refresh_hz": null,
+                "battery_mah": null,
+                "camera_mp": null,
+                "connection": null,
+                "anc": null,
+                "battery_hours": null,
+                "capacity_mah": null,
+                "output_watts": null,
+                "ports": null,
+                "accessory_type": null,
+                "compatible_with": null,
+                "color": null,
+                "region": null
+              },
+              "offers": [
+                {
+                  "id": "65c9b9cde479430791a59c4d74c50554",
+                  "retailer": "Maxell Computer",
+                  "source_url": "https://www.maxell.com.np/product/lenovo-ideapad-slim-3-15arp10-153-wuxga-touch-amd-ryzen-7-170-16gb-ram-512gb-ssd",
+                  "image_url": null,
+                  "price": 127000,
+                  "currency": "NPR",
+                  "availability": "in_stock",
+                  "warranty": null,
+                  "quality": "incomplete",
+                  "checked_at": "2026-11-30T02:10:47.898212Z",
+                  "freshness": "stale",
+                  "is_demo": false,
+                  "product_id": "d362646d814f402d8f0dfafd81cd274d",
+                  "configuration_title": "Lenovo IdeaPad Slim 3 15ARP10 (15.3\" WUXGA Touch, AMD Ryzen 7 170, 16GB RAM, 512GB SSD)",
+                  "source_specs": {
+                    "evidence": "processor: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title",
+                    "summary": "Buy Lenovo IdeaPad Slim 3 15ARP10 (15.3\" WUXGA Touch, AMD Ryzen 7 170, 16GB RAM, 512GB SSD) in Laptops. Intel Core Ultra / Ryzen · NVIDIA GeForce / Integrated ·",
+                    "processor": "RYZEN 7 170",
+                    "ram_gb": 16,
+                    "storage_gb": 512,
+                    "storage_type": "SSD",
+                    "display_inches": 15.3
+                  },
+                  "configuration_match": "source_identity",
+                  "source_note": null
+                }
+              ],
+              "lowest_price": 127000,
+              "lowest_listed_price": 127000,
+              "source_product_ids": [
+                "d362646d814f402d8f0dfafd81cd274d"
+              ],
+              "comparison_basis": "source_identity",
+              "comparison_notes": [],
+              "match": null,
+              "match_notes": []
+            },
+            "score": 58,
+            "reasons": [
+              "Matches requested processor: RYZEN 7 170",
+              "Same ram gb: 16",
+              "Same storage type: SSD"
+            ],
+            "differences": [
+              "gpu: unavailable",
+              "storage gb: 512 vs requested 1024",
+              "brand: Lenovo vs requested ASUS",
+              "family: unavailable vs requested TUF A15"
+            ]
+          },
+          {
+            "product": {
+              "id": "8c6e33c2e1214badb6a2551c08baa7d1",
+              "title": "ASUS TUF A15 FA506 (AMD Ryzen 7 7445HS Processor | RTX 3050 Graphics Card | 16GB RAM | 512GB SSD | 15.6\" FHD (1920 x 1080) 144Hz IPS Display | 1-zone RGB Keyboard | 2 Years ASUS International & 1 Year ASUS Perfect Warranty)",
+              "brand": "ASUS",
+              "family": "TUF A15",
+              "model_number": null,
+              "category": "laptop",
+              "condition": "new",
+              "is_demo": false,
+              "specs": {
+                "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                "summary": "Buy ASUS TUF A15 FA506 by ASUS Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Computer.",
+                "processor": "RYZEN 7 7445HS",
+                "gpu": "RTX 3050",
+                "ram_gb": 16,
+                "memory_layout": null,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 15.6,
+                "resolution": null,
+                "refresh_hz": 144,
+                "battery_mah": null,
+                "camera_mp": null,
+                "connection": null,
+                "anc": null,
+                "battery_hours": null,
+                "capacity_mah": null,
+                "output_watts": null,
+                "ports": null,
+                "accessory_type": null,
+                "compatible_with": null,
+                "color": null,
+                "region": null
+              },
+              "offers": [
+                {
+                  "id": "0eccebc01192468e9775922d0f8830cb",
+                  "retailer": "Maxell Computer",
+                  "source_url": "https://www.maxell.com.np/product/asus-tuf-a15-fa506-amd-ryzen-7-7445hs-processor-rtx-3050-graphics-card-16gb-ram-512gb-ssd-156-fhd-1920-x-1080-144hz-ips-display-1-zone-rgb-keyboard-2-years-asus-international-1-year-asus-perfect-warranty",
+                  "image_url": null,
+                  "price": 149000,
+                  "currency": "NPR",
+                  "availability": "in_stock",
+                  "warranty": null,
+                  "quality": "incomplete",
+                  "checked_at": "2026-12-01T15:01:27.320070Z",
+                  "freshness": "recent",
+                  "is_demo": false,
+                  "product_id": "8c6e33c2e1214badb6a2551c08baa7d1",
+                  "configuration_title": "ASUS TUF A15 FA506 (AMD Ryzen 7 7445HS Processor | RTX 3050 Graphics Card | 16GB RAM | 512GB SSD | 15.6\" FHD (1920 x 1080) 144Hz IPS Display | 1-zone RGB Keyboard | 2 Years ASUS International & 1 Year ASUS Perfect Warranty)",
+                  "source_specs": {
+                    "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                    "summary": "Buy ASUS TUF A15 FA506 by ASUS Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Computer.",
+                    "processor": "RYZEN 7 7445HS",
+                    "gpu": "RTX 3050",
+                    "ram_gb": 16,
+                    "storage_gb": 512,
+                    "storage_type": "SSD",
+                    "display_inches": 15.6,
+                    "refresh_hz": 144
+                  },
+                  "configuration_match": "source_identity",
+                  "source_note": null
+                }
+              ],
+              "lowest_price": 149000,
+              "lowest_listed_price": 149000,
+              "source_product_ids": [
+                "8c6e33c2e1214badb6a2551c08baa7d1"
+              ],
+              "comparison_basis": "source_identity",
+              "comparison_notes": [],
+              "match": null,
+              "match_notes": []
+            },
+            "score": 58,
+            "reasons": [
+              "Matches requested processor: RYZEN 7 7445HS",
+              "Same ram gb: 16",
+              "Same storage type: SSD"
+            ],
+            "differences": [
+              "gpu: RTX 3050 vs RTX 4060; performance equivalence not verified",
+              "storage gb: 512 vs requested 1024"
+            ]
+          },
+          {
+            "product": {
+              "id": "36afc27280074cdaac343c13e45d4f72",
+              "title": "Asus TUF Gaming A15 (AMD Ryzen 7 7445HS Processor | 16GB RAM | 512GB SSD | NVIDIA Geforce RTX 3050 4GB Graphics | 1-Zone RGB Backlit Keyboard | 15.6\" FHD WV IPS  144Hz Display)",
+              "brand": "ASUS",
+              "family": "TUF A15",
+              "model_number": null,
+              "category": "laptop",
+              "condition": "new",
+              "is_demo": false,
+              "specs": {
+                "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                "summary": "Explore ASUS TUF laptop prices in Nepal, including TUF A15, A17, and F15 series for powerful gaming performance. Shop the best deals at InfoTechs Nepal.",
+                "processor": "RYZEN 7 7445HS",
+                "gpu": "RTX 3050",
+                "ram_gb": 16,
+                "memory_layout": null,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 15.6,
+                "resolution": null,
+                "refresh_hz": 144,
+                "battery_mah": null,
+                "camera_mp": null,
+                "connection": null,
+                "anc": null,
+                "battery_hours": null,
+                "capacity_mah": null,
+                "output_watts": null,
+                "ports": null,
+                "accessory_type": null,
+                "compatible_with": null,
+                "color": null,
+                "region": null
+              },
+              "offers": [
+                {
+                  "id": "e24e28b5f20d4c028d642f7d717d444f",
+                  "retailer": "InfoTechs Nepal",
+                  "source_url": "https://infotechsnepal.com.np/product/asus-tuf-gaming-a15-amd-ryzen-7-7445hs-processor-16gb-ram-512gb-ssd-15-6-inch/",
+                  "image_url": null,
+                  "price": 155499,
+                  "currency": "NPR",
+                  "availability": "in_stock",
+                  "warranty": null,
+                  "quality": "incomplete",
+                  "checked_at": "2026-12-01T15:01:41.338980Z",
+                  "freshness": "recent",
+                  "is_demo": false,
+                  "product_id": "36afc27280074cdaac343c13e45d4f72",
+                  "configuration_title": "Asus TUF Gaming A15 (AMD Ryzen 7 7445HS Processor | 16GB RAM | 512GB SSD | NVIDIA Geforce RTX 3050 4GB Graphics | 1-Zone RGB Backlit Keyboard | 15.6\" FHD WV IPS  144Hz Display)",
+                  "source_specs": {
+                    "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                    "summary": "Explore ASUS TUF laptop prices in Nepal, including TUF A15, A17, and F15 series for powerful gaming performance. Shop the best deals at InfoTechs Nepal.",
+                    "processor": "RYZEN 7 7445HS",
+                    "gpu": "RTX 3050",
+                    "ram_gb": 16,
+                    "storage_gb": 512,
+                    "storage_type": "SSD",
+                    "display_inches": 15.6,
+                    "refresh_hz": 144
+                  },
+                  "configuration_match": "source_identity",
+                  "source_note": null
+                }
+              ],
+              "lowest_price": 155499,
+              "lowest_listed_price": 155499,
+              "source_product_ids": [
+                "36afc27280074cdaac343c13e45d4f72"
+              ],
+              "comparison_basis": "source_identity",
+              "comparison_notes": [],
+              "match": null,
+              "match_notes": []
+            },
+            "score": 58,
+            "reasons": [
+              "Matches requested processor: RYZEN 7 7445HS",
+              "Same ram gb: 16",
+              "Same storage type: SSD"
+            ],
+            "differences": [
+              "gpu: RTX 3050 vs RTX 4060; performance equivalence not verified",
+              "storage gb: 512 vs requested 1024"
+            ]
+          },
+          {
+            "product": {
+              "id": "96a4cfa45b0b49b7ae42f20ec4ecf306",
+              "title": "Asus TUF Gaming A15 (AMD Ryzen 7 7445HS Processor | 16GB RAM | 512GB SSD | NVIDIA Geforce RTX 3050 4GB Graphics | 1-Zone RGB Backlit Keyboard | 15.6\" FHD WV IPS  144Hz Display)",
+              "brand": "ASUS",
+              "family": "TUF A15",
+              "model_number": null,
+              "category": "laptop",
+              "condition": "new",
+              "is_demo": false,
+              "specs": {
+                "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                "summary": "Shop ASUS TUF Gaming A15 Ryzen 7 7445HS with 16GB RAM, 512GB SSD and RTX 3050 4GB graphics at InfoTechs Nepal. Enjoy powerful gaming and productivity.",
+                "processor": "RYZEN 7 7445HS",
+                "gpu": "RTX 3050",
+                "ram_gb": 16,
+                "memory_layout": null,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 15.6,
+                "resolution": null,
+                "refresh_hz": 144,
+                "battery_mah": null,
+                "camera_mp": null,
+                "connection": null,
+                "anc": null,
+                "battery_hours": null,
+                "capacity_mah": null,
+                "output_watts": null,
+                "ports": null,
+                "accessory_type": null,
+                "compatible_with": null,
+                "color": null,
+                "region": null
+              },
+              "offers": [
+                {
+                  "id": "37c45af4642c483796d3963f0118a150",
+                  "retailer": "InfoTechs Nepal",
+                  "source_url": "https://infotechsnepal.com.np/product/asus-tuf-gaming-a15-amd-ryzen-7-7445hs-processor-16gb-ram-512gb-ssd-15-inch/",
+                  "image_url": null,
+                  "price": 155499,
+                  "currency": "NPR",
+                  "availability": "in_stock",
+                  "warranty": null,
+                  "quality": "incomplete",
+                  "checked_at": "2026-12-01T15:01:38.616855Z",
+                  "freshness": "recent",
+                  "is_demo": false,
+                  "product_id": "96a4cfa45b0b49b7ae42f20ec4ecf306",
+                  "configuration_title": "Asus TUF Gaming A15 (AMD Ryzen 7 7445HS Processor | 16GB RAM | 512GB SSD | NVIDIA Geforce RTX 3050 4GB Graphics | 1-Zone RGB Backlit Keyboard | 15.6\" FHD WV IPS  144Hz Display)",
+                  "source_specs": {
+                    "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                    "summary": "Shop ASUS TUF Gaming A15 Ryzen 7 7445HS with 16GB RAM, 512GB SSD and RTX 3050 4GB graphics at InfoTechs Nepal. Enjoy powerful gaming and productivity.",
+                    "processor": "RYZEN 7 7445HS",
+                    "gpu": "RTX 3050",
+                    "ram_gb": 16,
+                    "storage_gb": 512,
+                    "storage_type": "SSD",
+                    "display_inches": 15.6,
+                    "refresh_hz": 144
+                  },
+                  "configuration_match": "source_identity",
+                  "source_note": null
+                }
+              ],
+              "lowest_price": 155499,
+              "lowest_listed_price": 155499,
+              "source_product_ids": [
+                "96a4cfa45b0b49b7ae42f20ec4ecf306"
+              ],
+              "comparison_basis": "source_identity",
+              "comparison_notes": [],
+              "match": null,
+              "match_notes": []
+            },
+            "score": 58,
+            "reasons": [
+              "Matches requested processor: RYZEN 7 7445HS",
+              "Same ram gb: 16",
+              "Same storage type: SSD"
+            ],
+            "differences": [
+              "gpu: RTX 3050 vs RTX 4060; performance equivalence not verified",
+              "storage gb: 512 vs requested 1024"
+            ]
+          },
+          {
+            "product": {
+              "id": "9ed62d6baa6d406d91f088038d9429ea",
+              "title": "ASUS ZenBook 14 OLED UM3406H [AI-Integrated] (AMD Ryzen 7 8840HS Processor | AMD Radeon Graphics | 16GB RAM | 512GB SSD | 14-inch (2880 x 1800) OLED Display | 2 Years ASUS Authorized Warranty)",
+              "brand": "ASUS",
+              "family": null,
+              "model_number": null,
+              "category": "laptop",
+              "condition": "new",
+              "is_demo": false,
+              "specs": {
+                "evidence": "processor: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title",
+                "summary": "Buy ASUS ZenBook 14 OLED UM3406H [AI-Integrated] by ASUS Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Compu",
+                "processor": "RYZEN 7 8840HS",
+                "gpu": null,
+                "ram_gb": 16,
+                "memory_layout": null,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 14,
+                "resolution": null,
+                "refresh_hz": null,
+                "battery_mah": null,
+                "camera_mp": null,
+                "connection": null,
+                "anc": null,
+                "battery_hours": null,
+                "capacity_mah": null,
+                "output_watts": null,
+                "ports": null,
+                "accessory_type": null,
+                "compatible_with": null,
+                "color": null,
+                "region": null
+              },
+              "offers": [
+                {
+                  "id": "15ca0e3e588b43c487a2280677a404ef",
+                  "retailer": "Maxell Computer",
+                  "source_url": "https://www.maxell.com.np/product/asus-zenbook-14-oled-um3406h-ai-integrated-amd-ryzen-7-8840hs-processor-amd-radeon-graphics-16gb-ram-512gb-ssd-14-inch-2880-x-1800-oled-display-2-years-asus-authorized-warranty",
+                  "image_url": null,
+                  "price": 164000,
+                  "currency": "NPR",
+                  "availability": "in_stock",
+                  "warranty": null,
+                  "quality": "incomplete",
+                  "checked_at": "2026-11-30T01:18:10.796786Z",
+                  "freshness": "stale",
+                  "is_demo": false,
+                  "product_id": "9ed62d6baa6d406d91f088038d9429ea",
+                  "configuration_title": "ASUS ZenBook 14 OLED UM3406H [AI-Integrated] (AMD Ryzen 7 8840HS Processor | AMD Radeon Graphics | 16GB RAM | 512GB SSD | 14-inch (2880 x 1800) OLED Display | 2 Years ASUS Authorized Warranty)",
+                  "source_specs": {
+                    "evidence": "processor: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title",
+                    "summary": "Buy ASUS ZenBook 14 OLED UM3406H [AI-Integrated] by ASUS Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Compu",
+                    "processor": "RYZEN 7 8840HS",
+                    "ram_gb": 16,
+                    "storage_gb": 512,
+                    "storage_type": "SSD",
+                    "display_inches": 14
+                  },
+                  "configuration_match": "source_identity",
+                  "source_note": null
+                }
+              ],
+              "lowest_price": 164000,
+              "lowest_listed_price": 164000,
+              "source_product_ids": [
+                "9ed62d6baa6d406d91f088038d9429ea"
+              ],
+              "comparison_basis": "source_identity",
+              "comparison_notes": [],
+              "match": null,
+              "match_notes": []
+            },
+            "score": 58,
+            "reasons": [
+              "Matches requested processor: RYZEN 7 8840HS",
+              "Same ram gb: 16",
+              "Same storage type: SSD"
+            ],
+            "differences": [
+              "gpu: unavailable",
+              "storage gb: 512 vs requested 1024",
+              "family: unavailable vs requested TUF A15"
+            ]
+          },
+          {
+            "product": {
+              "id": "c88bd99acbde4fef90baf844550db6d6",
+              "title": "Lenovo LOQ 15 AI Gaming PC (AMD Ryzen 7 7445HS Processor | 16GB RAM | 512GB SSD | NVIDIA GeForce RTX 3050 6GB Graphics | White Backlit Keyboard | 15.6\" FHD 144Hz 100% sRGB IPS Display)",
+              "brand": "Lenovo",
+              "family": "LOQ 15",
+              "model_number": null,
+              "category": "laptop",
+              "condition": "new",
+              "is_demo": false,
+              "specs": {
+                "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                "summary": "Shop Lenovo LOQ 15AHP9 with Ryzen 7, RTX 3050 6GB, 16GB RAM and 512GB SSD at InfoTechs Nepal for gaming and creative work.",
+                "processor": "RYZEN 7 7445HS",
+                "gpu": "RTX 3050",
+                "ram_gb": 16,
+                "memory_layout": null,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 15.6,
+                "resolution": null,
+                "refresh_hz": 144,
+                "battery_mah": null,
+                "camera_mp": null,
+                "connection": null,
+                "anc": null,
+                "battery_hours": null,
+                "capacity_mah": null,
+                "output_watts": null,
+                "ports": null,
+                "accessory_type": null,
+                "compatible_with": null,
+                "color": null,
+                "region": null
+              },
+              "offers": [
+                {
+                  "id": "d2ce52dd660840da9901bd3c4689a18d",
+                  "retailer": "InfoTechs Nepal",
+                  "source_url": "https://infotechsnepal.com.np/product/lenovo-loq-15-ai-gaming-pc-amd-ryzen-7-7445hs-processor-16gb-ram-512gb-ssd-15-inch/",
+                  "image_url": null,
+                  "price": 168999,
+                  "currency": "NPR",
+                  "availability": "in_stock",
+                  "warranty": null,
+                  "quality": "incomplete",
+                  "checked_at": "2026-11-30T02:09:07.972913Z",
+                  "freshness": "stale",
+                  "is_demo": false,
+                  "product_id": "c88bd99acbde4fef90baf844550db6d6",
+                  "configuration_title": "Lenovo LOQ 15 AI Gaming PC (AMD Ryzen 7 7445HS Processor | 16GB RAM | 512GB SSD | NVIDIA GeForce RTX 3050 6GB Graphics | White Backlit Keyboard | 15.6\" FHD 144Hz 100% sRGB IPS Display)",
+                  "source_specs": {
+                    "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                    "summary": "Shop Lenovo LOQ 15AHP9 with Ryzen 7, RTX 3050 6GB, 16GB RAM and 512GB SSD at InfoTechs Nepal for gaming and creative work.",
+                    "processor": "RYZEN 7 7445HS",
+                    "gpu": "RTX 3050",
+                    "ram_gb": 16,
+                    "storage_gb": 512,
+                    "storage_type": "SSD",
+                    "display_inches": 15.6,
+                    "refresh_hz": 144
+                  },
+                  "configuration_match": "source_identity",
+                  "source_note": null
+                }
+              ],
+              "lowest_price": 168999,
+              "lowest_listed_price": 168999,
+              "source_product_ids": [
+                "c88bd99acbde4fef90baf844550db6d6"
+              ],
+              "comparison_basis": "source_identity",
+              "comparison_notes": [],
+              "match": null,
+              "match_notes": []
+            },
+            "score": 58,
+            "reasons": [
+              "Matches requested processor: RYZEN 7 7445HS",
+              "Same ram gb: 16",
+              "Same storage type: SSD"
+            ],
+            "differences": [
+              "gpu: RTX 3050 vs RTX 4060; performance equivalence not verified",
+              "storage gb: 512 vs requested 1024",
+              "brand: Lenovo vs requested ASUS",
+              "family: LOQ 15 vs requested TUF A15"
+            ]
+          },
+          {
+            "product": {
+              "id": "3e3c4e5cae324eeba3915963d77142aa",
+              "title": "Asus TUF Gaming A16 2026 (AMD Ryzen 7 170 Processor | 16GB RAM | 512GB SSD | NVIDIA Geforce RTX 4050 6GB Graphics | 1-Zone RGB Keyboard | 16\" WUXGA 144Hz IPS Display)",
+              "brand": "ASUS",
+              "family": "TUF A16",
+              "model_number": null,
+              "category": "laptop",
+              "condition": "new",
+              "is_demo": false,
+              "specs": {
+                "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                "summary": "Explore ASUS TUF laptop prices in Nepal, including TUF A15, A17, and F15 series for powerful gaming performance. Shop the best deals at InfoTechs Nepal.",
+                "processor": "RYZEN 7 170",
+                "gpu": "RTX 4050",
+                "ram_gb": 16,
+                "memory_layout": null,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 16,
+                "resolution": null,
+                "refresh_hz": 144,
+                "battery_mah": null,
+                "camera_mp": null,
+                "connection": null,
+                "anc": null,
+                "battery_hours": null,
+                "capacity_mah": null,
+                "output_watts": null,
+                "ports": null,
+                "accessory_type": null,
+                "compatible_with": null,
+                "color": null,
+                "region": null
+              },
+              "offers": [
+                {
+                  "id": "9bfadef3b90842ab979fa5d10ae556d8",
+                  "retailer": "InfoTechs Nepal",
+                  "source_url": "https://infotechsnepal.com.np/product/asus-tuf-gaming-a16-2026-amd-ryzen-7-170-processor-16gb-ram-512gb-ssd-16-inch/",
+                  "image_url": null,
+                  "price": 184499,
+                  "currency": "NPR",
+                  "availability": "in_stock",
+                  "warranty": null,
+                  "quality": "incomplete",
+                  "checked_at": "2026-11-30T02:12:39.677352Z",
+                  "freshness": "stale",
+                  "is_demo": false,
+                  "product_id": "3e3c4e5cae324eeba3915963d77142aa",
+                  "configuration_title": "Asus TUF Gaming A16 2026 (AMD Ryzen 7 170 Processor | 16GB RAM | 512GB SSD | NVIDIA Geforce RTX 4050 6GB Graphics | 1-Zone RGB Keyboard | 16\" WUXGA 144Hz IPS Display)",
+                  "source_specs": {
+                    "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                    "summary": "Explore ASUS TUF laptop prices in Nepal, including TUF A15, A17, and F15 series for powerful gaming performance. Shop the best deals at InfoTechs Nepal.",
+                    "processor": "RYZEN 7 170",
+                    "gpu": "RTX 4050",
+                    "ram_gb": 16,
+                    "storage_gb": 512,
+                    "storage_type": "SSD",
+                    "display_inches": 16,
+                    "refresh_hz": 144
+                  },
+                  "configuration_match": "source_identity",
+                  "source_note": null
+                }
+              ],
+              "lowest_price": 184499,
+              "lowest_listed_price": 184499,
+              "source_product_ids": [
+                "3e3c4e5cae324eeba3915963d77142aa"
+              ],
+              "comparison_basis": "source_identity",
+              "comparison_notes": [],
+              "match": null,
+              "match_notes": []
+            },
+            "score": 58,
+            "reasons": [
+              "Matches requested processor: RYZEN 7 170",
+              "Same ram gb: 16",
+              "Same storage type: SSD"
+            ],
+            "differences": [
+              "gpu: RTX 4050 vs RTX 4060; performance equivalence not verified",
+              "storage gb: 512 vs requested 1024",
+              "family: TUF A16 vs requested TUF A15"
+            ]
+          },
+          {
+            "product": {
+              "id": "5c2bf4eeeac34a1d8ab378cba3dd8a5b",
+              "title": "Lenovo LOQ 15 AI Gaming PC (AMD Ryzen 7 7445HS Processor | 16GB RAM | 512GB SSD | NVIDIA GeForce RTX 4050 6GB Graphics | White Backlit Keyboard | 15.6\" FHD 144Hz 100% sRGB IPS Display)",
+              "brand": "Lenovo",
+              "family": "LOQ 15",
+              "model_number": null,
+              "category": "laptop",
+              "condition": "new",
+              "is_demo": false,
+              "specs": {
+                "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                "summary": "Shop Lenovo LOQ 15AHP9 with Ryzen 7 7445HS, RTX 4050 6GB, 16GB RAM and 512GB SSD at InfoTechs Nepal for gaming and creative work.",
+                "processor": "RYZEN 7 7445HS",
+                "gpu": "RTX 4050",
+                "ram_gb": 16,
+                "memory_layout": null,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 15.6,
+                "resolution": null,
+                "refresh_hz": 144,
+                "battery_mah": null,
+                "camera_mp": null,
+                "connection": null,
+                "anc": null,
+                "battery_hours": null,
+                "capacity_mah": null,
+                "output_watts": null,
+                "ports": null,
+                "accessory_type": null,
+                "compatible_with": null,
+                "color": null,
+                "region": null
+              },
+              "offers": [
+                {
+                  "id": "51002a56116f4ea19575b35690590592",
+                  "retailer": "InfoTechs Nepal",
+                  "source_url": "https://infotechsnepal.com.np/product/lenovo-loq-15-ai-gaming-pc-amd-ryzen-7-7445hs-processor-16gb-ram-512gb-ssd-15-6-inch/",
+                  "image_url": null,
+                  "price": 189999,
+                  "currency": "NPR",
+                  "availability": "in_stock",
+                  "warranty": null,
+                  "quality": "incomplete",
+                  "checked_at": "2026-11-30T02:09:10.955206Z",
+                  "freshness": "stale",
+                  "is_demo": false,
+                  "product_id": "5c2bf4eeeac34a1d8ab378cba3dd8a5b",
+                  "configuration_title": "Lenovo LOQ 15 AI Gaming PC (AMD Ryzen 7 7445HS Processor | 16GB RAM | 512GB SSD | NVIDIA GeForce RTX 4050 6GB Graphics | White Backlit Keyboard | 15.6\" FHD 144Hz 100% sRGB IPS Display)",
+                  "source_specs": {
+                    "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                    "summary": "Shop Lenovo LOQ 15AHP9 with Ryzen 7 7445HS, RTX 4050 6GB, 16GB RAM and 512GB SSD at InfoTechs Nepal for gaming and creative work.",
+                    "processor": "RYZEN 7 7445HS",
+                    "gpu": "RTX 4050",
+                    "ram_gb": 16,
+                    "storage_gb": 512,
+                    "storage_type": "SSD",
+                    "display_inches": 15.6,
+                    "refresh_hz": 144
+                  },
+                  "configuration_match": "source_identity",
+                  "source_note": null
+                }
+              ],
+              "lowest_price": 189999,
+              "lowest_listed_price": 189999,
+              "source_product_ids": [
+                "5c2bf4eeeac34a1d8ab378cba3dd8a5b"
+              ],
+              "comparison_basis": "source_identity",
+              "comparison_notes": [],
+              "match": null,
+              "match_notes": []
+            },
+            "score": 58,
+            "reasons": [
+              "Matches requested processor: RYZEN 7 7445HS",
+              "Same ram gb: 16",
+              "Same storage type: SSD"
+            ],
+            "differences": [
+              "gpu: RTX 4050 vs RTX 4060; performance equivalence not verified",
+              "storage gb: 512 vs requested 1024",
+              "brand: Lenovo vs requested ASUS",
+              "family: LOQ 15 vs requested TUF A15"
+            ]
+          }
+        ],
+        "total": 1,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [],
+        "recommendation_reference": {
+          "id": "72870cafaec247bba5ce26ec10e11cd8",
+          "title": "ASUS TUF GAMING A15 (AMD Ryzen 7 7435HS Processor | 16GB RAM | 1TB SSD | NVIDIA Geforce RTX 4060 8GB Graphics |  15.6 FHD Display | 2 Year Int'l Warranty | 1 Year Perfect warranty)"
+        }
+      },
+      "all_results": [],
+      "outcome": "test_error",
+      "error": "Catalog pagination HTTP 422",
+      "elapsed_ms": 50035
+    },
+    {
+      "number": 2,
+      "query": "asus tuf a15 ryzen 7 rtx 4050",
+      "started_at": "2026-12-01T15:02:23.095Z",
+      "first_catalog_response_ms": 5288,
+      "first_priced_result_ms": 5288,
+      "first_fresh_price_ms": 15509,
+      "progressive_reads": [
+        {
+          "elapsed": 5288,
+          "total": 4,
+          "status": 200,
+          "priced": true,
+          "fresh": false
+        },
+        {
+          "elapsed": 11611,
+          "total": 4,
+          "status": 200,
+          "priced": true,
+          "fresh": false
+        },
+        {
+          "elapsed": 15509,
+          "total": 4,
+          "status": 200,
+          "priced": true,
+          "fresh": true
+        },
+        {
+          "elapsed": 20244,
+          "total": 4,
+          "status": 200,
+          "priced": true,
+          "fresh": true
+        },
+        {
+          "elapsed": 23786,
+          "total": 4,
+          "status": 200,
+          "priced": true,
+          "fresh": true
+        },
+        {
+          "elapsed": 26927,
+          "total": 4,
+          "status": 200,
+          "priced": true,
+          "fresh": true
+        },
+        {
+          "elapsed": 30071,
+          "total": 4,
+          "status": 200,
+          "priced": true,
+          "fresh": true
+        },
+        {
+          "elapsed": 33475,
+          "total": 4,
+          "status": 200,
+          "priced": true,
+          "fresh": true
+        },
+        {
+          "elapsed": 36963,
+          "total": 4,
+          "status": 200,
+          "priced": true,
+          "fresh": true
+        },
+        {
+          "elapsed": 41349,
+          "total": 4,
+          "status": 200,
+          "priced": true,
+          "fresh": true
+        },
+        {
+          "elapsed": 44816,
+          "total": 4,
+          "status": 200,
+          "priced": true,
+          "fresh": true
+        },
+        {
+          "elapsed": 49300,
+          "total": 4,
+          "status": 200,
+          "priced": true,
+          "fresh": true
+        }
+      ],
+      "final_catalog_response_ms": 49300,
+      "lookup_response_ms": 47451,
+      "ui_settled_ms": 49802,
+      "catalog_requests": 13,
+      "lookup_http": 200,
+      "lookup": {
+        "status": "completed",
+        "cache_hit": false,
+        "lookup_id": "dab3879b96174c638fb3cc784a16ab12",
+        "sources": [
+          {
+            "id": "hukut",
+            "name": "Hukut",
+            "status": "unavailable",
+            "cache_hit": false,
+            "job_id": "9f646c7a0c735c1094a89aec97b3d3c7",
+            "duration_ms": 1924,
+            "verified_prices": 0,
+            "imported": 0,
+            "message": "No matching listing found in the accessible pages checked. Coverage is limited."
+          },
+          {
+            "id": "maxell",
+            "name": "Maxell Computer",
+            "status": "completed",
+            "cache_hit": false,
+            "job_id": "0c1bd67c0fa55acf8ad4cc02190ba3ea",
+            "duration_ms": 12345,
+            "verified_prices": 3,
+            "imported": 3,
+            "message": "Prices checked; review matching and alternative configurations."
+          },
+          {
+            "id": "itti",
+            "name": "ITTI",
+            "status": "unavailable",
+            "cache_hit": false,
+            "job_id": "f188163970315a35a11c4f8a5f211885",
+            "duration_ms": 5674,
+            "verified_prices": 0,
+            "imported": 0,
+            "message": "No matching listing found in the accessible pages checked. Coverage is limited."
+          },
+          {
+            "id": "oliz",
+            "name": "Oliz Store",
+            "status": "unavailable",
+            "cache_hit": false,
+            "job_id": "a155bf16c62257f2885ea4cd1ddc3ca8",
+            "duration_ms": 3624,
+            "verified_prices": 0,
+            "imported": 0,
+            "message": "No matching listing found in the accessible pages checked. Coverage is limited."
+          },
+          {
+            "id": "bigbyte",
+            "name": "Bigbyte IT World",
+            "status": "completed",
+            "cache_hit": false,
+            "job_id": "33f0c3a822f95e50ad2634b1d0d55338",
+            "duration_ms": 10481,
+            "verified_prices": 6,
+            "imported": 6,
+            "message": "Prices checked; review matching and alternative configurations."
+          },
+          {
+            "id": "mudita",
+            "name": "Mudita Store",
+            "status": "partial",
+            "cache_hit": false,
+            "job_id": "0f2ca34a6cf35da4ac83ba1d3aba8fbb",
+            "duration_ms": 46876,
+            "verified_prices": 3,
+            "imported": 3,
+            "message": "Some pages could not be checked."
+          },
+          {
+            "id": "nagmani",
+            "name": "Nagmani",
+            "status": "completed",
+            "cache_hit": false,
+            "job_id": "46ef6703a3cd54d3b4de9a7dca710b69",
+            "duration_ms": 10911,
+            "verified_prices": 4,
+            "imported": 4,
+            "message": "Prices checked; review matching and alternative configurations."
+          },
+          {
+            "id": "neostore",
+            "name": "NeoStore",
+            "status": "unavailable",
+            "cache_hit": false,
+            "job_id": "793c0c446a70512ba35c05748437fb12",
+            "duration_ms": 4042,
+            "verified_prices": 0,
+            "imported": 0,
+            "message": "Retailer access or response time prevented a complete check. Try again later."
+          },
+          {
+            "id": "megatech",
+            "name": "Megatech",
+            "status": "unavailable",
+            "cache_hit": false,
+            "job_id": "ede1c62abc255c0fb939be8f9ec67d41",
+            "duration_ms": 2502,
+            "verified_prices": 0,
+            "imported": 0,
+            "message": "No matching listing found in the accessible pages checked. Coverage is limited."
+          },
+          {
+            "id": "infotechs",
+            "name": "InfoTechs Nepal",
+            "status": "completed",
+            "cache_hit": false,
+            "job_id": "d22b1024555c57b9b7fa0751fa27b78e",
+            "duration_ms": 20217,
+            "verified_prices": 6,
+            "imported": 6,
+            "message": "Prices checked; review matching and alternative configurations."
+          }
+        ],
+        "message": "Retailer checks finished. Availability and coverage vary by source."
+      },
+      "search_http": 200,
+      "search": {
+        "query": "asus tuf a15 ryzen 7 rtx 4050",
+        "model_query": "ASUS TUF A15",
+        "interpreted": {
+          "category": "laptop",
+          "brand": "ASUS",
+          "family": "TUF A15",
+          "model_number": null,
+          "processor": "RYZEN 7",
+          "gpu": "RTX 4050",
+          "ram_gb": null,
+          "storage_gb": null,
+          "storage_type": null,
+          "display_inches": null,
+          "refresh_hz": null,
+          "min_price": null,
+          "max_price": null,
+          "condition": null,
+          "gpu_or_better": false,
+          "warnings": [],
+          "accessory_type": null,
+          "capacity_mah": null,
+          "output_watts": null,
+          "title_terms": []
+        },
+        "results": [
+          {
+            "id": "55f4d50f22cf4a708fef66ff6a318027",
+            "title": "Asus TUF A15 (AMD Ryzen 7 7735HS Processor | 8GB RAM | 512GB SSD | NVIDIA GeForce RTX 4050 6GB Dedicated | 15.6-inch FHD Display)",
+            "brand": "ASUS",
+            "family": "TUF A15",
+            "model_number": null,
+            "category": "laptop",
+            "condition": "new",
+            "is_demo": false,
+            "specs": {
+              "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title",
+              "summary": "Explore ASUS TUF laptop prices in Nepal, including TUF A15, A17, and F15 series for powerful gaming performance. Shop the best deals at InfoTechs Nepal.",
+              "processor": "RYZEN 7 7735HS",
+              "gpu": "RTX 4050",
+              "ram_gb": 8,
+              "memory_layout": null,
+              "storage_gb": 512,
+              "storage_type": "SSD",
+              "display_inches": 15.6,
+              "resolution": null,
+              "refresh_hz": null,
+              "battery_mah": null,
+              "camera_mp": null,
+              "connection": null,
+              "anc": null,
+              "battery_hours": null,
+              "capacity_mah": null,
+              "output_watts": null,
+              "ports": null,
+              "accessory_type": null,
+              "compatible_with": null,
+              "color": null,
+              "region": null
+            },
+            "offers": [
+              {
+                "id": "9342bd66cf494ef1a61c10cc5188bb98",
+                "retailer": "InfoTechs Nepal",
+                "source_url": "https://infotechsnepal.com.np/product/asus-tuf-a15-ryzen-7-7735hs-8gb/",
+                "image_url": null,
+                "price": 139999,
+                "currency": "NPR",
+                "availability": "out_of_stock",
+                "warranty": null,
+                "quality": "incomplete",
+                "checked_at": "2026-12-01T15:02:28.532371Z",
+                "freshness": "recent",
+                "is_demo": false,
+                "product_id": "55f4d50f22cf4a708fef66ff6a318027",
+                "configuration_title": "Asus TUF A15 (AMD Ryzen 7 7735HS Processor | 8GB RAM | 512GB SSD | NVIDIA GeForce RTX 4050 6GB Dedicated | 15.6-inch FHD Display)",
+                "source_specs": {
+                  "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title",
+                  "summary": "Explore ASUS TUF laptop prices in Nepal, including TUF A15, A17, and F15 series for powerful gaming performance. Shop the best deals at InfoTechs Nepal.",
+                  "processor": "RYZEN 7 7735HS",
+                  "gpu": "RTX 4050",
+                  "ram_gb": 8,
+                  "storage_gb": 512,
+                  "storage_type": "SSD",
+                  "display_inches": 15.6
+                },
+                "configuration_match": "source_identity",
+                "source_note": null
+              }
+            ],
+            "lowest_price": null,
+            "lowest_listed_price": null,
+            "source_product_ids": [
+              "55f4d50f22cf4a708fef66ff6a318027"
+            ],
+            "comparison_basis": "source_identity",
+            "comparison_notes": [],
+            "match": "possible",
+            "match_notes": [
+              "Incomplete configuration; confirm specifications with the source."
+            ]
+          },
+          {
+            "id": "967d3827508e430c9fd0ebea03bf8629",
+            "title": "ASUS TUF Gaming A15 FA507 (Ryzen 7 7435HS, 16GB RAM, 512GB SSD, RTX 4050, 15.6″ FHD 144Hz, 2-Year Warranty )",
+            "brand": "ASUS",
+            "family": "TUF A15",
+            "model_number": null,
+            "category": "laptop",
+            "condition": "new",
+            "is_demo": false,
+            "specs": {
+              "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+              "summary": "Buy ASUS TUF Gaming A15 FA507 by ASUS Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Computer.",
+              "processor": "RYZEN 7 7435HS",
+              "gpu": "RTX 4050",
+              "ram_gb": 16,
+              "memory_layout": null,
+              "storage_gb": 512,
+              "storage_type": "SSD",
+              "display_inches": 15.6,
+              "resolution": null,
+              "refresh_hz": 144,
+              "battery_mah": null,
+              "camera_mp": null,
+              "connection": null,
+              "anc": null,
+              "battery_hours": null,
+              "capacity_mah": null,
+              "output_watts": null,
+              "ports": null,
+              "accessory_type": null,
+              "compatible_with": null,
+              "color": null,
+              "region": null
+            },
+            "offers": [
+              {
+                "id": "2395f01e5f7847dfb41aee63ae916276",
+                "retailer": "Maxell Computer",
+                "source_url": "https://www.maxell.com.np/product/asus-tuf-gaming-a15-fa507-ryzen-7-7435hs-16gb-ram-512gb-ssd-rtx-4050-156-fhd-144hz-2-year-warranty",
+                "image_url": null,
+                "price": 140000,
+                "currency": "NPR",
+                "availability": "out_of_stock",
+                "warranty": null,
+                "quality": "incomplete",
+                "checked_at": "2026-12-01T15:02:29.196510Z",
+                "freshness": "recent",
+                "is_demo": false,
+                "product_id": "967d3827508e430c9fd0ebea03bf8629",
+                "configuration_title": "ASUS TUF Gaming A15 FA507 (Ryzen 7 7435HS, 16GB RAM, 512GB SSD, RTX 4050, 15.6″ FHD 144Hz, 2-Year Warranty )",
+                "source_specs": {
+                  "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                  "summary": "Buy ASUS TUF Gaming A15 FA507 by ASUS Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Computer.",
+                  "processor": "RYZEN 7 7435HS",
+                  "gpu": "RTX 4050",
+                  "ram_gb": 16,
+                  "storage_gb": 512,
+                  "storage_type": "SSD",
+                  "display_inches": 15.6,
+                  "refresh_hz": 144
+                },
+                "configuration_match": "source_identity",
+                "source_note": null
+              }
+            ],
+            "lowest_price": null,
+            "lowest_listed_price": null,
+            "source_product_ids": [
+              "967d3827508e430c9fd0ebea03bf8629"
+            ],
+            "comparison_basis": "source_identity",
+            "comparison_notes": [],
+            "match": "possible",
+            "match_notes": [
+              "Incomplete configuration; confirm specifications with the source."
+            ]
+          },
+          {
+            "id": "43796127fa97438798eed9f2beaf88b7",
+            "title": "ASUS TUF Gaming A15 | Ryzen 7, RTX 4050, 1TB SSD, 8GB RAM",
+            "brand": "ASUS",
+            "family": "TUF A15",
+            "model_number": null,
+            "category": "laptop",
+            "condition": "new",
+            "is_demo": false,
+            "specs": {
+              "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title",
+              "summary": "Game like a pro with ASUS TUF Gaming A15, equipped with Ryzen 7 7735HS, RTX 4050, 1TB SSD, and 144Hz FHD Display. The ultimate gaming laptop.",
+              "processor": "RYZEN 7",
+              "gpu": "RTX 4050",
+              "ram_gb": 8,
+              "memory_layout": null,
+              "storage_gb": 1024,
+              "storage_type": "SSD",
+              "display_inches": null,
+              "resolution": null,
+              "refresh_hz": null,
+              "battery_mah": null,
+              "camera_mp": null,
+              "connection": null,
+              "anc": null,
+              "battery_hours": null,
+              "capacity_mah": null,
+              "output_watts": null,
+              "ports": null,
+              "accessory_type": null,
+              "compatible_with": null,
+              "color": null,
+              "region": null
+            },
+            "offers": [
+              {
+                "id": "39b19119b1514d749485f528ec413d92",
+                "retailer": "Bigbyte IT World",
+                "source_url": "https://bigbyte.com.np/asus-tuf-gaming-a15-7th-amd-ryzen-7-7735hs-15-6-inch-fhd-144-hz-display/",
+                "image_url": null,
+                "price": 142800,
+                "currency": "NPR",
+                "availability": "out_of_stock",
+                "warranty": null,
+                "quality": "incomplete",
+                "checked_at": "2026-12-01T15:02:27.095477Z",
+                "freshness": "recent",
+                "is_demo": false,
+                "product_id": "43796127fa97438798eed9f2beaf88b7",
+                "configuration_title": "ASUS TUF Gaming A15 | Ryzen 7, RTX 4050, 1TB SSD, 8GB RAM",
+                "source_specs": {
+                  "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title",
+                  "summary": "Game like a pro with ASUS TUF Gaming A15, equipped with Ryzen 7 7735HS, RTX 4050, 1TB SSD, and 144Hz FHD Display. The ultimate gaming laptop.",
+                  "processor": "RYZEN 7",
+                  "gpu": "RTX 4050",
+                  "ram_gb": 8,
+                  "storage_gb": 1024,
+                  "storage_type": "SSD"
+                },
+                "configuration_match": "source_identity",
+                "source_note": null
+              }
+            ],
+            "lowest_price": null,
+            "lowest_listed_price": null,
+            "source_product_ids": [
+              "43796127fa97438798eed9f2beaf88b7"
+            ],
+            "comparison_basis": "source_identity",
+            "comparison_notes": [],
+            "match": "possible",
+            "match_notes": [
+              "Incomplete configuration; confirm specifications with the source."
+            ]
+          },
+          {
+            "id": "de2f595f684049e3aa221ecbcbd2dd59",
+            "title": "ASUS TUF Gaming A15 (2023) FA507 (AMD Ryzen 7 - 7735HS Processor | 16GB RAM | 512GB SSD | NVIDIA RTX 4050 Graphics | 15.6\" FHD 144Hz Display)",
+            "brand": "ASUS",
+            "family": "TUF A15",
+            "model_number": null,
+            "category": "laptop",
+            "condition": "new",
+            "is_demo": false,
+            "specs": {
+              "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+              "summary": "Buy ASUS TUF Gaming A15 by ASUS Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Computer.",
+              "processor": "RYZEN 7 7735HS",
+              "gpu": "RTX 4050",
+              "ram_gb": 16,
+              "memory_layout": null,
+              "storage_gb": 512,
+              "storage_type": "SSD",
+              "display_inches": 15.6,
+              "resolution": null,
+              "refresh_hz": 144,
+              "battery_mah": null,
+              "camera_mp": null,
+              "connection": null,
+              "anc": null,
+              "battery_hours": null,
+              "capacity_mah": null,
+              "output_watts": null,
+              "ports": null,
+              "accessory_type": null,
+              "compatible_with": null,
+              "color": null,
+              "region": null
+            },
+            "offers": [
+              {
+                "id": "c0a5788fe84b49f187a739b1d6bedc4a",
+                "retailer": "Maxell Computer",
+                "source_url": "https://www.maxell.com.np/product/asus-tuf-gaming-a15-2023-fa507-amd-ryzen-7-7735hs-processor-16gb-ram-512gb-ssd-nvidia-rtx-4050-graphics-156-fhd-144hz-display",
+                "image_url": null,
+                "price": 143000,
+                "currency": "NPR",
+                "availability": "out_of_stock",
+                "warranty": null,
+                "quality": "incomplete",
+                "checked_at": "2026-12-01T15:02:30.547783Z",
+                "freshness": "recent",
+                "is_demo": false,
+                "product_id": "de2f595f684049e3aa221ecbcbd2dd59",
+                "configuration_title": "ASUS TUF Gaming A15 (2023) FA507 (AMD Ryzen 7 - 7735HS Processor | 16GB RAM | 512GB SSD | NVIDIA RTX 4050 Graphics | 15.6\" FHD 144Hz Display)",
+                "source_specs": {
+                  "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                  "summary": "Buy ASUS TUF Gaming A15 by ASUS Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Computer.",
+                  "processor": "RYZEN 7 7735HS",
+                  "gpu": "RTX 4050",
+                  "ram_gb": 16,
+                  "storage_gb": 512,
+                  "storage_type": "SSD",
+                  "display_inches": 15.6,
+                  "refresh_hz": 144
+                },
+                "configuration_match": "source_identity",
+                "source_note": null
+              }
+            ],
+            "lowest_price": null,
+            "lowest_listed_price": null,
+            "source_product_ids": [
+              "de2f595f684049e3aa221ecbcbd2dd59"
+            ],
+            "comparison_basis": "source_identity",
+            "comparison_notes": [],
+            "match": "possible",
+            "match_notes": [
+              "Incomplete configuration; confirm specifications with the source."
+            ]
+          }
+        ],
+        "alternatives": [
+          {
+            "product": {
+              "id": "3e3c4e5cae324eeba3915963d77142aa",
+              "title": "Asus TUF Gaming A16 2026 (AMD Ryzen 7 170 Processor | 16GB RAM | 512GB SSD | NVIDIA Geforce RTX 4050 6GB Graphics | 1-Zone RGB Keyboard | 16\" WUXGA 144Hz IPS Display)",
+              "brand": "ASUS",
+              "family": "TUF A16",
+              "model_number": null,
+              "category": "laptop",
+              "condition": "new",
+              "is_demo": false,
+              "specs": {
+                "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                "summary": "Explore ASUS TUF laptop prices in Nepal, including TUF A15, A17, and F15 series for powerful gaming performance. Shop the best deals at InfoTechs Nepal.",
+                "processor": "RYZEN 7 170",
+                "gpu": "RTX 4050",
+                "ram_gb": 16,
+                "memory_layout": null,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 16,
+                "resolution": null,
+                "refresh_hz": 144,
+                "battery_mah": null,
+                "camera_mp": null,
+                "connection": null,
+                "anc": null,
+                "battery_hours": null,
+                "capacity_mah": null,
+                "output_watts": null,
+                "ports": null,
+                "accessory_type": null,
+                "compatible_with": null,
+                "color": null,
+                "region": null
+              },
+              "offers": [
+                {
+                  "id": "9bfadef3b90842ab979fa5d10ae556d8",
+                  "retailer": "InfoTechs Nepal",
+                  "source_url": "https://infotechsnepal.com.np/product/asus-tuf-gaming-a16-2026-amd-ryzen-7-170-processor-16gb-ram-512gb-ssd-16-inch/",
+                  "image_url": null,
+                  "price": 184499,
+                  "currency": "NPR",
+                  "availability": "in_stock",
+                  "warranty": null,
+                  "quality": "incomplete",
+                  "checked_at": "2026-11-30T02:12:39.677352Z",
+                  "freshness": "stale",
+                  "is_demo": false,
+                  "product_id": "3e3c4e5cae324eeba3915963d77142aa",
+                  "configuration_title": "Asus TUF Gaming A16 2026 (AMD Ryzen 7 170 Processor | 16GB RAM | 512GB SSD | NVIDIA Geforce RTX 4050 6GB Graphics | 1-Zone RGB Keyboard | 16\" WUXGA 144Hz IPS Display)",
+                  "source_specs": {
+                    "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                    "summary": "Explore ASUS TUF laptop prices in Nepal, including TUF A15, A17, and F15 series for powerful gaming performance. Shop the best deals at InfoTechs Nepal.",
+                    "processor": "RYZEN 7 170",
+                    "gpu": "RTX 4050",
+                    "ram_gb": 16,
+                    "storage_gb": 512,
+                    "storage_type": "SSD",
+                    "display_inches": 16,
+                    "refresh_hz": 144
+                  },
+                  "configuration_match": "source_identity",
+                  "source_note": null
+                }
+              ],
+              "lowest_price": 184499,
+              "lowest_listed_price": 184499,
+              "source_product_ids": [
+                "3e3c4e5cae324eeba3915963d77142aa"
+              ],
+              "comparison_basis": "source_identity",
+              "comparison_notes": [],
+              "match": null,
+              "match_notes": []
+            },
+            "score": 92,
+            "reasons": [
+              "Matches requested processor: RYZEN 7 170",
+              "Same gpu: RTX 4050",
+              "Same storage type: SSD"
+            ],
+            "differences": [
+              "ram gb: 16 vs requested 8",
+              "storage gb: 512 vs requested 1024",
+              "family: TUF A16 vs requested TUF A15"
+            ]
+          },
+          {
+            "product": {
+              "id": "5c2bf4eeeac34a1d8ab378cba3dd8a5b",
+              "title": "Lenovo LOQ 15 AI Gaming PC (AMD Ryzen 7 7445HS Processor | 16GB RAM | 512GB SSD | NVIDIA GeForce RTX 4050 6GB Graphics | White Backlit Keyboard | 15.6\" FHD 144Hz 100% sRGB IPS Display)",
+              "brand": "Lenovo",
+              "family": "LOQ 15",
+              "model_number": null,
+              "category": "laptop",
+              "condition": "new",
+              "is_demo": false,
+              "specs": {
+                "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                "summary": "Shop Lenovo LOQ 15AHP9 with Ryzen 7 7445HS, RTX 4050 6GB, 16GB RAM and 512GB SSD at InfoTechs Nepal for gaming and creative work.",
+                "processor": "RYZEN 7 7445HS",
+                "gpu": "RTX 4050",
+                "ram_gb": 16,
+                "memory_layout": null,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 15.6,
+                "resolution": null,
+                "refresh_hz": 144,
+                "battery_mah": null,
+                "camera_mp": null,
+                "connection": null,
+                "anc": null,
+                "battery_hours": null,
+                "capacity_mah": null,
+                "output_watts": null,
+                "ports": null,
+                "accessory_type": null,
+                "compatible_with": null,
+                "color": null,
+                "region": null
+              },
+              "offers": [
+                {
+                  "id": "51002a56116f4ea19575b35690590592",
+                  "retailer": "InfoTechs Nepal",
+                  "source_url": "https://infotechsnepal.com.np/product/lenovo-loq-15-ai-gaming-pc-amd-ryzen-7-7445hs-processor-16gb-ram-512gb-ssd-15-6-inch/",
+                  "image_url": null,
+                  "price": 189999,
+                  "currency": "NPR",
+                  "availability": "in_stock",
+                  "warranty": null,
+                  "quality": "incomplete",
+                  "checked_at": "2026-11-30T02:09:10.955206Z",
+                  "freshness": "stale",
+                  "is_demo": false,
+                  "product_id": "5c2bf4eeeac34a1d8ab378cba3dd8a5b",
+                  "configuration_title": "Lenovo LOQ 15 AI Gaming PC (AMD Ryzen 7 7445HS Processor | 16GB RAM | 512GB SSD | NVIDIA GeForce RTX 4050 6GB Graphics | White Backlit Keyboard | 15.6\" FHD 144Hz 100% sRGB IPS Display)",
+                  "source_specs": {
+                    "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                    "summary": "Shop Lenovo LOQ 15AHP9 with Ryzen 7 7445HS, RTX 4050 6GB, 16GB RAM and 512GB SSD at InfoTechs Nepal for gaming and creative work.",
+                    "processor": "RYZEN 7 7445HS",
+                    "gpu": "RTX 4050",
+                    "ram_gb": 16,
+                    "storage_gb": 512,
+                    "storage_type": "SSD",
+                    "display_inches": 15.6,
+                    "refresh_hz": 144
+                  },
+                  "configuration_match": "source_identity",
+                  "source_note": null
+                }
+              ],
+              "lowest_price": 189999,
+              "lowest_listed_price": 189999,
+              "source_product_ids": [
+                "5c2bf4eeeac34a1d8ab378cba3dd8a5b"
+              ],
+              "comparison_basis": "source_identity",
+              "comparison_notes": [],
+              "match": null,
+              "match_notes": []
+            },
+            "score": 92,
+            "reasons": [
+              "Matches requested processor: RYZEN 7 7445HS",
+              "Same gpu: RTX 4050",
+              "Same storage type: SSD"
+            ],
+            "differences": [
+              "ram gb: 16 vs requested 8",
+              "storage gb: 512 vs requested 1024",
+              "brand: Lenovo vs requested ASUS",
+              "family: LOQ 15 vs requested TUF A15"
+            ]
+          },
+          {
+            "product": {
+              "id": "42f3b8ae8e694887965dc2e0f098b849",
+              "title": "Asus TUF Gaming A16 2025 (AMD Ryzen 7 7445HS Processor | 16GB RAM | 512GB SSD | NVIDIA Geforce RTX 4050 6GB Graphics | 16\" WUXGA  Bend WV 144Hz 100% sRGB IPS Display)",
+              "brand": "ASUS",
+              "family": "TUF A16",
+              "model_number": null,
+              "category": "laptop",
+              "condition": "new",
+              "is_demo": false,
+              "specs": {
+                "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                "summary": "Discover the best laptops for graphic designers in Nepal with powerful performance, accurate displays, and great prices. Shop now with warranty & delivery at InfoTechs Nepal.",
+                "processor": "RYZEN 7 7445HS",
+                "gpu": "RTX 4050",
+                "ram_gb": 16,
+                "memory_layout": null,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 16,
+                "resolution": null,
+                "refresh_hz": 144,
+                "battery_mah": null,
+                "camera_mp": null,
+                "connection": null,
+                "anc": null,
+                "battery_hours": null,
+                "capacity_mah": null,
+                "output_watts": null,
+                "ports": null,
+                "accessory_type": null,
+                "compatible_with": null,
+                "color": null,
+                "region": null
+              },
+              "offers": [
+                {
+                  "id": "751eb9e9fb1c4b17ac115981f414eecf",
+                  "retailer": "InfoTechs Nepal",
+                  "source_url": "https://infotechsnepal.com.np/product/asus-tuf-gaming-a16-ryzen-7-16gb-ram-512gb-ssd-rtx-4050-16-144hz-display/",
+                  "image_url": null,
+                  "price": 194999,
+                  "currency": "NPR",
+                  "availability": "in_stock",
+                  "warranty": null,
+                  "quality": "incomplete",
+                  "checked_at": "2026-11-30T02:12:48.521517Z",
+                  "freshness": "stale",
+                  "is_demo": false,
+                  "product_id": "42f3b8ae8e694887965dc2e0f098b849",
+                  "configuration_title": "Asus TUF Gaming A16 2025 (AMD Ryzen 7 7445HS Processor | 16GB RAM | 512GB SSD | NVIDIA Geforce RTX 4050 6GB Graphics | 16\" WUXGA  Bend WV 144Hz 100% sRGB IPS Display)",
+                  "source_specs": {
+                    "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                    "summary": "Discover the best laptops for graphic designers in Nepal with powerful performance, accurate displays, and great prices. Shop now with warranty & delivery at InfoTechs Nepal.",
+                    "processor": "RYZEN 7 7445HS",
+                    "gpu": "RTX 4050",
+                    "ram_gb": 16,
+                    "storage_gb": 512,
+                    "storage_type": "SSD",
+                    "display_inches": 16,
+                    "refresh_hz": 144
+                  },
+                  "configuration_match": "source_identity",
+                  "source_note": null
+                }
+              ],
+              "lowest_price": 194999,
+              "lowest_listed_price": 194999,
+              "source_product_ids": [
+                "42f3b8ae8e694887965dc2e0f098b849"
+              ],
+              "comparison_basis": "source_identity",
+              "comparison_notes": [],
+              "match": null,
+              "match_notes": []
+            },
+            "score": 92,
+            "reasons": [
+              "Matches requested processor: RYZEN 7 7445HS",
+              "Same gpu: RTX 4050",
+              "Same storage type: SSD"
+            ],
+            "differences": [
+              "ram gb: 16 vs requested 8",
+              "storage gb: 512 vs requested 1024",
+              "family: TUF A16 vs requested TUF A15"
+            ]
+          },
+          {
+            "product": {
+              "id": "351fa47bbbf54de9b2bec153460c9e81",
+              "title": "Asus TUF Gaming A16 (AMD Ryzen 7 170 Processor | 16GB RAM | 512GB SSD | NVIDIA Geforce RTX 4050 6GB Graphics | 1-Zone RGB Keyboard | 16\" FHD+(1920 x 1200) 144Hz IPS Display | 2 Yrs Int’l Warranty | 1 year Perfect Warranty) )",
+              "brand": "ASUS",
+              "family": "TUF A16",
+              "model_number": null,
+              "category": "laptop",
+              "condition": "new",
+              "is_demo": false,
+              "specs": {
+                "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                "summary": "Explore ASUS TUF laptop prices in Nepal, including TUF A15, A17, and F15 series for powerful gaming performance. Shop the best deals at InfoTechs Nepal.",
+                "processor": "RYZEN 7 170",
+                "gpu": "RTX 4050",
+                "ram_gb": 16,
+                "memory_layout": null,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 16,
+                "resolution": null,
+                "refresh_hz": 144,
+                "battery_mah": null,
+                "camera_mp": null,
+                "connection": null,
+                "anc": null,
+                "battery_hours": null,
+                "capacity_mah": null,
+                "output_watts": null,
+                "ports": null,
+                "accessory_type": null,
+                "compatible_with": null,
+                "color": null,
+                "region": null
+              },
+              "offers": [
+                {
+                  "id": "8dfe3be81b3d419e8199af167ff7e4fe",
+                  "retailer": "InfoTechs Nepal",
+                  "source_url": "https://infotechsnepal.com.np/product/asus-tuf-gaming-a16-amd-ryzen-7-170-processor-16gb-ram-512gb-ssd-16-display/",
+                  "image_url": null,
+                  "price": 244899,
+                  "currency": "NPR",
+                  "availability": "in_stock",
+                  "warranty": null,
+                  "quality": "incomplete",
+                  "checked_at": "2026-11-30T02:12:42.443275Z",
+                  "freshness": "stale",
+                  "is_demo": false,
+                  "product_id": "351fa47bbbf54de9b2bec153460c9e81",
+                  "configuration_title": "Asus TUF Gaming A16 (AMD Ryzen 7 170 Processor | 16GB RAM | 512GB SSD | NVIDIA Geforce RTX 4050 6GB Graphics | 1-Zone RGB Keyboard | 16\" FHD+(1920 x 1200) 144Hz IPS Display | 2 Yrs Int’l Warranty | 1 year Perfect Warranty) )",
+                  "source_specs": {
+                    "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                    "summary": "Explore ASUS TUF laptop prices in Nepal, including TUF A15, A17, and F15 series for powerful gaming performance. Shop the best deals at InfoTechs Nepal.",
+                    "processor": "RYZEN 7 170",
+                    "gpu": "RTX 4050",
+                    "ram_gb": 16,
+                    "storage_gb": 512,
+                    "storage_type": "SSD",
+                    "display_inches": 16,
+                    "refresh_hz": 144
+                  },
+                  "configuration_match": "source_identity",
+                  "source_note": null
+                }
+              ],
+              "lowest_price": 244899,
+              "lowest_listed_price": 244899,
+              "source_product_ids": [
+                "351fa47bbbf54de9b2bec153460c9e81"
+              ],
+              "comparison_basis": "source_identity",
+              "comparison_notes": [],
+              "match": null,
+              "match_notes": []
+            },
+            "score": 92,
+            "reasons": [
+              "Matches requested processor: RYZEN 7 170",
+              "Same gpu: RTX 4050",
+              "Same storage type: SSD"
+            ],
+            "differences": [
+              "ram gb: 16 vs requested 8",
+              "storage gb: 512 vs requested 1024",
+              "family: TUF A16 vs requested TUF A15"
+            ]
+          },
+          {
+            "product": {
+              "id": "a28ec44d5931400084e6b1de005a100f",
+              "title": "HP Victus 15 (Intel Core i5 13th Gen 13420H Processor | 16GB RAM | 512GB SSD | NVIDIA GeForce RTX 4050 6GB Graphics | 15.6\" FHD 144Hz Display)",
+              "brand": "HP",
+              "family": "VICTUS 15",
+              "model_number": null,
+              "category": "laptop",
+              "condition": "new",
+              "is_demo": false,
+              "specs": {
+                "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                "summary": "Explore the latest laptop price in Nepal from brands like Dell, Asus, MSI, HP, Lenovo, MSI, Acer, Apple & More. Shop genuine laptops at best deals and free delivery all over Nepal from InfoTechs Nepal.",
+                "processor": "CORE I5",
+                "gpu": "RTX 4050",
+                "ram_gb": 16,
+                "memory_layout": null,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 15.6,
+                "resolution": null,
+                "refresh_hz": 144,
+                "battery_mah": null,
+                "camera_mp": null,
+                "connection": null,
+                "anc": null,
+                "battery_hours": null,
+                "capacity_mah": null,
+                "output_watts": null,
+                "ports": null,
+                "accessory_type": null,
+                "compatible_with": null,
+                "color": null,
+                "region": null
+              },
+              "offers": [
+                {
+                  "id": "60d41695c2a04fcf9e09b001247dc659",
+                  "retailer": "InfoTechs Nepal",
+                  "source_url": "https://infotechsnepal.com.np/product/hp-victus-15-i5-13420h-16gb-ram-512gb-ssd-rtx-4050-15-6-inch/",
+                  "image_url": null,
+                  "price": 164999,
+                  "currency": "NPR",
+                  "availability": "in_stock",
+                  "warranty": null,
+                  "quality": "incomplete",
+                  "checked_at": "2026-11-30T01:39:29.199828Z",
+                  "freshness": "stale",
+                  "is_demo": false,
+                  "product_id": "a28ec44d5931400084e6b1de005a100f",
+                  "configuration_title": "HP Victus 15 (Intel Core i5 13th Gen 13420H Processor | 16GB RAM | 512GB SSD | NVIDIA GeForce RTX 4050 6GB Graphics | 15.6\" FHD 144Hz Display)",
+                  "source_specs": {
+                    "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                    "summary": "Explore the latest laptop price in Nepal from brands like Dell, Asus, MSI, HP, Lenovo, MSI, Acer, Apple & More. Shop genuine laptops at best deals and free delivery all over Nepal from InfoTechs Nepal.",
+                    "processor": "CORE I5",
+                    "gpu": "RTX 4050",
+                    "ram_gb": 16,
+                    "storage_gb": 512,
+                    "storage_type": "SSD",
+                    "display_inches": 15.6,
+                    "refresh_hz": 144
+                  },
+                  "configuration_match": "source_identity",
+                  "source_note": null
+                }
+              ],
+              "lowest_price": 164999,
+              "lowest_listed_price": 164999,
+              "source_product_ids": [
+                "a28ec44d5931400084e6b1de005a100f"
+              ],
+              "comparison_basis": "source_identity",
+              "comparison_notes": [],
+              "match": null,
+              "match_notes": []
+            },
+            "score": 67,
+            "reasons": [
+              "Same gpu: RTX 4050",
+              "Same storage type: SSD"
+            ],
+            "differences": [
+              "processor: CORE I5 vs RYZEN 7; performance equivalence not verified",
+              "ram gb: 16 vs requested 8",
+              "storage gb: 512 vs requested 1024",
+              "brand: HP vs requested ASUS",
+              "family: VICTUS 15 vs requested TUF A15"
+            ]
+          },
+          {
+            "product": {
+              "id": "9acd8fb782dc4ce690685ac12ddcb9ed",
+              "title": "Lenovo LOQ 15ARP9 ( Ryzen 5 (7235HS) | 16GB RAM | 512GB SSD | 6GB RTX 4050 Graphics | 15.6\" FHD Display | Luna Grey | Gaming Laptop | 1 Year Warranty )",
+              "brand": "Lenovo",
+              "family": "LOQ 15",
+              "model_number": null,
+              "category": "laptop",
+              "condition": "new",
+              "is_demo": false,
+              "specs": {
+                "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title",
+                "summary": "Buy Lenovo LOQ 15ARP9 by Lenovo Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Computer.",
+                "processor": "RYZEN 5",
+                "gpu": "RTX 4050",
+                "ram_gb": 16,
+                "memory_layout": null,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 15.6,
+                "resolution": null,
+                "refresh_hz": null,
+                "battery_mah": null,
+                "camera_mp": null,
+                "connection": null,
+                "anc": null,
+                "battery_hours": null,
+                "capacity_mah": null,
+                "output_watts": null,
+                "ports": null,
+                "accessory_type": null,
+                "compatible_with": null,
+                "color": null,
+                "region": null
+              },
+              "offers": [
+                {
+                  "id": "b03f84043cea41ee8592e1a2de331284",
+                  "retailer": "Maxell Computer",
+                  "source_url": "https://www.maxell.com.np/product/lenovo-loq-15arp9-ryzen-5-7235hs-16gb-ram-512gb-ssd-6gb-rtx-4050-graphics-156-fhd-display-luna-grey-gaming-laptop-1-year-warranty",
+                  "image_url": null,
+                  "price": 165000,
+                  "currency": "NPR",
+                  "availability": "in_stock",
+                  "warranty": null,
+                  "quality": "incomplete",
+                  "checked_at": "2026-11-30T02:08:49.974802Z",
+                  "freshness": "stale",
+                  "is_demo": false,
+                  "product_id": "9acd8fb782dc4ce690685ac12ddcb9ed",
+                  "configuration_title": "Lenovo LOQ 15ARP9 ( Ryzen 5 (7235HS) | 16GB RAM | 512GB SSD | 6GB RTX 4050 Graphics | 15.6\" FHD Display | Luna Grey | Gaming Laptop | 1 Year Warranty )",
+                  "source_specs": {
+                    "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title",
+                    "summary": "Buy Lenovo LOQ 15ARP9 by Lenovo Laptops in Nepal. Check current price, specifications, availability and warranty from Maxell Computer.",
+                    "processor": "RYZEN 5",
+                    "gpu": "RTX 4050",
+                    "ram_gb": 16,
+                    "storage_gb": 512,
+                    "storage_type": "SSD",
+                    "display_inches": 15.6
+                  },
+                  "configuration_match": "source_identity",
+                  "source_note": null
+                }
+              ],
+              "lowest_price": 165000,
+              "lowest_listed_price": 165000,
+              "source_product_ids": [
+                "9acd8fb782dc4ce690685ac12ddcb9ed"
+              ],
+              "comparison_basis": "source_identity",
+              "comparison_notes": [],
+              "match": null,
+              "match_notes": []
+            },
+            "score": 67,
+            "reasons": [
+              "Same gpu: RTX 4050",
+              "Same storage type: SSD"
+            ],
+            "differences": [
+              "processor: RYZEN 5 vs RYZEN 7; performance equivalence not verified",
+              "ram gb: 16 vs requested 8",
+              "storage gb: 512 vs requested 1024",
+              "brand: Lenovo vs requested ASUS",
+              "family: LOQ 15 vs requested TUF A15"
+            ]
+          },
+          {
+            "product": {
+              "id": "419e0a26f91c43febfe187f5b5f483c5",
+              "title": "Lenovo LOQ 15 | AMD Ryzen 5 7235HS | 16GB RAM | 512GB SSD | NVIDIA GeForce RTX 4050 6GB | 15.6″ FHD IPS Display",
+              "brand": "Lenovo",
+              "family": "LOQ 15",
+              "model_number": null,
+              "category": "laptop",
+              "condition": "new",
+              "is_demo": false,
+              "specs": {
+                "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title",
+                "summary": "Explore the latest laptop price in Nepal from brands like Dell, Asus, MSI, HP, Lenovo, MSI, Acer, Apple & More. Shop genuine laptops at best deals and free delivery all over Nepal from InfoTechs Nepal.",
+                "processor": "RYZEN 5 7235HS",
+                "gpu": "RTX 4050",
+                "ram_gb": 16,
+                "memory_layout": null,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 15.6,
+                "resolution": null,
+                "refresh_hz": null,
+                "battery_mah": null,
+                "camera_mp": null,
+                "connection": null,
+                "anc": null,
+                "battery_hours": null,
+                "capacity_mah": null,
+                "output_watts": null,
+                "ports": null,
+                "accessory_type": null,
+                "compatible_with": null,
+                "color": null,
+                "region": null
+              },
+              "offers": [
+                {
+                  "id": "c236dcf10cc84583a94f292a2758cafd",
+                  "retailer": "InfoTechs Nepal",
+                  "source_url": "https://infotechsnepal.com.np/product/lenovo-loq-15-15arp9-ryzen-5-7235hs-16gb-ram-512gb-ssd-nvidia-rtx-4050-6gb-dedicated-graphics-15-6-fhd/",
+                  "image_url": null,
+                  "price": 171999,
+                  "currency": "NPR",
+                  "availability": "in_stock",
+                  "warranty": null,
+                  "quality": "incomplete",
+                  "checked_at": "2026-11-30T02:08:53.559440Z",
+                  "freshness": "stale",
+                  "is_demo": false,
+                  "product_id": "419e0a26f91c43febfe187f5b5f483c5",
+                  "configuration_title": "Lenovo LOQ 15 | AMD Ryzen 5 7235HS | 16GB RAM | 512GB SSD | NVIDIA GeForce RTX 4050 6GB | 15.6″ FHD IPS Display",
+                  "source_specs": {
+                    "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title",
+                    "summary": "Explore the latest laptop price in Nepal from brands like Dell, Asus, MSI, HP, Lenovo, MSI, Acer, Apple & More. Shop genuine laptops at best deals and free delivery all over Nepal from InfoTechs Nepal.",
+                    "processor": "RYZEN 5 7235HS",
+                    "gpu": "RTX 4050",
+                    "ram_gb": 16,
+                    "storage_gb": 512,
+                    "storage_type": "SSD",
+                    "display_inches": 15.6
+                  },
+                  "configuration_match": "source_identity",
+                  "source_note": null
+                }
+              ],
+              "lowest_price": 171999,
+              "lowest_listed_price": 171999,
+              "source_product_ids": [
+                "419e0a26f91c43febfe187f5b5f483c5"
+              ],
+              "comparison_basis": "source_identity",
+              "comparison_notes": [],
+              "match": null,
+              "match_notes": []
+            },
+            "score": 67,
+            "reasons": [
+              "Same gpu: RTX 4050",
+              "Same storage type: SSD"
+            ],
+            "differences": [
+              "processor: RYZEN 5 7235HS vs RYZEN 7; performance equivalence not verified",
+              "ram gb: 16 vs requested 8",
+              "storage gb: 512 vs requested 1024",
+              "brand: Lenovo vs requested ASUS",
+              "family: LOQ 15 vs requested TUF A15"
+            ]
+          },
+          {
+            "product": {
+              "id": "a356ce341d2c4d97966c25834d62a5ee",
+              "title": "HP Victus 15  (Intel Core i7 13th Gen 13620H Processor | 16GB RAM | 512GB SSD | NVIDIA GeForce RTX 4050 6GB Graphics | Single-Zone White Backlighting | 15.6\" FHD 144Hz IPS Display | 1 Year Hardware Warranty)",
+              "brand": "HP",
+              "family": "VICTUS 15",
+              "model_number": null,
+              "category": "laptop",
+              "condition": "new",
+              "is_demo": false,
+              "specs": {
+                "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                "summary": "Buy HP Victus 15 with Intel Core i7-13620H, 16GB RAM, 512GB SSD and RTX 4050 6GB graphics for gaming and creative work at InfoTechs Nepal.",
+                "processor": "CORE I7",
+                "gpu": "RTX 4050",
+                "ram_gb": 16,
+                "memory_layout": null,
+                "storage_gb": 512,
+                "storage_type": "SSD",
+                "display_inches": 15.6,
+                "resolution": null,
+                "refresh_hz": 144,
+                "battery_mah": null,
+                "camera_mp": null,
+                "connection": null,
+                "anc": null,
+                "battery_hours": null,
+                "capacity_mah": null,
+                "output_watts": null,
+                "ports": null,
+                "accessory_type": null,
+                "compatible_with": null,
+                "color": null,
+                "region": null
+              },
+              "offers": [
+                {
+                  "id": "81ebe05440df4406992976a99da94b1c",
+                  "retailer": "InfoTechs Nepal",
+                  "source_url": "https://infotechsnepal.com.np/product/hp-victus-15-intel-core-i7-13th-gen-13620h-processor-16gb-ram-512gb-ssd-15-6-inch/",
+                  "image_url": null,
+                  "price": 179999,
+                  "currency": "NPR",
+                  "availability": "in_stock",
+                  "warranty": null,
+                  "quality": "incomplete",
+                  "checked_at": "2026-11-30T01:39:38.430653Z",
+                  "freshness": "stale",
+                  "is_demo": false,
+                  "product_id": "a356ce341d2c4d97966c25834d62a5ee",
+                  "configuration_title": "HP Victus 15  (Intel Core i7 13th Gen 13620H Processor | 16GB RAM | 512GB SSD | NVIDIA GeForce RTX 4050 6GB Graphics | Single-Zone White Backlighting | 15.6\" FHD 144Hz IPS Display | 1 Year Hardware Warranty)",
+                  "source_specs": {
+                    "evidence": "processor: product title; gpu: product title; ram_gb: product title; storage_gb: product title; storage_type: product title; display_inches: product title; refresh_hz: product title",
+                    "summary": "Buy HP Victus 15 with Intel Core i7-13620H, 16GB RAM, 512GB SSD and RTX 4050 6GB graphics for gaming and creative work at InfoTechs Nepal.",
+                    "processor": "CORE I7",
+                    "gpu": "RTX 4050",
+                    "ram_gb": 16,
+                    "storage_gb": 512,
+                    "storage_type": "SSD",
+                    "display_inches": 15.6,
+                    "refresh_hz": 144
+                  },
+                  "configuration_match": "source_identity",
+                  "source_note": null
+                }
+              ],
+              "lowest_price": 179999,
+              "lowest_listed_price": 179999,
+              "source_product_ids": [
+                "a356ce341d2c4d97966c25834d62a5ee"
+              ],
+              "comparison_basis": "source_identity",
+              "comparison_notes": [],
+              "match": null,
+              "match_notes": []
+            },
+            "score": 67,
+            "reasons": [
+              "Same gpu: RTX 4050",
+              "Same storage type: SSD"
+            ],
+            "differences": [
+              "processor: CORE I7 vs RYZEN 7; performance equivalence not verified",
+              "ram gb: 16 vs requested 8",
+              "storage gb: 512 vs requested 1024",
+              "brand: HP vs requested ASUS",
+              "family: VICTUS 15 vs requested TUF A15"
+            ]
+          }
+        ],
+        "total": 4,
+        "page": 1,
+        "page_size": 12,
+        "data_mode": "live",
+        "warnings": [],
+        "recommendation_reference": {
+          "id": "43796127fa97438798eed9f2beaf88b7",
+          "title": "ASUS TUF Gaming A15 | Ryzen 7, RTX 4050, 1TB SSD, 8GB RAM"
+        }
+      },
+      "all_results": [],
+      "outcome": "test_error",
+      "error": "Catalog pagination HTTP 422",
+      "elapsed_ms": 49899
+    }
+  ],
+  "initial_catalog_total": 440
+}

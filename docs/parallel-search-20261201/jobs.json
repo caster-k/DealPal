@@ -1,0 +1,702 @@
+{
+  "1a770bc426af5c7197b1e34f58d20c32": {
+    "source": "hukut",
+    "started_at": "2026-12-01T16:39:33.511394+00:00",
+    "finished_at": "2026-12-01T16:39:34.926587+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "68f30028de7d5cd39de5ad81484efe19": {
+    "source": "itti",
+    "started_at": "2026-12-01T16:39:33.543168+00:00",
+    "finished_at": "2026-12-01T16:39:36.373842+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "b9c3758a6224512badb18d2b62f3198d": {
+    "source": "oliz",
+    "started_at": "2026-12-01T16:39:33.558594+00:00",
+    "finished_at": "2026-12-01T16:39:34.991295+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "57be0524cb6b55ae9b98a9861738e3ab": {
+    "source": "megatech",
+    "started_at": "2026-12-01T16:39:33.628119+00:00",
+    "finished_at": "2026-12-01T16:39:36.605357+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "91d0103982de5e218529a908c006073a": {
+    "source": "nagmani",
+    "started_at": "2026-12-01T16:39:33.595444+00:00",
+    "finished_at": "2026-12-01T16:39:42.357530+00:00",
+    "imported": 4,
+    "status": "completed"
+  },
+  "2e29fdc2345252afbc04059cd2b2f57b": {
+    "source": "maxell",
+    "started_at": "2026-12-01T16:39:33.512478+00:00",
+    "finished_at": "2026-12-01T16:39:43.825044+00:00",
+    "imported": 3,
+    "status": "completed"
+  },
+  "cde2e046c5655d949d21675a628c91c6": {
+    "source": "bigbyte",
+    "started_at": "2026-12-01T16:39:33.574058+00:00",
+    "finished_at": "2026-12-01T16:39:42.545782+00:00",
+    "imported": 6,
+    "status": "completed"
+  },
+  "2a74f75aaea45bc78062d0bee59eadea": {
+    "source": "mudita",
+    "started_at": "2026-12-01T16:39:33.589539+00:00",
+    "finished_at": "2026-12-01T16:39:46.666231+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "f3faa48564f55cc7a34fe7f578eb82d3": {
+    "source": "infotechs",
+    "started_at": "2026-12-01T16:39:33.643680+00:00",
+    "finished_at": "2026-12-01T16:39:53.646954+00:00",
+    "imported": 5,
+    "status": "partial"
+  },
+  "cd455e6f02565bf2a63d12962e4bf288": {
+    "source": "maxell",
+    "started_at": "2026-12-01T16:40:09.218747+00:00",
+    "finished_at": "2026-12-01T16:40:14.283320+00:00",
+    "imported": 3,
+    "status": "completed"
+  },
+  "b88530ec74185794a9f8717ac5173f8d": {
+    "source": "hukut",
+    "started_at": "2026-12-01T16:40:09.218240+00:00",
+    "finished_at": "2026-12-01T16:40:09.494825+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "9c3ad6bc9def5af0b02bb52e4267793a": {
+    "source": "oliz",
+    "started_at": "2026-12-01T16:40:09.229148+00:00",
+    "finished_at": "2026-12-01T16:40:10.520331+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "445c3ea0b5ba5871a3579f6a0a038026": {
+    "source": "neostore",
+    "started_at": "2026-12-01T16:40:09.239751+00:00",
+    "finished_at": "2026-12-01T16:40:11.936543+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "3f78796f1b9d5e9381f8218907d6ede3": {
+    "source": "itti",
+    "started_at": "2026-12-01T16:40:09.219256+00:00",
+    "finished_at": "2026-12-01T16:40:18.210619+00:00",
+    "imported": 5,
+    "status": "partial"
+  },
+  "fb0f1f275dac53e2ac96fbf948810e3f": {
+    "source": "nagmani",
+    "started_at": "2026-12-01T16:40:09.234109+00:00",
+    "finished_at": "2026-12-01T16:40:19.061050+00:00",
+    "imported": 5,
+    "status": "partial"
+  },
+  "60251398b6a95e5b8fb2c3cf2170109b": {
+    "source": "itti",
+    "started_at": "2026-12-01T16:29:51.276127+00:00",
+    "finished_at": "2026-12-01T16:29:53.806734+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "520be5c7a8e359baa6cb82ed086ebf67": {
+    "source": "maxell",
+    "started_at": "2026-12-01T16:30:51.263821+00:00",
+    "finished_at": "2026-12-01T16:31:04.395724+00:00",
+    "imported": 6,
+    "status": "completed"
+  },
+  "97b18caf2a0857f38672f5b020b0f03d": {
+    "source": "megatech",
+    "started_at": "2026-12-01T16:31:52.926144+00:00",
+    "finished_at": "2026-12-01T16:31:54.529324+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "e5005bef16565476bdc8f7104c2bada4": {
+    "source": "hukut",
+    "started_at": "2026-12-01T16:32:57.119062+00:00",
+    "finished_at": "2026-12-01T16:32:58.369401+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "5c8d85ea0f90555b978c102826073556": {
+    "source": "mudita",
+    "started_at": "2026-12-01T16:30:51.266967+00:00",
+    "finished_at": "2026-12-01T16:31:37.348123+00:00",
+    "imported": 4,
+    "status": "partial"
+  },
+  "9acdef7223b85aadbea27483c5c3d479": {
+    "source": "infotechs",
+    "started_at": "2026-12-01T16:31:52.927070+00:00",
+    "finished_at": "2026-12-01T16:32:13.483228+00:00",
+    "imported": 6,
+    "status": "completed"
+  },
+  "77ec7e2fa9925252b19b204d5a3cc3da": {
+    "source": "itti",
+    "started_at": "2026-12-01T16:32:57.120625+00:00",
+    "finished_at": "2026-12-01T16:32:59.590909+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "bce5ef9fd1ea5bc5b89ac220f8874253": {
+    "source": "neostore",
+    "started_at": "2026-12-01T16:31:52.925434+00:00",
+    "finished_at": "2026-12-01T16:31:55.899891+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "30e2a88d506c512e9ab396cdf4705cfe": {
+    "source": "bigbyte",
+    "started_at": "2026-12-01T16:40:09.229848+00:00",
+    "finished_at": "2026-12-01T16:40:19.927519+00:00",
+    "imported": 4,
+    "status": "partial"
+  },
+  "61af4afb39a752a6b76f8336361d370f": {
+    "source": "mudita",
+    "started_at": "2026-12-01T16:40:09.233347+00:00",
+    "finished_at": "2026-12-01T16:40:22.245977+00:00",
+    "imported": 1,
+    "status": "partial"
+  },
+  "bba9b72b1958502e800741084966d689": {
+    "source": "bigbyte",
+    "started_at": "2026-12-01T16:32:57.121938+00:00",
+    "finished_at": "2026-12-01T16:33:14.105969+00:00",
+    "imported": 1,
+    "status": "partial"
+  },
+  "852f61c770b65fe8a99b6139d32f915e": {
+    "source": "hukut",
+    "started_at": "2026-12-01T16:40:43.553323+00:00",
+    "finished_at": "2026-12-01T16:40:44.419839+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "ce67d8e31cc9532a9d11784ad7d8c0ec": {
+    "source": "megatech",
+    "started_at": "2026-12-01T16:40:43.618730+00:00",
+    "finished_at": "2026-12-01T16:40:44.850112+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "44237b904e6c5d45aeda0349a2b4eb57": {
+    "source": "oliz",
+    "started_at": "2026-12-01T16:40:43.564987+00:00",
+    "finished_at": "2026-12-01T16:40:45.170348+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "4eb88f6995dd54ecb2002e75222be2b0": {
+    "source": "itti",
+    "started_at": "2026-12-01T16:40:43.559537+00:00",
+    "finished_at": "2026-12-01T16:40:45.830966+00:00",
+    "imported": 1,
+    "status": "completed"
+  },
+  "a673630db56558cbaa1c0dc75e247a6e": {
+    "source": "bigbyte",
+    "started_at": "2026-12-01T16:40:43.565489+00:00",
+    "finished_at": "2026-12-01T16:40:56.203184+00:00",
+    "imported": 4,
+    "status": "completed"
+  },
+  "3923cd549b005862ac5045ee38dd6d62": {
+    "source": "mudita",
+    "started_at": "2026-12-01T16:40:43.569223+00:00",
+    "finished_at": "2026-12-01T16:40:57.004910+00:00",
+    "imported": 2,
+    "status": "partial"
+  },
+  "045b117651a554429c8112d6acd10c6b": {
+    "source": "neostore",
+    "started_at": "2026-12-01T16:40:43.600030+00:00",
+    "finished_at": "2026-12-01T16:40:45.988210+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "491917a80ce65cd29579873778f7bbba": {
+    "source": "maxell",
+    "started_at": "2026-12-01T16:40:43.553902+00:00",
+    "finished_at": "2026-12-01T16:40:52.942067+00:00",
+    "imported": 5,
+    "status": "completed"
+  },
+  "467b231171ec55ca99a1b59cc52e8f9c": {
+    "source": "infotechs",
+    "started_at": "2026-12-01T16:40:43.912804+00:00",
+    "finished_at": "2026-12-01T16:41:01.728163+00:00",
+    "imported": 6,
+    "status": "completed"
+  },
+  "9a82fe3ba6fa53f5b6b4b27d68ba39b9": {
+    "source": "itti",
+    "started_at": "2026-12-01T16:41:17.185738+00:00",
+    "finished_at": "2026-12-01T16:41:19.064917+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "dc01129dbe11525ba773564683ceda8b": {
+    "source": "bigbyte",
+    "started_at": "2026-12-01T16:41:17.195214+00:00",
+    "finished_at": "2026-12-01T16:41:34.978284+00:00",
+    "imported": 1,
+    "status": "partial"
+  },
+  "774f3da5a4275e299bdfe34f8c210574": {
+    "source": "hukut",
+    "started_at": "2026-12-01T16:41:53.348177+00:00",
+    "finished_at": "2026-12-01T16:41:53.885587+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "bcb157118a5952aca15b1d865907f1f2": {
+    "source": "mudita",
+    "started_at": "2026-12-01T16:32:57.122737+00:00",
+    "finished_at": "2026-12-01T16:33:39.946443+00:00",
+    "imported": 1,
+    "status": "partial"
+  },
+  "38a2a21e07f854039dec5ad15a2174ab": {
+    "source": "megatech",
+    "started_at": "2026-12-01T16:33:57.786225+00:00",
+    "finished_at": "2026-12-01T16:33:59.060217+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "7e41c8a829fc5d019a924a2ce85d15db": {
+    "source": "maxell",
+    "started_at": "2026-12-01T16:33:57.782511+00:00",
+    "finished_at": "2026-12-01T16:34:09.073110+00:00",
+    "imported": 4,
+    "status": "completed"
+  },
+  "7a590704bb6a5226ae6b8121efce5b9d": {
+    "source": "mudita",
+    "started_at": "2026-12-01T16:33:57.784441+00:00",
+    "finished_at": "2026-12-01T16:34:42.974358+00:00",
+    "imported": 3,
+    "status": "partial"
+  },
+  "0f3bcf47ddcb57dd98f287966b693ccc": {
+    "source": "nagmani",
+    "started_at": "2026-12-01T16:41:53.360955+00:00",
+    "finished_at": "2026-12-01T16:41:57.956438+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "efdedc4acec25f32a6fd1d3042546787": {
+    "source": "neostore",
+    "started_at": "2026-12-01T16:39:33.621285+00:00",
+    "finished_at": "2026-12-01T16:39:34.491382+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "b301134d1d8e5e25a35e64d73de574fe": {
+    "source": "oliz",
+    "started_at": "2026-12-01T16:29:51.276813+00:00",
+    "finished_at": "2026-12-01T16:29:52.887349+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "23570089764a521c99ff061c3780e7b6": {
+    "source": "infotechs",
+    "started_at": "2026-12-01T16:29:51.289494+00:00",
+    "finished_at": "2026-12-01T16:30:14.206868+00:00",
+    "imported": 6,
+    "status": "completed"
+  },
+  "11ab0e38ab8d5211ac1fa4546d0cd0b7": {
+    "source": "itti",
+    "started_at": "2026-12-01T16:30:51.265011+00:00",
+    "finished_at": "2026-12-01T16:31:04.303463+00:00",
+    "imported": 5,
+    "status": "partial"
+  },
+  "a60880c2bf4d53a09856ecb6e76f4722": {
+    "source": "megatech",
+    "started_at": "2026-12-01T16:29:51.280073+00:00",
+    "finished_at": "2026-12-01T16:29:52.064454+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "09de6a7a2d2b577b8d1219e2f99f1745": {
+    "source": "neostore",
+    "started_at": "2026-12-01T16:29:51.279324+00:00",
+    "finished_at": "2026-12-01T16:29:54.561600+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "cf54d471cf015a0b9e75586b415e957c": {
+    "source": "maxell",
+    "started_at": "2026-12-01T16:29:51.274602+00:00",
+    "finished_at": "2026-12-01T16:30:00.937713+00:00",
+    "imported": 3,
+    "status": "completed"
+  },
+  "6534963684605e0d93c242dcd65d3f8d": {
+    "source": "hukut",
+    "started_at": "2026-12-01T16:30:51.263000+00:00",
+    "finished_at": "2026-12-01T16:30:52.275847+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "0e8c7c4360eb52039fa26a6761556d3e": {
+    "source": "hukut",
+    "started_at": "2026-12-01T16:31:52.921577+00:00",
+    "finished_at": "2026-12-01T16:31:54.221096+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "cf6d6aca3bdd5e9fa4a531d6055de728": {
+    "source": "itti",
+    "started_at": "2026-12-01T16:31:52.922553+00:00",
+    "finished_at": "2026-12-01T16:31:56.535589+00:00",
+    "imported": 1,
+    "status": "completed"
+  },
+  "b9f24e84be265060823c823de56c8459": {
+    "source": "maxell",
+    "started_at": "2026-12-01T16:31:52.922030+00:00",
+    "finished_at": "2026-12-01T16:32:04.406152+00:00",
+    "imported": 5,
+    "status": "completed"
+  },
+  "b1bdd4071aca5179bc363a387ffd1648": {
+    "source": "megatech",
+    "started_at": "2026-12-01T16:32:57.125586+00:00",
+    "finished_at": "2026-12-01T16:33:09.237032+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "63c31c25bc705c258a08d33b2f8a0a05": {
+    "source": "hukut",
+    "started_at": "2026-12-01T16:33:57.781415+00:00",
+    "finished_at": "2026-12-01T16:33:58.355713+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "e023e758b0a55e71818f04169dc1a22e": {
+    "source": "nagmani",
+    "started_at": "2026-12-01T16:33:57.784893+00:00",
+    "finished_at": "2026-12-01T16:34:02.558508+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "18b99db1b5475055863d7e7bb7cb151d": {
+    "source": "bigbyte",
+    "started_at": "2026-12-01T16:33:57.783982+00:00",
+    "finished_at": "2026-12-01T16:34:06.526905+00:00",
+    "imported": 6,
+    "status": "partial"
+  },
+  "c5248a5696c8520fa6d47441d7999324": {
+    "source": "nagmani",
+    "started_at": "2026-12-01T16:29:51.278591+00:00",
+    "finished_at": "2026-12-01T16:30:00.343023+00:00",
+    "imported": 5,
+    "status": "completed"
+  },
+  "e215d2b7d3725c7fa1d68a3ec933c375": {
+    "source": "mudita",
+    "started_at": "2026-12-01T16:29:51.277849+00:00",
+    "finished_at": "2026-12-01T16:30:35.111164+00:00",
+    "imported": 3,
+    "status": "partial"
+  },
+  "cbeda8996ee256b7aad502308c652d58": {
+    "source": "oliz",
+    "started_at": "2026-12-01T16:30:51.265591+00:00",
+    "finished_at": "2026-12-01T16:30:54.251155+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "f676b68a480358fc8f1d656a57297b6f": {
+    "source": "nagmani",
+    "started_at": "2026-12-01T16:30:51.267532+00:00",
+    "finished_at": "2026-12-01T16:31:03.505361+00:00",
+    "imported": 5,
+    "status": "partial"
+  },
+  "7aa418c798325659b94a028e8f5a5136": {
+    "source": "bigbyte",
+    "started_at": "2026-12-01T16:30:51.266145+00:00",
+    "finished_at": "2026-12-01T16:31:06.877672+00:00",
+    "imported": 4,
+    "status": "partial"
+  },
+  "757df3d32f1358b88e9dab26f225aab0": {
+    "source": "infotechs",
+    "started_at": "2026-12-01T16:30:51.269359+00:00",
+    "finished_at": "2026-12-01T16:31:14.371300+00:00",
+    "imported": 5,
+    "status": "partial"
+  },
+  "a0fdf01820c75e2f8c735d40101507fc": {
+    "source": "hukut",
+    "started_at": "2026-12-01T16:29:51.274020+00:00",
+    "finished_at": "2026-12-01T16:29:51.942288+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "9c078b353fb65f6a9d9be531956f6a07": {
+    "source": "bigbyte",
+    "started_at": "2026-12-01T16:29:51.277306+00:00",
+    "finished_at": "2026-12-01T16:30:01.547024+00:00",
+    "imported": 6,
+    "status": "completed"
+  },
+  "f55f68f78d5158f7b30ae737a70841b1": {
+    "source": "neostore",
+    "started_at": "2026-12-01T16:30:51.268054+00:00",
+    "finished_at": "2026-12-01T16:30:55.648289+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "cfd55495613354f1ba8c41bcb7507bc5": {
+    "source": "megatech",
+    "started_at": "2026-12-01T16:30:51.268707+00:00",
+    "finished_at": "2026-12-01T16:31:05.488040+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "ec0a8a655f9455b4a08e0d249366c82d": {
+    "source": "oliz",
+    "started_at": "2026-12-01T16:31:52.923062+00:00",
+    "finished_at": "2026-12-01T16:31:55.744730+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "9737379523ef5d3ea405aa30ba0e93ee": {
+    "source": "mudita",
+    "started_at": "2026-12-01T16:31:52.924024+00:00",
+    "finished_at": "2026-12-01T16:32:40.930923+00:00",
+    "imported": 3,
+    "status": "partial"
+  },
+  "330cc80874f25d26a0c27576955d7875": {
+    "source": "oliz",
+    "started_at": "2026-12-01T16:33:57.783526+00:00",
+    "finished_at": "2026-12-01T16:34:06.903815+00:00",
+    "imported": 12,
+    "status": "completed"
+  },
+  "f08a857b4e4f54d990fbd925c6e0b3ff": {
+    "source": "nagmani",
+    "started_at": "2026-12-01T16:31:52.924765+00:00",
+    "finished_at": "2026-12-01T16:32:01.866090+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "0fa0ad3105b45e789b0f71fa18760cb8": {
+    "source": "bigbyte",
+    "started_at": "2026-12-01T16:31:52.923538+00:00",
+    "finished_at": "2026-12-01T16:32:06.326751+00:00",
+    "imported": 4,
+    "status": "completed"
+  },
+  "be75498dce6c5fe38ecdfbc258b6610c": {
+    "source": "neostore",
+    "started_at": "2026-12-01T16:32:57.124841+00:00",
+    "finished_at": "2026-12-01T16:32:57.537227+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "36b624953ddf5625b845120072d31655": {
+    "source": "oliz",
+    "started_at": "2026-12-01T16:32:57.121155+00:00",
+    "finished_at": "2026-12-01T16:33:03.724219+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "8b0f6fcb59345756b91b48a7d118b3a0": {
+    "source": "maxell",
+    "started_at": "2026-12-01T16:32:57.120142+00:00",
+    "finished_at": "2026-12-01T16:33:09.966395+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "4cf979814bf9586ab3d3bc629615dc8e": {
+    "source": "neostore",
+    "started_at": "2026-12-01T16:33:57.785575+00:00",
+    "finished_at": "2026-12-01T16:34:01.163589+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "edc55744ba995837a8caef610379e2c7": {
+    "source": "nagmani",
+    "started_at": "2026-12-01T16:32:57.123392+00:00",
+    "finished_at": "2026-12-01T16:33:08.997465+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "ea9292f0baeb5411b1a35a95cf451aaf": {
+    "source": "infotechs",
+    "started_at": "2026-12-01T16:32:57.126769+00:00",
+    "finished_at": "2026-12-01T16:33:18.578349+00:00",
+    "imported": 5,
+    "status": "completed"
+  },
+  "62021f29d5525ff49eb41fd1c46daf90": {
+    "source": "itti",
+    "started_at": "2026-12-01T16:33:57.783031+00:00",
+    "finished_at": "2026-12-01T16:34:03.588008+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "1af2b491a437508d9378c836165503d8": {
+    "source": "infotechs",
+    "started_at": "2026-12-01T16:33:57.786850+00:00",
+    "finished_at": "2026-12-01T16:34:08.896625+00:00",
+    "imported": 3,
+    "status": "completed"
+  },
+  "20ceb330d2615c178384b977bc8ae7c5": {
+    "source": "megatech",
+    "started_at": "2026-12-01T16:40:09.247744+00:00",
+    "finished_at": "2026-12-01T16:40:19.386504+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "ce218483e99950b6b04e1159bd0a87df": {
+    "source": "infotechs",
+    "started_at": "2026-12-01T16:40:09.255477+00:00",
+    "finished_at": "2026-12-01T16:40:27.809571+00:00",
+    "imported": 5,
+    "status": "partial"
+  },
+  "7df91113e80a5805b73dbfcba8725b11": {
+    "source": "nagmani",
+    "started_at": "2026-12-01T16:40:43.575103+00:00",
+    "finished_at": "2026-12-01T16:40:51.512831+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "add51ea309525aa39ee1b7829053eb12": {
+    "source": "hukut",
+    "started_at": "2026-12-01T16:41:17.184785+00:00",
+    "finished_at": "2026-12-01T16:41:17.826204+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "d2375000578952b599b6a7303e656421": {
+    "source": "neostore",
+    "started_at": "2026-12-01T16:41:17.202065+00:00",
+    "finished_at": "2026-12-01T16:41:20.015207+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "3a41a573619c598db68524239e2a42f3": {
+    "source": "oliz",
+    "started_at": "2026-12-01T16:41:17.191651+00:00",
+    "finished_at": "2026-12-01T16:41:23.513586+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "9e5ad468bfef58539168398faf3fe0f0": {
+    "source": "megatech",
+    "started_at": "2026-12-01T16:41:17.203043+00:00",
+    "finished_at": "2026-12-01T16:41:29.083498+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "fa256a503f6d5acb9b6bd5ebad6fa914": {
+    "source": "mudita",
+    "started_at": "2026-12-01T16:41:17.195891+00:00",
+    "finished_at": "2026-12-01T16:41:31.639040+00:00",
+    "imported": 1,
+    "status": "partial"
+  },
+  "1c467d27436d5712b7de7030dadb4224": {
+    "source": "neostore",
+    "started_at": "2026-12-01T16:41:53.361460+00:00",
+    "finished_at": "2026-12-01T16:41:57.333852+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "edd5f2d02bf75f4097d07f88ffa51c78": {
+    "source": "oliz",
+    "started_at": "2026-12-01T16:41:53.349797+00:00",
+    "finished_at": "2026-12-01T16:42:02.021491+00:00",
+    "imported": 12,
+    "status": "completed"
+  },
+  "db503847ce425f22875b89edf50ed3db": {
+    "source": "mudita",
+    "started_at": "2026-12-01T16:41:53.360456+00:00",
+    "finished_at": "2026-12-01T16:42:08.979315+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "9942779188895752943761de97f053d1": {
+    "source": "nagmani",
+    "started_at": "2026-12-01T16:41:17.201212+00:00",
+    "finished_at": "2026-12-01T16:41:29.594668+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "e534d6a6e956588c85bd52d727f26e42": {
+    "source": "maxell",
+    "started_at": "2026-12-01T16:41:17.185268+00:00",
+    "finished_at": "2026-12-01T16:41:30.150309+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "e25cc5161eb457fc99e9c4c36da72b39": {
+    "source": "infotechs",
+    "started_at": "2026-12-01T16:41:17.203635+00:00",
+    "finished_at": "2026-12-01T16:41:36.963662+00:00",
+    "imported": 5,
+    "status": "completed"
+  },
+  "2139b11da10a5d658e4b9cc1ad19237b": {
+    "source": "megatech",
+    "started_at": "2026-12-01T16:41:53.365240+00:00",
+    "finished_at": "2026-12-01T16:41:54.829599+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "791265556c4550948169407c5db73e79": {
+    "source": "itti",
+    "started_at": "2026-12-01T16:41:53.349200+00:00",
+    "finished_at": "2026-12-01T16:41:56.992089+00:00",
+    "imported": 0,
+    "status": "unavailable"
+  },
+  "5140377461e85605b9bb7fc224aae771": {
+    "source": "bigbyte",
+    "started_at": "2026-12-01T16:41:53.359862+00:00",
+    "finished_at": "2026-12-01T16:42:01.180268+00:00",
+    "imported": 5,
+    "status": "partial"
+  },
+  "7891abbec51f5f01b37872f8c9f4ac7c": {
+    "source": "infotechs",
+    "started_at": "2026-12-01T16:41:53.366240+00:00",
+    "finished_at": "2026-12-01T16:42:01.437416+00:00",
+    "imported": 3,
+    "status": "completed"
+  },
+  "62a946fe76ff52aca6243b0727893ea4": {
+    "source": "maxell",
+    "started_at": "2026-12-01T16:41:53.348746+00:00",
+    "finished_at": "2026-12-01T16:42:02.713702+00:00",
+    "imported": 4,
+    "status": "completed"
+  }
+}

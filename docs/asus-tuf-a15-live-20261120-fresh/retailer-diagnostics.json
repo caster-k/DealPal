@@ -1,0 +1,131 @@
+[
+  {
+    "source": "infotechs",
+    "status": "unavailable",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "budget",
+        "url": "https://infotechsnepal.com.np/?s=asus+tuf+a15",
+        "code": "time_budget"
+      }
+    ],
+    "started_at": "2026-11-20T01:46:29.504430+00:00"
+  },
+  {
+    "source": "megatech",
+    "status": "unavailable",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_supported_matches"
+      }
+    ],
+    "started_at": "2026-11-20T01:46:26.542679+00:00"
+  },
+  {
+    "source": "neostore",
+    "status": "unavailable",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "budget",
+        "url": "https://www.neostore.com.np/ajax/get_products?post_type=product&type_aws=true&s=asus+tuf+a15",
+        "code": "time_budget"
+      }
+    ],
+    "started_at": "2026-11-20T01:46:26.501044+00:00"
+  },
+  {
+    "source": "nagmani",
+    "status": "unavailable",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_supported_matches"
+      }
+    ],
+    "started_at": "2026-11-20T01:46:21.079424+00:00"
+  },
+  {
+    "source": "mudita",
+    "status": "unavailable",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "robots",
+        "code": "robots_denied",
+        "url": "https://mudita.com.np/catalogsearch/result/?q=asus+tuf+a15"
+      },
+      {
+        "stage": "budget",
+        "url": "https://mudita.com.np/laptops-nepal/by-brand/asus/tuf-series.html",
+        "code": "time_budget"
+      }
+    ],
+    "started_at": "2026-11-20T01:46:21.074226+00:00"
+  },
+  {
+    "source": "bigbyte",
+    "status": "unavailable",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "parse",
+        "url": "https://bigbyte.com.np/asus-tuf-a14-gaming-laptop-amd-ryzen-9-hx-rtx-4060/",
+        "code": "unsupported_format"
+      },
+      {
+        "stage": "budget",
+        "url": "https://bigbyte.com.np/asus-tuf-gaming-7th-ryzen-5-7535hs-8gb-512-gb-g4-nvme-ssd/",
+        "code": "time_budget"
+      }
+    ],
+    "started_at": "2026-11-20T01:46:21.031837+00:00"
+  },
+  {
+    "source": "oliz",
+    "status": "unavailable",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_supported_matches"
+      }
+    ],
+    "started_at": "2026-11-20T01:46:14.964728+00:00"
+  },
+  {
+    "source": "itti",
+    "status": "unavailable",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_supported_matches"
+      }
+    ],
+    "started_at": "2026-11-20T01:46:14.961225+00:00"
+  },
+  {
+    "source": "maxell",
+    "status": "completed",
+    "imported": 5,
+    "errors": [],
+    "started_at": "2026-11-20T01:46:14.864142+00:00"
+  },
+  {
+    "source": "hukut",
+    "status": "unavailable",
+    "imported": 0,
+    "errors": [
+      {
+        "stage": "discovery",
+        "code": "no_supported_matches"
+      }
+    ],
+    "started_at": "2026-11-20T01:45:59.244161+00:00"
+  }
+]
